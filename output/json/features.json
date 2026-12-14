@@ -1,0 +1,6035 @@
+[
+  {
+    "format_version": "1.13.0",
+    "minecraft:ore_feature": {
+      "description": {
+        "identifier": "minecraft:andesite_feature"
+      },
+      "count": 33,
+      "replace_rules": [
+        {
+          "places_block": {
+            "name": "minecraft:stone",
+            "states": {
+              "stone_type": "andesite"
+            }
+          },
+          "may_replace": [
+            {
+              "name": "minecraft:stone"
+            }
+          ]
+        }
+      ]
+    },
+    "source_file": "andesite_feature.json"
+  },
+  {
+    "format_version": "1.13.0",
+    "minecraft:aggregate_feature": {
+      "description": {
+        "identifier": "minecraft:bamboo_then_podzol_feature"
+      },
+      "early_out": "first_failure",
+      "features": [
+        "minecraft:bamboo_feature",
+        "minecraft:optional_podzol_feature"
+      ]
+    },
+    "source_file": "bamboo_then_podzol_feature.json"
+  },
+  {
+    "format_version": "1.13.0",
+    "minecraft:scatter_feature": {
+      "description": {
+        "identifier": "minecraft:beehive_east_feature"
+      },
+      "iterations": 1,
+      "x": 1,
+      "y": 0,
+      "z": 0,
+      "project_input_to_floor": false,
+      "places_feature": "minecraft:beehive_feature"
+    },
+    "source_file": "beehive_east_feature.json"
+  },
+  {
+    "format_version": "1.13.0",
+    "minecraft:aggregate_feature": {
+      "description": {
+        "identifier": "minecraft:beehive_esw_order_feature"
+      },
+      "early_out": "first_success",
+      "features": [
+        "minecraft:beehive_east_feature",
+        "minecraft:beehive_south_feature",
+        "minecraft:beehive_west_feature"
+      ]
+    },
+    "source_file": "beehive_esw_order_feature.json"
+  },
+  {
+    "format_version": "1.13.0",
+    "minecraft:single_block_feature": {
+      "description": {
+        "identifier": "minecraft:beehive_feature"
+      },
+      "places_block": {
+        "name": "minecraft:bee_nest",
+        "states": {
+          "direction": 0
+        }
+      },
+      "enforce_survivability_rules": true,
+      "enforce_placement_rules": true,
+      "may_attach_to": {
+        "auto_rotate": false,
+        "min_sides_must_attach": 2,
+        "top": [
+          {
+            "name": "minecraft:leaves",
+            "states": {
+              "old_leaf_type": "oak"
+            }
+          },
+          {
+            "name": "minecraft:leaves",
+            "states": {
+              "old_leaf_type": "birch"
+            }
+          }
+        ],
+        "west": [
+          {
+            "name": "minecraft:log",
+            "states": {
+              "old_log_type": "oak"
+            }
+          },
+          {
+            "name": "minecraft:log",
+            "states": {
+              "old_log_type": "birch"
+            }
+          }
+        ],
+        "north": [
+          {
+            "name": "minecraft:log",
+            "states": {
+              "old_log_type": "oak"
+            }
+          },
+          {
+            "name": "minecraft:log",
+            "states": {
+              "old_log_type": "birch"
+            }
+          }
+        ],
+        "east": [
+          {
+            "name": "minecraft:log",
+            "states": {
+              "old_log_type": "oak"
+            }
+          },
+          {
+            "name": "minecraft:log",
+            "states": {
+              "old_log_type": "birch"
+            }
+          }
+        ],
+        "south": "minecraft:air"
+      }
+    },
+    "source_file": "beehive_feature.json"
+  },
+  {
+    "format_version": "1.13.0",
+    "minecraft:search_feature": {
+      "description": {
+        "identifier": "minecraft:beehive_search_feature"
+      },
+      "places_feature": "minecraft:select_beehive_feature",
+      "search_volume": {
+        "min": [
+          0,
+          0,
+          0
+        ],
+        "max": [
+          0,
+          6,
+          0
+        ]
+      },
+      "search_axis": "+y",
+      "required_successes": 1
+    },
+    "source_file": "beehive_search_feature.json"
+  },
+  {
+    "format_version": "1.13.0",
+    "minecraft:scatter_feature": {
+      "description": {
+        "identifier": "minecraft:beehive_south_feature"
+      },
+      "iterations": 1,
+      "x": 0,
+      "y": 0,
+      "z": 1,
+      "project_input_to_floor": false,
+      "places_feature": "minecraft:beehive_feature"
+    },
+    "source_file": "beehive_south_feature.json"
+  },
+  {
+    "format_version": "1.13.0",
+    "minecraft:aggregate_feature": {
+      "description": {
+        "identifier": "minecraft:beehive_swe_order_feature"
+      },
+      "early_out": "first_success",
+      "features": [
+        "minecraft:beehive_south_feature",
+        "minecraft:beehive_west_feature",
+        "minecraft:beehive_east_feature"
+      ]
+    },
+    "source_file": "beehive_swe_order_feature.json"
+  },
+  {
+    "format_version": "1.13.0",
+    "minecraft:aggregate_feature": {
+      "description": {
+        "identifier": "minecraft:beehive_wes_order_feature"
+      },
+      "early_out": "first_success",
+      "features": [
+        "minecraft:beehive_west_feature",
+        "minecraft:beehive_east_feature",
+        "minecraft:beehive_south_feature"
+      ]
+    },
+    "source_file": "beehive_wes_order_feature.json"
+  },
+  {
+    "format_version": "1.13.0",
+    "minecraft:scatter_feature": {
+      "description": {
+        "identifier": "minecraft:beehive_west_feature"
+      },
+      "iterations": 1,
+      "x": -1,
+      "y": 0,
+      "z": 0,
+      "project_input_to_floor": false,
+      "places_feature": "minecraft:beehive_feature"
+    },
+    "source_file": "beehive_west_feature.json"
+  },
+  {
+    "format_version": "1.13.0",
+    "minecraft:tree_feature": {
+      "description": {
+        "identifier": "minecraft:birch_tree_feature"
+      },
+      "trunk": {
+        "trunk_height": {
+          "range_min": 5,
+          "range_max": 8
+        },
+        "trunk_block": {
+          "name": "minecraft:log",
+          "states": {
+            "old_log_type": "birch"
+          }
+        }
+      },
+      "canopy": {
+        "canopy_offset": {
+          "min": -3,
+          "max": 0
+        },
+        "variation_chance": [
+          {
+            "numerator": 1,
+            "denominator": 2
+          },
+          {
+            "numerator": 1,
+            "denominator": 2
+          },
+          {
+            "numerator": 1,
+            "denominator": 2
+          },
+          {
+            "numerator": 1,
+            "denominator": 1
+          }
+        ],
+        "leaf_block": {
+          "name": "minecraft:leaves",
+          "states": {
+            "old_leaf_type": "birch"
+          }
+        }
+      },
+      "base_block": [
+        "minecraft:dirt",
+        {
+          "name": "minecraft:dirt",
+          "states": {
+            "dirt_type": "coarse"
+          }
+        }
+      ],
+      "may_grow_on": [
+        "minecraft:dirt",
+        "minecraft:grass",
+        "minecraft:podzol",
+        {
+          "name": "minecraft:dirt",
+          "states": {
+            "dirt_type": "coarse"
+          }
+        },
+        {
+          "name": "minecraft:farmland",
+          "states": {
+            "moisturized_amount": 0
+          }
+        },
+        {
+          "name": "minecraft:farmland",
+          "states": {
+            "moisturized_amount": 1
+          }
+        },
+        {
+          "name": "minecraft:farmland",
+          "states": {
+            "moisturized_amount": 2
+          }
+        },
+        {
+          "name": "minecraft:farmland",
+          "states": {
+            "moisturized_amount": 3
+          }
+        },
+        {
+          "name": "minecraft:farmland",
+          "states": {
+            "moisturized_amount": 4
+          }
+        },
+        {
+          "name": "minecraft:farmland",
+          "states": {
+            "moisturized_amount": 5
+          }
+        },
+        {
+          "name": "minecraft:farmland",
+          "states": {
+            "moisturized_amount": 6
+          }
+        },
+        {
+          "name": "minecraft:farmland",
+          "states": {
+            "moisturized_amount": 7
+          }
+        }
+      ],
+      "may_replace": [
+        "minecraft:air",
+        {
+          "name": "minecraft:leaves",
+          "states": {
+            "old_leaf_type": "oak"
+          }
+        },
+        {
+          "name": "minecraft:leaves",
+          "states": {
+            "old_leaf_type": "spruce"
+          }
+        },
+        {
+          "name": "minecraft:leaves",
+          "states": {
+            "old_leaf_type": "birch"
+          }
+        },
+        {
+          "name": "minecraft:leaves",
+          "states": {
+            "old_leaf_type": "jungle"
+          }
+        },
+        {
+          "name": "minecraft:leaves2",
+          "states": {
+            "new_leaf_type": "acacia"
+          }
+        },
+        {
+          "name": "minecraft:leaves2",
+          "states": {
+            "new_leaf_type": "dark_oak"
+          }
+        }
+      ],
+      "may_grow_through": [
+        "minecraft:dirt",
+        "minecraft:grass",
+        {
+          "name": "minecraft:dirt",
+          "states": {
+            "dirt_type": "coarse"
+          }
+        }
+      ]
+    },
+    "source_file": "birch_tree_feature.json"
+  },
+  {
+    "format_version": "1.13.0",
+    "minecraft:aggregate_feature": {
+      "description": {
+        "identifier": "minecraft:birch_tree_with_beehive_feature"
+      },
+      "early_out": "first_failure",
+      "features": [
+        "minecraft:birch_tree_feature",
+        "minecraft:beehive_search_feature"
+      ]
+    },
+    "source_file": "birch_tree_with_beehive_feature.json"
+  },
+  {
+    "format_version": "1.13.0",
+    "minecraft:aggregate_feature": {
+      "description": {
+        "identifier": "minecraft:birch_tree_with_optional_beehive_feature"
+      },
+      "early_out": "first_failure",
+      "features": [
+        "minecraft:birch_tree_feature",
+        "minecraft:optional_beehive_feature"
+      ]
+    },
+    "source_file": "birch_tree_with_optional_beehive_feature.json"
+  },
+  {
+    "format_version": "1.13.0",
+    "minecraft:ore_feature": {
+      "description": {
+        "identifier": "minecraft:coal_ore_feature"
+      },
+      "count": 17,
+      "replace_rules": [
+        {
+          "places_block": "minecraft:coal_ore",
+          "may_replace": [
+            {
+              "name": "minecraft:stone"
+            }
+          ]
+        }
+      ]
+    },
+    "source_file": "coal_ore_feature.json"
+  },
+  {
+    "format_version": "1.13.0",
+    "minecraft:single_block_feature": {
+      "description": {
+        "identifier": "minecraft:cocoa_age_0_feature"
+      },
+      "places_block": {
+        "name": "minecraft:cocoa",
+        "states": {
+          "age": 0
+        }
+      },
+      "enforce_survivability_rules": false,
+      "enforce_placement_rules": false,
+      "may_attach_to": {
+        "min_sides_must_attach": 1,
+        "sides": {
+          "name": "minecraft:log",
+          "states": {
+            "old_log_type": "jungle"
+          }
+        }
+      }
+    },
+    "source_file": "cocoa_age_0_feature.json"
+  },
+  {
+    "format_version": "1.13.0",
+    "minecraft:single_block_feature": {
+      "description": {
+        "identifier": "minecraft:cocoa_age_1_feature"
+      },
+      "places_block": {
+        "name": "minecraft:cocoa",
+        "states": {
+          "age": 1
+        }
+      },
+      "enforce_survivability_rules": false,
+      "enforce_placement_rules": false,
+      "may_attach_to": {
+        "min_sides_must_attach": 1,
+        "sides": {
+          "name": "minecraft:log",
+          "states": {
+            "old_log_type": "jungle"
+          }
+        }
+      }
+    },
+    "source_file": "cocoa_age_1_feature.json"
+  },
+  {
+    "format_version": "1.13.0",
+    "minecraft:single_block_feature": {
+      "description": {
+        "identifier": "minecraft:cocoa_age_2_feature"
+      },
+      "places_block": {
+        "name": "minecraft:cocoa",
+        "states": {
+          "age": 2
+        }
+      },
+      "enforce_survivability_rules": false,
+      "enforce_placement_rules": false,
+      "may_attach_to": {
+        "min_sides_must_attach": 1,
+        "sides": {
+          "name": "minecraft:log",
+          "states": {
+            "old_log_type": "jungle"
+          }
+        }
+      }
+    },
+    "source_file": "cocoa_age_2_feature.json"
+  },
+  {
+    "format_version": "1.16.0",
+    "minecraft:ore_feature": {
+      "description": {
+        "identifier": "minecraft:copper_ore_feature"
+      },
+      "count": 9,
+      "replace_rules": [
+        {
+          "places_block": "minecraft:copper_ore",
+          "may_replace": [
+            {
+              "name": "minecraft:stone"
+            }
+          ]
+        }
+      ]
+    },
+    "source_file": "copper_ore_feature.json"
+  },
+  {
+    "format_version": "1.13.0",
+    "minecraft:single_block_feature": {
+      "description": {
+        "identifier": "minecraft:crimson_fungus_feature"
+      },
+      "places_block": {
+        "name": "minecraft:crimson_fungus"
+      },
+      "enforce_survivability_rules": false,
+      "enforce_placement_rules": true,
+      "may_replace": [
+        "minecraft:air"
+      ]
+    },
+    "source_file": "crimson_fungus_feature.json"
+  },
+  {
+    "format_version": "1.13.0",
+    "minecraft:scatter_feature": {
+      "description": {
+        "identifier": "minecraft:crimson_fungus_scatter_feature"
+      },
+      "iterations": 24,
+      "coordinate_eval_order": "zyx",
+      "x": {
+        "extent": [
+          -8,
+          8
+        ],
+        "distribution": "gaussian"
+      },
+      "z": {
+        "extent": [
+          -8,
+          8
+        ],
+        "distribution": "gaussian"
+      },
+      "y": {
+        "extent": [
+          -4,
+          4
+        ],
+        "distribution": "gaussian"
+      },
+      "project_input_to_floor": false,
+      "places_feature": "minecraft:crimson_fungus_feature"
+    },
+    "source_file": "crimson_fungus_scatter_feature.json"
+  },
+  {
+    "format_version": "1.13.0",
+    "minecraft:single_block_feature": {
+      "description": {
+        "identifier": "minecraft:crimson_roots_feature"
+      },
+      "places_block": {
+        "name": "minecraft:crimson_roots"
+      },
+      "enforce_survivability_rules": false,
+      "enforce_placement_rules": true,
+      "may_replace": [
+        "minecraft:air"
+      ]
+    },
+    "source_file": "crimson_roots_feature.json"
+  },
+  {
+    "format_version": "1.13.0",
+    "minecraft:scatter_feature": {
+      "description": {
+        "identifier": "minecraft:crimson_roots_scatter_feature"
+      },
+      "iterations": 64,
+      "coordinate_eval_order": "zyx",
+      "x": {
+        "extent": [
+          -8,
+          8
+        ],
+        "distribution": "gaussian"
+      },
+      "z": {
+        "extent": [
+          -8,
+          8
+        ],
+        "distribution": "gaussian"
+      },
+      "y": {
+        "extent": [
+          -4,
+          4
+        ],
+        "distribution": "gaussian"
+      },
+      "project_input_to_floor": false,
+      "places_feature": "minecraft:crimson_roots_feature"
+    },
+    "source_file": "crimson_roots_scatter_feature.json"
+  },
+  {
+    "format_version": "1.13.0",
+    "minecraft:ore_feature": {
+      "description": {
+        "identifier": "minecraft:diamond_ore_feature"
+      },
+      "count": 8,
+      "replace_rules": [
+        {
+          "places_block": "minecraft:diamond_ore",
+          "may_replace": [
+            {
+              "name": "minecraft:stone"
+            }
+          ]
+        }
+      ]
+    },
+    "source_file": "diamond_ore_feature.json"
+  },
+  {
+    "format_version": "1.13.0",
+    "minecraft:ore_feature": {
+      "description": {
+        "identifier": "minecraft:diorite_feature"
+      },
+      "count": 33,
+      "replace_rules": [
+        {
+          "places_block": {
+            "name": "minecraft:stone",
+            "states": {
+              "stone_type": "diorite"
+            }
+          },
+          "may_replace": [
+            {
+              "name": "minecraft:stone"
+            }
+          ]
+        }
+      ]
+    },
+    "source_file": "diorite_feature.json"
+  },
+  {
+    "format_version": "1.13.0",
+    "minecraft:ore_feature": {
+      "description": {
+        "identifier": "minecraft:dirt_feature"
+      },
+      "count": 33,
+      "replace_rules": [
+        {
+          "places_block": "minecraft:dirt",
+          "may_replace": [
+            {
+              "name": "minecraft:stone"
+            }
+          ]
+        }
+      ]
+    },
+    "source_file": "dirt_feature.json"
+  },
+  {
+    "format_version": "1.13.0",
+    "minecraft:tree_feature": {
+      "description": {
+        "identifier": "minecraft:fallen_birch_tree_feature"
+      },
+      "fallen_trunk": {
+        "log_length": {
+          "range_min": 5,
+          "range_max": 8
+        },
+        "trunk_block": {
+          "name": "minecraft:log",
+          "states": {
+            "old_log_type": "birch"
+          }
+        },
+        "log_decoration_feature": "minecraft:optional_log_mushrooms_feature"
+      },
+      "base_block": [
+        "minecraft:dirt",
+        {
+          "name": "minecraft:dirt",
+          "states": {
+            "dirt_type": "coarse"
+          }
+        }
+      ],
+      "may_grow_on": [
+        "minecraft:dirt",
+        "minecraft:grass",
+        "minecraft:podzol",
+        {
+          "name": "minecraft:dirt",
+          "states": {
+            "dirt_type": "coarse"
+          }
+        },
+        {
+          "name": "minecraft:farmland",
+          "states": {
+            "moisturized_amount": 0
+          }
+        },
+        {
+          "name": "minecraft:farmland",
+          "states": {
+            "moisturized_amount": 1
+          }
+        },
+        {
+          "name": "minecraft:farmland",
+          "states": {
+            "moisturized_amount": 2
+          }
+        },
+        {
+          "name": "minecraft:farmland",
+          "states": {
+            "moisturized_amount": 3
+          }
+        },
+        {
+          "name": "minecraft:farmland",
+          "states": {
+            "moisturized_amount": 4
+          }
+        },
+        {
+          "name": "minecraft:farmland",
+          "states": {
+            "moisturized_amount": 5
+          }
+        },
+        {
+          "name": "minecraft:farmland",
+          "states": {
+            "moisturized_amount": 6
+          }
+        },
+        {
+          "name": "minecraft:farmland",
+          "states": {
+            "moisturized_amount": 7
+          }
+        }
+      ],
+      "may_replace": [
+        "minecraft:air",
+        {
+          "name": "minecraft:leaves",
+          "states": {
+            "old_leaf_type": "oak"
+          }
+        },
+        {
+          "name": "minecraft:leaves",
+          "states": {
+            "old_leaf_type": "spruce"
+          }
+        },
+        {
+          "name": "minecraft:leaves",
+          "states": {
+            "old_leaf_type": "birch"
+          }
+        },
+        {
+          "name": "minecraft:leaves",
+          "states": {
+            "old_leaf_type": "jungle"
+          }
+        },
+        {
+          "name": "minecraft:leaves2",
+          "states": {
+            "new_leaf_type": "acacia"
+          }
+        },
+        {
+          "name": "minecraft:leaves2",
+          "states": {
+            "new_leaf_type": "dark_oak"
+          }
+        }
+      ],
+      "may_grow_through": [
+        "minecraft:dirt",
+        "minecraft:grass",
+        {
+          "name": "minecraft:dirt",
+          "states": {
+            "dirt_type": "coarse"
+          }
+        }
+      ]
+    },
+    "source_file": "fallen_birch_tree_feature.json"
+  },
+  {
+    "format_version": "1.13.0",
+    "minecraft:tree_feature": {
+      "description": {
+        "identifier": "minecraft:fallen_jungle_tree_feature"
+      },
+      "fallen_trunk": {
+        "log_length": {
+          "range_min": 4,
+          "range_max": 11
+        },
+        "trunk_block": {
+          "name": "minecraft:log",
+          "states": {
+            "old_log_type": "jungle"
+          }
+        },
+        "log_decoration_feature": "minecraft:optional_log_mushrooms_feature",
+        "trunk_decoration": {
+          "decoration_block": "minecraft:vine",
+          "decoration_chance": 75
+        }
+      },
+      "base_block": [
+        "minecraft:dirt",
+        {
+          "name": "minecraft:dirt",
+          "states": {
+            "dirt_type": "coarse"
+          }
+        }
+      ],
+      "may_grow_on": [
+        "minecraft:dirt",
+        "minecraft:grass",
+        "minecraft:podzol",
+        {
+          "name": "minecraft:dirt",
+          "states": {
+            "dirt_type": "coarse"
+          }
+        },
+        {
+          "name": "minecraft:farmland",
+          "states": {
+            "moisturized_amount": 0
+          }
+        },
+        {
+          "name": "minecraft:farmland",
+          "states": {
+            "moisturized_amount": 1
+          }
+        },
+        {
+          "name": "minecraft:farmland",
+          "states": {
+            "moisturized_amount": 2
+          }
+        },
+        {
+          "name": "minecraft:farmland",
+          "states": {
+            "moisturized_amount": 3
+          }
+        },
+        {
+          "name": "minecraft:farmland",
+          "states": {
+            "moisturized_amount": 4
+          }
+        },
+        {
+          "name": "minecraft:farmland",
+          "states": {
+            "moisturized_amount": 5
+          }
+        },
+        {
+          "name": "minecraft:farmland",
+          "states": {
+            "moisturized_amount": 6
+          }
+        },
+        {
+          "name": "minecraft:farmland",
+          "states": {
+            "moisturized_amount": 7
+          }
+        }
+      ],
+      "may_replace": [
+        "minecraft:air",
+        {
+          "name": "minecraft:leaves",
+          "states": {
+            "old_leaf_type": "oak"
+          }
+        },
+        {
+          "name": "minecraft:leaves",
+          "states": {
+            "old_leaf_type": "spruce"
+          }
+        },
+        {
+          "name": "minecraft:leaves",
+          "states": {
+            "old_leaf_type": "birch"
+          }
+        },
+        {
+          "name": "minecraft:leaves",
+          "states": {
+            "old_leaf_type": "jungle"
+          }
+        },
+        {
+          "name": "minecraft:leaves2",
+          "states": {
+            "new_leaf_type": "acacia"
+          }
+        },
+        {
+          "name": "minecraft:leaves2",
+          "states": {
+            "new_leaf_type": "dark_oak"
+          }
+        }
+      ],
+      "may_grow_through": [
+        "minecraft:dirt",
+        "minecraft:grass",
+        {
+          "name": "minecraft:dirt",
+          "states": {
+            "dirt_type": "coarse"
+          }
+        }
+      ]
+    },
+    "source_file": "fallen_jungle_tree_feature.json"
+  },
+  {
+    "format_version": "1.13.0",
+    "minecraft:tree_feature": {
+      "description": {
+        "identifier": "minecraft:fallen_oak_tree_feature"
+      },
+      "fallen_trunk": {
+        "log_length": {
+          "range_min": 4,
+          "range_max": 7
+        },
+        "trunk_block": {
+          "name": "minecraft:log",
+          "states": {
+            "old_log_type": "oak"
+          }
+        },
+        "log_decoration_feature": "minecraft:optional_log_mushrooms_feature",
+        "trunk_decoration": {
+          "decoration_block": "minecraft:vine",
+          "decoration_chance": 75
+        }
+      },
+      "base_block": [
+        "minecraft:dirt",
+        {
+          "name": "minecraft:dirt",
+          "states": {
+            "dirt_type": "coarse"
+          }
+        }
+      ],
+      "may_grow_on": [
+        "minecraft:dirt",
+        "minecraft:grass",
+        "minecraft:podzol",
+        {
+          "name": "minecraft:dirt",
+          "states": {
+            "dirt_type": "coarse"
+          }
+        },
+        {
+          "name": "minecraft:farmland",
+          "states": {
+            "moisturized_amount": 0
+          }
+        },
+        {
+          "name": "minecraft:farmland",
+          "states": {
+            "moisturized_amount": 1
+          }
+        },
+        {
+          "name": "minecraft:farmland",
+          "states": {
+            "moisturized_amount": 2
+          }
+        },
+        {
+          "name": "minecraft:farmland",
+          "states": {
+            "moisturized_amount": 3
+          }
+        },
+        {
+          "name": "minecraft:farmland",
+          "states": {
+            "moisturized_amount": 4
+          }
+        },
+        {
+          "name": "minecraft:farmland",
+          "states": {
+            "moisturized_amount": 5
+          }
+        },
+        {
+          "name": "minecraft:farmland",
+          "states": {
+            "moisturized_amount": 6
+          }
+        },
+        {
+          "name": "minecraft:farmland",
+          "states": {
+            "moisturized_amount": 7
+          }
+        }
+      ],
+      "may_replace": [
+        "minecraft:air",
+        {
+          "name": "minecraft:leaves",
+          "states": {
+            "old_leaf_type": "oak"
+          }
+        },
+        {
+          "name": "minecraft:leaves",
+          "states": {
+            "old_leaf_type": "spruce"
+          }
+        },
+        {
+          "name": "minecraft:leaves",
+          "states": {
+            "old_leaf_type": "birch"
+          }
+        },
+        {
+          "name": "minecraft:leaves",
+          "states": {
+            "old_leaf_type": "jungle"
+          }
+        },
+        {
+          "name": "minecraft:leaves2",
+          "states": {
+            "new_leaf_type": "acacia"
+          }
+        },
+        {
+          "name": "minecraft:leaves2",
+          "states": {
+            "new_leaf_type": "dark_oak"
+          }
+        }
+      ],
+      "may_grow_through": [
+        "minecraft:dirt",
+        "minecraft:grass",
+        {
+          "name": "minecraft:dirt",
+          "states": {
+            "dirt_type": "coarse"
+          }
+        }
+      ]
+    },
+    "source_file": "fallen_oak_tree_feature.json"
+  },
+  {
+    "format_version": "1.13.0",
+    "minecraft:tree_feature": {
+      "description": {
+        "identifier": "minecraft:fallen_spruce_tree_feature"
+      },
+      "fallen_trunk": {
+        "log_length": {
+          "range_min": 6,
+          "range_max": 10
+        },
+        "trunk_block": {
+          "name": "minecraft:log",
+          "states": {
+            "old_log_type": "spruce"
+          }
+        },
+        "log_decoration_feature": "minecraft:optional_log_mushrooms_feature"
+      },
+      "base_block": [
+        "minecraft:dirt",
+        {
+          "name": "minecraft:dirt",
+          "states": {
+            "dirt_type": "coarse"
+          }
+        }
+      ],
+      "may_grow_on": [
+        "minecraft:dirt",
+        "minecraft:grass",
+        "minecraft:podzol",
+        {
+          "name": "minecraft:dirt",
+          "states": {
+            "dirt_type": "coarse"
+          }
+        }
+      ],
+      "may_replace": [
+        "minecraft:air",
+        {
+          "name": "minecraft:leaves",
+          "states": {
+            "old_leaf_type": "oak"
+          }
+        },
+        {
+          "name": "minecraft:leaves",
+          "states": {
+            "old_leaf_type": "spruce"
+          }
+        },
+        {
+          "name": "minecraft:leaves",
+          "states": {
+            "old_leaf_type": "birch"
+          }
+        },
+        {
+          "name": "minecraft:leaves",
+          "states": {
+            "old_leaf_type": "jungle"
+          }
+        },
+        {
+          "name": "minecraft:leaves2",
+          "states": {
+            "new_leaf_type": "acacia"
+          }
+        },
+        {
+          "name": "minecraft:leaves2",
+          "states": {
+            "new_leaf_type": "dark_oak"
+          }
+        }
+      ],
+      "may_grow_through": [
+        "minecraft:dirt",
+        "minecraft:grass",
+        {
+          "name": "minecraft:dirt",
+          "states": {
+            "dirt_type": "coarse"
+          }
+        }
+      ]
+    },
+    "source_file": "fallen_spruce_tree_feature.json"
+  },
+  {
+    "format_version": "1.13.0",
+    "minecraft:tree_feature": {
+      "description": {
+        "identifier": "minecraft:fallen_super_birch_tree_feature"
+      },
+      "fallen_trunk": {
+        "log_length": {
+          "range_min": 5,
+          "range_max": 8
+        },
+        "height_modifier": {
+          "range_min": 0,
+          "range_max": 7
+        },
+        "trunk_block": {
+          "name": "minecraft:log",
+          "states": {
+            "old_log_type": "birch"
+          }
+        },
+        "log_decoration_feature": "minecraft:optional_log_mushrooms_feature"
+      },
+      "base_block": [
+        "minecraft:dirt",
+        {
+          "name": "minecraft:dirt",
+          "states": {
+            "dirt_type": "coarse"
+          }
+        }
+      ],
+      "may_grow_on": [
+        "minecraft:dirt",
+        "minecraft:grass",
+        "minecraft:podzol",
+        {
+          "name": "minecraft:dirt",
+          "states": {
+            "dirt_type": "coarse"
+          }
+        },
+        {
+          "name": "minecraft:farmland",
+          "states": {
+            "moisturized_amount": 0
+          }
+        },
+        {
+          "name": "minecraft:farmland",
+          "states": {
+            "moisturized_amount": 1
+          }
+        },
+        {
+          "name": "minecraft:farmland",
+          "states": {
+            "moisturized_amount": 2
+          }
+        },
+        {
+          "name": "minecraft:farmland",
+          "states": {
+            "moisturized_amount": 3
+          }
+        },
+        {
+          "name": "minecraft:farmland",
+          "states": {
+            "moisturized_amount": 4
+          }
+        },
+        {
+          "name": "minecraft:farmland",
+          "states": {
+            "moisturized_amount": 5
+          }
+        },
+        {
+          "name": "minecraft:farmland",
+          "states": {
+            "moisturized_amount": 6
+          }
+        },
+        {
+          "name": "minecraft:farmland",
+          "states": {
+            "moisturized_amount": 7
+          }
+        }
+      ],
+      "may_replace": [
+        "minecraft:air",
+        {
+          "name": "minecraft:leaves",
+          "states": {
+            "old_leaf_type": "oak"
+          }
+        },
+        {
+          "name": "minecraft:leaves",
+          "states": {
+            "old_leaf_type": "spruce"
+          }
+        },
+        {
+          "name": "minecraft:leaves",
+          "states": {
+            "old_leaf_type": "birch"
+          }
+        },
+        {
+          "name": "minecraft:leaves",
+          "states": {
+            "old_leaf_type": "jungle"
+          }
+        },
+        {
+          "name": "minecraft:leaves2",
+          "states": {
+            "new_leaf_type": "acacia"
+          }
+        },
+        {
+          "name": "minecraft:leaves2",
+          "states": {
+            "new_leaf_type": "dark_oak"
+          }
+        }
+      ],
+      "may_grow_through": [
+        "minecraft:dirt",
+        "minecraft:grass",
+        {
+          "name": "minecraft:dirt",
+          "states": {
+            "dirt_type": "coarse"
+          }
+        }
+      ]
+    },
+    "source_file": "fallen_super_birch_tree_feature.json"
+  },
+  {
+    "format_version": "1.13.0",
+    "minecraft:tree_feature": {
+      "description": {
+        "identifier": "minecraft:fancy_oak_tree_feature"
+      },
+      "fancy_trunk": {
+        "trunk_height": {
+          "base": 5,
+          "variance": 12,
+          "scale": 0.618
+        },
+        "trunk_width": 1,
+        "trunk_block": {
+          "name": "minecraft:log",
+          "states": {
+            "old_log_type": "oak"
+          }
+        },
+        "branches": {
+          "slope": 0.381,
+          "density": 1,
+          "min_altitude_factor": 0.2
+        },
+        "width_scale": 1,
+        "foliage_altitude_factor": 0.3
+      },
+      "fancy_canopy": {
+        "height": 4,
+        "radius": 3,
+        "leaf_block": {
+          "name": "minecraft:leaves",
+          "states": {
+            "old_leaf_type": "oak"
+          }
+        }
+      },
+      "base_block": [
+        "minecraft:dirt",
+        {
+          "name": "minecraft:dirt",
+          "states": {
+            "dirt_type": "coarse"
+          }
+        }
+      ],
+      "may_grow_on": [
+        "minecraft:dirt",
+        "minecraft:grass",
+        {
+          "name": "minecraft:dirt",
+          "states": {
+            "dirt_type": "coarse"
+          }
+        },
+        {
+          "name": "minecraft:farmland",
+          "states": {
+            "moisturized_amount": 0
+          }
+        },
+        {
+          "name": "minecraft:farmland",
+          "states": {
+            "moisturized_amount": 1
+          }
+        },
+        {
+          "name": "minecraft:farmland",
+          "states": {
+            "moisturized_amount": 2
+          }
+        },
+        {
+          "name": "minecraft:farmland",
+          "states": {
+            "moisturized_amount": 3
+          }
+        },
+        {
+          "name": "minecraft:farmland",
+          "states": {
+            "moisturized_amount": 4
+          }
+        },
+        {
+          "name": "minecraft:farmland",
+          "states": {
+            "moisturized_amount": 5
+          }
+        },
+        {
+          "name": "minecraft:farmland",
+          "states": {
+            "moisturized_amount": 6
+          }
+        },
+        {
+          "name": "minecraft:farmland",
+          "states": {
+            "moisturized_amount": 7
+          }
+        }
+      ],
+      "may_replace": [
+        "minecraft:air",
+        {
+          "name": "minecraft:leaves",
+          "states": {
+            "old_leaf_type": "oak"
+          }
+        },
+        {
+          "name": "minecraft:leaves",
+          "states": {
+            "old_leaf_type": "spruce"
+          }
+        },
+        {
+          "name": "minecraft:leaves",
+          "states": {
+            "old_leaf_type": "birch"
+          }
+        },
+        {
+          "name": "minecraft:leaves",
+          "states": {
+            "old_leaf_type": "jungle"
+          }
+        },
+        {
+          "name": "minecraft:leaves2",
+          "states": {
+            "new_leaf_type": "acacia"
+          }
+        },
+        {
+          "name": "minecraft:leaves2",
+          "states": {
+            "new_leaf_type": "dark_oak"
+          }
+        }
+      ],
+      "may_grow_through": [
+        "minecraft:dirt",
+        "minecraft:grass",
+        {
+          "name": "minecraft:dirt",
+          "states": {
+            "dirt_type": "coarse"
+          }
+        }
+      ]
+    },
+    "source_file": "fancy_oak_tree_feature.json"
+  },
+  {
+    "format_version": "1.13.0",
+    "minecraft:aggregate_feature": {
+      "description": {
+        "identifier": "minecraft:fancy_oak_tree_with_beehive_feature"
+      },
+      "early_out": "first_failure",
+      "features": [
+        "minecraft:fancy_oak_tree_feature",
+        "minecraft:beehive_search_feature"
+      ]
+    },
+    "source_file": "fancy_oak_tree_with_beehive_feature.json"
+  },
+  {
+    "format_version": "1.13.0",
+    "minecraft:aggregate_feature": {
+      "description": {
+        "identifier": "minecraft:fancy_oak_tree_with_optional_beehive_feature"
+      },
+      "early_out": "first_failure",
+      "features": [
+        "minecraft:fancy_oak_tree_feature",
+        "minecraft:optional_beehive_feature"
+      ]
+    },
+    "source_file": "fancy_oak_tree_with_optional_beehive_feature.json"
+  },
+  {
+    "format_version": "1.13.0",
+    "minecraft:aggregate_feature": {
+      "description": {
+        "identifier": "minecraft:fern_double_plant_feature"
+      },
+      "early_out": "first_failure",
+      "features": [
+        "minecraft:fern_double_plant_lower_feature",
+        "minecraft:fixup_fern_double_plant_upper_position_feature"
+      ]
+    },
+    "source_file": "fern_double_plant_feature.json"
+  },
+  {
+    "format_version": "1.13.0",
+    "minecraft:single_block_feature": {
+      "description": {
+        "identifier": "minecraft:fern_double_plant_lower_feature"
+      },
+      "places_block": {
+        "name": "minecraft:large_fern",
+        "states": {
+          "upper_block_bit": false
+        }
+      },
+      "enforce_survivability_rules": false,
+      "enforce_placement_rules": true,
+      "may_replace": [
+        "minecraft:air"
+      ]
+    },
+    "source_file": "fern_double_plant_lower_feature.json"
+  },
+  {
+    "format_version": "1.13.0",
+    "minecraft:scatter_feature": {
+      "description": {
+        "identifier": "minecraft:fern_double_plant_patch_feature"
+      },
+      "iterations": 64,
+      "coordinate_eval_order": "zyx",
+      "x": {
+        "extent": [
+          -8,
+          8
+        ],
+        "distribution": "gaussian"
+      },
+      "z": {
+        "extent": [
+          -8,
+          8
+        ],
+        "distribution": "gaussian"
+      },
+      "y": {
+        "extent": [
+          -4,
+          4
+        ],
+        "distribution": "gaussian"
+      },
+      "project_input_to_floor": false,
+      "places_feature": "minecraft:fern_double_plant_feature"
+    },
+    "source_file": "fern_double_plant_patch_feature.json"
+  },
+  {
+    "format_version": "1.13.0",
+    "minecraft:single_block_feature": {
+      "description": {
+        "identifier": "minecraft:fern_double_plant_upper_feature"
+      },
+      "places_block": {
+        "name": "minecraft:large_fern",
+        "states": {
+          "upper_block_bit": true
+        }
+      },
+      "enforce_survivability_rules": false,
+      "enforce_placement_rules": false,
+      "may_replace": [
+        "minecraft:air"
+      ]
+    },
+    "source_file": "fern_double_plant_upper_feature.json"
+  },
+  {
+    "format_version": "1.13.0",
+    "minecraft:single_block_feature": {
+      "description": {
+        "identifier": "minecraft:fern_feature"
+      },
+      "places_block": {
+        "name": "minecraft:tallgrass",
+        "states": {
+          "tall_grass_type": "fern"
+        }
+      },
+      "enforce_survivability_rules": true,
+      "enforce_placement_rules": false,
+      "may_replace": [
+        "minecraft:air"
+      ]
+    },
+    "source_file": "fern_feature.json"
+  },
+  {
+    "format_version": "1.13.0",
+    "minecraft:scatter_feature": {
+      "description": {
+        "identifier": "minecraft:fixup_fern_double_plant_upper_position_feature"
+      },
+      "iterations": 1,
+      "x": 0,
+      "y": 1,
+      "z": 0,
+      "project_input_to_floor": false,
+      "places_feature": "minecraft:fern_double_plant_upper_feature"
+    },
+    "source_file": "fixup_fern_double_plant_upper_position_feature.json"
+  },
+  {
+    "format_version": "1.13.0",
+    "minecraft:scatter_feature": {
+      "description": {
+        "identifier": "minecraft:fixup_grass_double_plant_upper_position_feature"
+      },
+      "iterations": 1,
+      "x": 0,
+      "y": 1,
+      "z": 0,
+      "project_input_to_floor": false,
+      "places_feature": "minecraft:grass_double_plant_upper_feature"
+    },
+    "source_file": "fixup_grass_double_plant_upper_position_feature.json"
+  },
+  {
+    "format_version": "1.13.0",
+    "minecraft:scatter_feature": {
+      "description": {
+        "identifier": "minecraft:fixup_lapis_position_feature"
+      },
+      "iterations": 1,
+      "coordinate_eval_order": "zyx",
+      "x": {
+        "distribution": "uniform",
+        "extent": [
+          0,
+          16
+        ]
+      },
+      "y": {
+        "distribution": "uniform",
+        "extent": [
+          0,
+          16
+        ]
+      },
+      "z": 0,
+      "project_input_to_floor": false,
+      "places_feature": "minecraft:lapis_ore_feature"
+    },
+    "source_file": "fixup_lapis_position_feature.json"
+  },
+  {
+    "format_version": "1.13.0",
+    "minecraft:scatter_feature": {
+      "description": {
+        "identifier": "minecraft:fixup_mesa_gold_position_feature"
+      },
+      "iterations": 1,
+      "x": 0,
+      "y": 32,
+      "z": 0,
+      "project_input_to_floor": false,
+      "places_feature": "minecraft:gold_ore_feature"
+    },
+    "source_file": "fixup_mesa_gold_position_feature.json"
+  },
+  {
+    "format_version": "1.13.0",
+    "minecraft:scatter_feature": {
+      "description": {
+        "identifier": "minecraft:fixup_sunflower_double_plant_upper_position_feature"
+      },
+      "iterations": 1,
+      "x": 0,
+      "y": 1,
+      "z": 0,
+      "project_input_to_floor": false,
+      "places_feature": "minecraft:sunflower_double_plant_upper_feature"
+    },
+    "source_file": "fixup_sunflower_double_plant_upper_position_feature.json"
+  },
+  {
+    "format_version": "1.13.0",
+    "minecraft:scatter_feature": {
+      "description": {
+        "identifier": "minecraft:fixup_vines_position_feature"
+      },
+      "iterations": 1,
+      "x": 8,
+      "y": 0,
+      "z": 8,
+      "project_input_to_floor": false,
+      "places_feature": "minecraft:vines_feature"
+    },
+    "source_file": "fixup_vines_position_feature.json"
+  },
+  {
+    "format_version": "1.13.0",
+    "minecraft:scatter_feature": {
+      "description": {
+        "identifier": "minecraft:fixup_waterlily_position_feature"
+      },
+      "iterations": 10,
+      "x": {
+        "distribution": "gaussian",
+        "extent": [
+          -8,
+          8
+        ]
+      },
+      "y": {
+        "distribution": "gaussian",
+        "extent": [
+          -4,
+          4
+        ]
+      },
+      "z": {
+        "distribution": "gaussian",
+        "extent": [
+          -8,
+          8
+        ]
+      },
+      "project_input_to_floor": true,
+      "places_feature": "minecraft:waterlily_feature"
+    },
+    "source_file": "fixup_waterlily_position_feature.json"
+  },
+  {
+    "format_version": "1.16.0",
+    "minecraft:fossil_feature": {
+      "description": {
+        "identifier": "minecraft:fossil_feature"
+      },
+      "ore_block": "minecraft:coal_ore",
+      "max_empty_corners": 4
+    },
+    "source_file": "fossil_feature.json"
+  },
+  {
+    "format_version": "1.13.0",
+    "minecraft:ore_feature": {
+      "description": {
+        "identifier": "minecraft:gold_ore_feature"
+      },
+      "count": 9,
+      "replace_rules": [
+        {
+          "places_block": "minecraft:gold_ore",
+          "may_replace": [
+            {
+              "name": "minecraft:stone"
+            }
+          ]
+        }
+      ]
+    },
+    "source_file": "gold_ore_feature.json"
+  },
+  {
+    "format_version": "1.13.0",
+    "minecraft:ore_feature": {
+      "description": {
+        "identifier": "minecraft:granite_feature"
+      },
+      "count": 33,
+      "replace_rules": [
+        {
+          "places_block": {
+            "name": "minecraft:stone",
+            "states": {
+              "stone_type": "granite"
+            }
+          },
+          "may_replace": [
+            {
+              "name": "minecraft:stone"
+            }
+          ]
+        }
+      ]
+    },
+    "source_file": "granite_feature.json"
+  },
+  {
+    "format_version": "1.13.0",
+    "minecraft:aggregate_feature": {
+      "description": {
+        "identifier": "minecraft:grass_double_plant_feature"
+      },
+      "early_out": "first_failure",
+      "features": [
+        "minecraft:grass_double_plant_lower_feature",
+        "minecraft:fixup_grass_double_plant_upper_position_feature"
+      ]
+    },
+    "source_file": "grass_double_plant_feature.json"
+  },
+  {
+    "format_version": "1.13.0",
+    "minecraft:single_block_feature": {
+      "description": {
+        "identifier": "minecraft:grass_double_plant_lower_feature"
+      },
+      "places_block": {
+        "name": "minecraft:tall_grass",
+        "states": {
+          "upper_block_bit": false
+        }
+      },
+      "enforce_survivability_rules": false,
+      "enforce_placement_rules": true,
+      "may_replace": [
+        "minecraft:air"
+      ]
+    },
+    "source_file": "grass_double_plant_lower_feature.json"
+  },
+  {
+    "format_version": "1.13.0",
+    "minecraft:scatter_feature": {
+      "description": {
+        "identifier": "minecraft:grass_double_plant_patch_feature"
+      },
+      "iterations": 64,
+      "coordinate_eval_order": "zyx",
+      "x": {
+        "extent": [
+          -8,
+          8
+        ],
+        "distribution": "gaussian"
+      },
+      "z": {
+        "extent": [
+          -8,
+          8
+        ],
+        "distribution": "gaussian"
+      },
+      "y": {
+        "extent": [
+          -4,
+          4
+        ],
+        "distribution": "gaussian"
+      },
+      "project_input_to_floor": false,
+      "places_feature": "minecraft:grass_double_plant_feature"
+    },
+    "source_file": "grass_double_plant_patch_feature.json"
+  },
+  {
+    "format_version": "1.13.0",
+    "minecraft:single_block_feature": {
+      "description": {
+        "identifier": "minecraft:grass_double_plant_upper_feature"
+      },
+      "places_block": {
+        "name": "minecraft:tall_grass",
+        "states": {
+          "upper_block_bit": true
+        }
+      },
+      "enforce_survivability_rules": false,
+      "enforce_placement_rules": false,
+      "may_replace": [
+        "minecraft:air"
+      ]
+    },
+    "source_file": "grass_double_plant_upper_feature.json"
+  },
+  {
+    "format_version": "1.13.0",
+    "minecraft:ore_feature": {
+      "description": {
+        "identifier": "minecraft:gravel_ore_feature"
+      },
+      "count": 33,
+      "replace_rules": [
+        {
+          "places_block": "minecraft:gravel",
+          "may_replace": [
+            {
+              "name": "minecraft:stone"
+            }
+          ]
+        }
+      ]
+    },
+    "source_file": "gravel_ore_feature.json"
+  },
+  {
+    "format_version": "1.13.0",
+    "minecraft:ore_feature": {
+      "description": {
+        "identifier": "minecraft:iron_ore_feature"
+      },
+      "count": 9,
+      "replace_rules": [
+        {
+          "places_block": "minecraft:iron_ore",
+          "may_replace": [
+            {
+              "name": "minecraft:stone"
+            }
+          ]
+        }
+      ]
+    },
+    "source_file": "iron_ore_feature.json"
+  },
+  {
+    "format_version": "1.13.0",
+    "minecraft:tree_feature": {
+      "description": {
+        "identifier": "minecraft:jungle_bush_feature"
+      },
+      "trunk": {
+        "trunk_height": 1,
+        "trunk_block": {
+          "name": "minecraft:log",
+          "states": {
+            "old_log_type": "jungle"
+          }
+        },
+        "can_be_submerged": {
+          "max_depth": 1
+        }
+      },
+      "canopy": {
+        "canopy_offset": {
+          "min": -1,
+          "max": 1
+        },
+        "leaf_block": {
+          "name": "minecraft:leaves",
+          "states": {
+            "old_leaf_type": "jungle"
+          }
+        },
+        "min_width": 0,
+        "canopy_slope": {
+          "rise": 1,
+          "run": 1
+        },
+        "variation_chance": {
+          "numerator": 1,
+          "denominator": 2
+        }
+      },
+      "base_block": [
+        "minecraft:grass",
+        "minecraft:dirt"
+      ],
+      "may_grow_on": [
+        "minecraft:grass",
+        "minecraft:dirt"
+      ],
+      "may_replace": [
+        "minecraft:air",
+        {
+          "name": "minecraft:leaves",
+          "states": {
+            "old_leaf_type": "oak"
+          }
+        },
+        {
+          "name": "minecraft:leaves",
+          "states": {
+            "old_leaf_type": "spruce"
+          }
+        },
+        {
+          "name": "minecraft:leaves",
+          "states": {
+            "old_leaf_type": "birch"
+          }
+        },
+        {
+          "name": "minecraft:leaves",
+          "states": {
+            "old_leaf_type": "jungle"
+          }
+        },
+        {
+          "name": "minecraft:leaves2",
+          "states": {
+            "new_leaf_type": "acacia"
+          }
+        },
+        {
+          "name": "minecraft:leaves2",
+          "states": {
+            "new_leaf_type": "dark_oak"
+          }
+        }
+      ],
+      "may_grow_through": [
+        "minecraft:dirt",
+        "minecraft:grass",
+        {
+          "name": "minecraft:dirt",
+          "states": {
+            "dirt_type": "coarse"
+          }
+        }
+      ]
+    },
+    "source_file": "jungle_bush_feature.json"
+  },
+  {
+    "format_version": "1.13.0",
+    "minecraft:aggregate_feature": {
+      "description": {
+        "identifier": "minecraft:jungle_tall_grass_feature"
+      },
+      "early_out": "first_success",
+      "features": [
+        "minecraft:optional_ferns_feature",
+        "minecraft:scatter_tall_grass_feature"
+      ]
+    },
+    "source_file": "jungle_tall_grass_feature.json"
+  },
+  {
+    "format_version": "1.13.0",
+    "minecraft:tree_feature": {
+      "description": {
+        "identifier": "minecraft:jungle_tree_feature"
+      },
+      "trunk": {
+        "trunk_height": {
+          "range_min": 4,
+          "range_max": 11
+        },
+        "trunk_block": {
+          "name": "minecraft:log",
+          "states": {
+            "old_log_type": "jungle"
+          }
+        },
+        "trunk_decoration": {
+          "decoration_block": "minecraft:vine",
+          "decoration_chance": 33.33
+        }
+      },
+      "canopy": {
+        "canopy_offset": {
+          "min": -3,
+          "max": 0
+        },
+        "variation_chance": [
+          {
+            "numerator": 1,
+            "denominator": 2
+          },
+          {
+            "numerator": 1,
+            "denominator": 2
+          },
+          {
+            "numerator": 1,
+            "denominator": 2
+          },
+          {
+            "numerator": 1,
+            "denominator": 1
+          }
+        ],
+        "leaf_block": {
+          "name": "minecraft:leaves",
+          "states": {
+            "old_leaf_type": "jungle"
+          }
+        },
+        "canopy_decoration": {
+          "decoration_block": "minecraft:vine",
+          "decoration_chance": {
+            "numerator": 1,
+            "denominator": 4
+          },
+          "num_steps": 4,
+          "step_direction": "down"
+        }
+      },
+      "base_block": [
+        "minecraft:dirt",
+        {
+          "name": "minecraft:dirt",
+          "states": {
+            "dirt_type": "coarse"
+          }
+        }
+      ],
+      "may_grow_on": [
+        "minecraft:dirt",
+        "minecraft:grass",
+        "minecraft:podzol",
+        {
+          "name": "minecraft:dirt",
+          "states": {
+            "dirt_type": "coarse"
+          }
+        },
+        {
+          "name": "minecraft:farmland",
+          "states": {
+            "moisturized_amount": 0
+          }
+        },
+        {
+          "name": "minecraft:farmland",
+          "states": {
+            "moisturized_amount": 1
+          }
+        },
+        {
+          "name": "minecraft:farmland",
+          "states": {
+            "moisturized_amount": 2
+          }
+        },
+        {
+          "name": "minecraft:farmland",
+          "states": {
+            "moisturized_amount": 3
+          }
+        },
+        {
+          "name": "minecraft:farmland",
+          "states": {
+            "moisturized_amount": 4
+          }
+        },
+        {
+          "name": "minecraft:farmland",
+          "states": {
+            "moisturized_amount": 5
+          }
+        },
+        {
+          "name": "minecraft:farmland",
+          "states": {
+            "moisturized_amount": 6
+          }
+        },
+        {
+          "name": "minecraft:farmland",
+          "states": {
+            "moisturized_amount": 7
+          }
+        }
+      ],
+      "may_replace": [
+        "minecraft:air",
+        {
+          "name": "minecraft:leaves",
+          "states": {
+            "old_leaf_type": "oak"
+          }
+        },
+        {
+          "name": "minecraft:leaves",
+          "states": {
+            "old_leaf_type": "spruce"
+          }
+        },
+        {
+          "name": "minecraft:leaves",
+          "states": {
+            "old_leaf_type": "birch"
+          }
+        },
+        {
+          "name": "minecraft:leaves",
+          "states": {
+            "old_leaf_type": "jungle"
+          }
+        },
+        {
+          "name": "minecraft:leaves2",
+          "states": {
+            "new_leaf_type": "acacia"
+          }
+        },
+        {
+          "name": "minecraft:leaves2",
+          "states": {
+            "new_leaf_type": "dark_oak"
+          }
+        }
+      ],
+      "may_grow_through": [
+        "minecraft:dirt",
+        "minecraft:grass",
+        {
+          "name": "minecraft:dirt",
+          "states": {
+            "dirt_type": "coarse"
+          }
+        }
+      ]
+    },
+    "source_file": "jungle_tree_feature.json"
+  },
+  {
+    "format_version": "1.13.0",
+    "minecraft:sequence_feature": {
+      "description": {
+        "identifier": "minecraft:jungle_tree_with_cocoa_feature"
+      },
+      "features": [
+        "minecraft:jungle_tree_feature",
+        "minecraft:optional_jungle_tree_cocoa_feature"
+      ]
+    },
+    "source_file": "jungle_tree_with_cocoa_feature.json"
+  },
+  {
+    "format_version": "1.13.0",
+    "minecraft:ore_feature": {
+      "description": {
+        "identifier": "minecraft:lapis_ore_feature"
+      },
+      "count": 7,
+      "replace_rules": [
+        {
+          "places_block": "minecraft:lapis_ore",
+          "may_replace": [
+            {
+              "name": "minecraft:stone"
+            }
+          ]
+        }
+      ]
+    },
+    "source_file": "lapis_ore_feature.json"
+  },
+  {
+    "format_version": "1.13.0",
+    "minecraft:tree_feature": {
+      "description": {
+        "identifier": "minecraft:mega_jungle_tree_feature"
+      },
+      "mega_trunk": {
+        "trunk_width": 2,
+        "trunk_height": {
+          "base": 10,
+          "intervals": [
+            3,
+            20
+          ]
+        },
+        "trunk_block": {
+          "name": "minecraft:log",
+          "states": {
+            "old_log_type": "jungle"
+          }
+        },
+        "trunk_decoration": {
+          "decoration_block": "minecraft:vine",
+          "decoration_chance": {
+            "numerator": 1,
+            "denominator": 3
+          }
+        },
+        "branches": {
+          "branch_length": 5,
+          "branch_slope": 0.5,
+          "branch_interval": {
+            "range_min": 2,
+            "range_max": 6
+          },
+          "branch_altitude_factor": {
+            "min": 0.5,
+            "max": 1
+          },
+          "branch_canopy": {
+            "mega_canopy": {
+              "canopy_height": {
+                "range_min": 2,
+                "range_max": 4
+              },
+              "base_radius": 1,
+              "simplify_canopy": true,
+              "leaf_block": {
+                "name": "minecraft:leaves",
+                "states": {
+                  "old_leaf_type": "jungle"
+                }
+              }
+            }
+          }
+        }
+      },
+      "mega_canopy": {
+        "canopy_height": 3,
+        "base_radius": 2,
+        "core_width": 2,
+        "leaf_block": {
+          "name": "minecraft:leaves",
+          "states": {
+            "old_leaf_type": "jungle"
+          }
+        }
+      },
+      "base_block": "minecraft:dirt",
+      "may_grow_on": [
+        "minecraft:grass",
+        "minecraft:dirt",
+        "minecraft:podzol",
+        {
+          "name": "minecraft:dirt",
+          "states": {
+            "dirt_type": "coarse"
+          }
+        }
+      ],
+      "may_replace": [
+        "minecraft:air",
+        {
+          "name": "minecraft:leaves",
+          "states": {
+            "old_leaf_type": "oak"
+          }
+        },
+        {
+          "name": "minecraft:leaves",
+          "states": {
+            "old_leaf_type": "spruce"
+          }
+        },
+        {
+          "name": "minecraft:leaves",
+          "states": {
+            "old_leaf_type": "birch"
+          }
+        },
+        {
+          "name": "minecraft:leaves",
+          "states": {
+            "old_leaf_type": "jungle"
+          }
+        },
+        {
+          "name": "minecraft:leaves2",
+          "states": {
+            "new_leaf_type": "acacia"
+          }
+        },
+        {
+          "name": "minecraft:leaves2",
+          "states": {
+            "new_leaf_type": "dark_oak"
+          }
+        }
+      ],
+      "may_grow_through": [
+        "minecraft:dirt",
+        "minecraft:grass",
+        {
+          "name": "minecraft:dirt",
+          "states": {
+            "dirt_type": "coarse"
+          }
+        }
+      ]
+    },
+    "source_file": "mega_jungle_tree_feature.json"
+  },
+  {
+    "format_version": "1.13.0",
+    "minecraft:tree_feature": {
+      "description": {
+        "identifier": "minecraft:mega_pine_tree_feature"
+      },
+      "mega_trunk": {
+        "trunk_width": 2,
+        "trunk_height": {
+          "base": 13,
+          "intervals": [
+            3,
+            15
+          ]
+        },
+        "trunk_block": {
+          "name": "minecraft:log",
+          "states": {
+            "old_log_type": "spruce"
+          }
+        }
+      },
+      "mega_pine_canopy": {
+        "canopy_height": {
+          "range_min": 3,
+          "range_max": 8
+        },
+        "base_radius": 0,
+        "radius_step_modifier": 3.5,
+        "core_width": 2,
+        "leaf_block": {
+          "name": "minecraft:leaves",
+          "states": {
+            "old_leaf_type": "spruce"
+          }
+        }
+      },
+      "base_block": "minecraft:podzol",
+      "base_cluster": {
+        "may_replace": [
+          "minecraft:grass",
+          {
+            "name": "minecraft:dirt",
+            "states": {
+              "dirt_type": "normal"
+            }
+          },
+          {
+            "name": "minecraft:dirt",
+            "states": {
+              "dirt_type": "coarse"
+            }
+          }
+        ],
+        "num_clusters": 5,
+        "cluster_radius": 2
+      },
+      "may_grow_on": [
+        "minecraft:grass",
+        "minecraft:dirt",
+        "minecraft:podzol",
+        {
+          "name": "minecraft:dirt",
+          "states": {
+            "dirt_type": "coarse"
+          }
+        }
+      ],
+      "may_replace": [
+        "minecraft:air",
+        {
+          "name": "minecraft:leaves",
+          "states": {
+            "old_leaf_type": "oak"
+          }
+        },
+        {
+          "name": "minecraft:leaves",
+          "states": {
+            "old_leaf_type": "spruce"
+          }
+        },
+        {
+          "name": "minecraft:leaves",
+          "states": {
+            "old_leaf_type": "birch"
+          }
+        },
+        {
+          "name": "minecraft:leaves",
+          "states": {
+            "old_leaf_type": "jungle"
+          }
+        },
+        {
+          "name": "minecraft:leaves2",
+          "states": {
+            "new_leaf_type": "acacia"
+          }
+        },
+        {
+          "name": "minecraft:leaves2",
+          "states": {
+            "new_leaf_type": "dark_oak"
+          }
+        }
+      ],
+      "may_grow_through": [
+        "minecraft:dirt",
+        "minecraft:grass",
+        {
+          "name": "minecraft:dirt",
+          "states": {
+            "dirt_type": "coarse"
+          }
+        }
+      ]
+    },
+    "source_file": "mega_pine_tree_feature.json"
+  },
+  {
+    "format_version": "1.13.0",
+    "minecraft:tree_feature": {
+      "description": {
+        "identifier": "minecraft:mega_spruce_tree_feature"
+      },
+      "mega_trunk": {
+        "trunk_width": 2,
+        "trunk_height": {
+          "base": 13,
+          "intervals": [
+            3,
+            15
+          ]
+        },
+        "trunk_block": {
+          "name": "minecraft:log",
+          "states": {
+            "old_log_type": "spruce"
+          }
+        }
+      },
+      "mega_pine_canopy": {
+        "canopy_height": {
+          "range_min": 13,
+          "range_max": 18
+        },
+        "base_radius": 0,
+        "radius_step_modifier": 3.5,
+        "core_width": 2,
+        "leaf_block": {
+          "name": "minecraft:leaves",
+          "states": {
+            "old_leaf_type": "spruce"
+          }
+        }
+      },
+      "base_block": "minecraft:podzol",
+      "base_cluster": {
+        "may_replace": [
+          "minecraft:grass",
+          {
+            "name": "minecraft:dirt",
+            "states": {
+              "dirt_type": "normal"
+            }
+          },
+          {
+            "name": "minecraft:dirt",
+            "states": {
+              "dirt_type": "coarse"
+            }
+          }
+        ],
+        "num_clusters": 5,
+        "cluster_radius": 2
+      },
+      "may_grow_on": [
+        "minecraft:grass",
+        "minecraft:dirt",
+        "minecraft:podzol",
+        {
+          "name": "minecraft:dirt",
+          "states": {
+            "dirt_type": "coarse"
+          }
+        }
+      ],
+      "may_replace": [
+        "minecraft:air",
+        {
+          "name": "minecraft:leaves",
+          "states": {
+            "old_leaf_type": "oak"
+          }
+        },
+        {
+          "name": "minecraft:leaves",
+          "states": {
+            "old_leaf_type": "spruce"
+          }
+        },
+        {
+          "name": "minecraft:leaves",
+          "states": {
+            "old_leaf_type": "birch"
+          }
+        },
+        {
+          "name": "minecraft:leaves",
+          "states": {
+            "old_leaf_type": "jungle"
+          }
+        },
+        {
+          "name": "minecraft:leaves2",
+          "states": {
+            "new_leaf_type": "acacia"
+          }
+        },
+        {
+          "name": "minecraft:leaves2",
+          "states": {
+            "new_leaf_type": "dark_oak"
+          }
+        }
+      ],
+      "may_grow_through": [
+        "minecraft:dirt",
+        "minecraft:grass",
+        {
+          "name": "minecraft:dirt",
+          "states": {
+            "dirt_type": "coarse"
+          }
+        }
+      ]
+    },
+    "source_file": "mega_spruce_tree_feature.json"
+  },
+  {
+    "format_version": "1.16.100",
+    "minecraft:nether_cave_carver_feature": {
+      "description": {
+        "identifier": "minecraft:nether_cave_carver_feature"
+      },
+      "fill_with": "minecraft:air",
+      "width_modifier": 0,
+      "skip_carve_chance": 5,
+      "y_scale": [
+        0.5,
+        0.5
+      ],
+      "height_limit": 120,
+      "horizontal_radius_multiplier": [
+        1,
+        1
+      ],
+      "vertical_radius_multiplier": [
+        1,
+        1
+      ],
+      "floor_level": [
+        -0.7,
+        -0.7
+      ]
+    },
+    "source_file": "nether_cave_carver_feature.json"
+  },
+  {
+    "format_version": "1.13.0",
+    "minecraft:ore_feature": {
+      "description": {
+        "identifier": "minecraft:nether_soul_sand_underground_feature"
+      },
+      "count": 12,
+      "replace_rules": [
+        {
+          "places_block": "minecraft:soul_sand",
+          "may_replace": [
+            {
+              "name": "minecraft:netherrack",
+              "states": {}
+            }
+          ]
+        }
+      ]
+    },
+    "source_file": "nether_soul_sand_underground_feature.json"
+  },
+  {
+    "format_version": "1.13.0",
+    "minecraft:single_block_feature": {
+      "description": {
+        "identifier": "minecraft:nether_sprouts_feature"
+      },
+      "places_block": {
+        "name": "minecraft:nether_sprouts"
+      },
+      "enforce_survivability_rules": true,
+      "enforce_placement_rules": true,
+      "may_replace": [
+        "minecraft:air"
+      ]
+    },
+    "source_file": "nether_sprouts_feature.json"
+  },
+  {
+    "format_version": "1.13.0",
+    "minecraft:scatter_feature": {
+      "description": {
+        "identifier": "minecraft:nether_sprouts_scatter_feature"
+      },
+      "iterations": 64,
+      "coordinate_eval_order": "zyx",
+      "x": {
+        "extent": [
+          -8,
+          8
+        ],
+        "distribution": "gaussian"
+      },
+      "y": {
+        "extent": [
+          -4,
+          4
+        ],
+        "distribution": "gaussian"
+      },
+      "z": {
+        "extent": [
+          -8,
+          8
+        ],
+        "distribution": "gaussian"
+      },
+      "project_input_to_floor": false,
+      "places_feature": "minecraft:nether_sprouts_feature"
+    },
+    "source_file": "nether_sprouts_scatter_feature.json"
+  },
+  {
+    "format_version": "1.13.0",
+    "minecraft:scatter_feature": {
+      "description": {
+        "identifier": "minecraft:noop_undecorated_jungle_tree_feature"
+      },
+      "iterations": 0,
+      "scatter_chance": 100,
+      "x": 0,
+      "z": 0,
+      "y": 0,
+      "project_input_to_floor": false,
+      "places_feature": "minecraft:select_undecorated_jungle_tree_feature"
+    },
+    "source_file": "noop_undecorated_jungle_tree_feature.json"
+  },
+  {
+    "format_version": "1.13.0",
+    "minecraft:tree_feature": {
+      "description": {
+        "identifier": "minecraft:oak_tree_feature"
+      },
+      "trunk": {
+        "trunk_height": {
+          "range_min": 4,
+          "range_max": 7
+        },
+        "trunk_block": {
+          "name": "minecraft:log",
+          "states": {
+            "old_log_type": "oak"
+          }
+        }
+      },
+      "canopy": {
+        "canopy_offset": {
+          "min": -3,
+          "max": 0
+        },
+        "variation_chance": [
+          {
+            "numerator": 1,
+            "denominator": 2
+          },
+          {
+            "numerator": 1,
+            "denominator": 2
+          },
+          {
+            "numerator": 1,
+            "denominator": 2
+          },
+          {
+            "numerator": 1,
+            "denominator": 1
+          }
+        ],
+        "leaf_block": {
+          "name": "minecraft:leaves",
+          "states": {
+            "old_leaf_type": "oak"
+          }
+        }
+      },
+      "base_block": [
+        "minecraft:dirt",
+        {
+          "name": "minecraft:dirt",
+          "states": {
+            "dirt_type": "coarse"
+          }
+        }
+      ],
+      "may_grow_on": [
+        "minecraft:dirt",
+        "minecraft:grass",
+        "minecraft:podzol",
+        {
+          "name": "minecraft:dirt",
+          "states": {
+            "dirt_type": "coarse"
+          }
+        },
+        {
+          "name": "minecraft:farmland",
+          "states": {
+            "moisturized_amount": 0
+          }
+        },
+        {
+          "name": "minecraft:farmland",
+          "states": {
+            "moisturized_amount": 1
+          }
+        },
+        {
+          "name": "minecraft:farmland",
+          "states": {
+            "moisturized_amount": 2
+          }
+        },
+        {
+          "name": "minecraft:farmland",
+          "states": {
+            "moisturized_amount": 3
+          }
+        },
+        {
+          "name": "minecraft:farmland",
+          "states": {
+            "moisturized_amount": 4
+          }
+        },
+        {
+          "name": "minecraft:farmland",
+          "states": {
+            "moisturized_amount": 5
+          }
+        },
+        {
+          "name": "minecraft:farmland",
+          "states": {
+            "moisturized_amount": 6
+          }
+        },
+        {
+          "name": "minecraft:farmland",
+          "states": {
+            "moisturized_amount": 7
+          }
+        }
+      ],
+      "may_replace": [
+        "minecraft:air",
+        {
+          "name": "minecraft:leaves",
+          "states": {
+            "old_leaf_type": "oak"
+          }
+        },
+        {
+          "name": "minecraft:leaves",
+          "states": {
+            "old_leaf_type": "spruce"
+          }
+        },
+        {
+          "name": "minecraft:leaves",
+          "states": {
+            "old_leaf_type": "birch"
+          }
+        },
+        {
+          "name": "minecraft:leaves",
+          "states": {
+            "old_leaf_type": "jungle"
+          }
+        },
+        {
+          "name": "minecraft:leaves2",
+          "states": {
+            "new_leaf_type": "acacia"
+          }
+        },
+        {
+          "name": "minecraft:leaves2",
+          "states": {
+            "new_leaf_type": "dark_oak"
+          }
+        }
+      ],
+      "may_grow_through": [
+        "minecraft:dirt",
+        "minecraft:grass",
+        {
+          "name": "minecraft:dirt",
+          "states": {
+            "dirt_type": "coarse"
+          }
+        }
+      ]
+    },
+    "source_file": "oak_tree_feature.json"
+  },
+  {
+    "format_version": "1.13.0",
+    "minecraft:aggregate_feature": {
+      "description": {
+        "identifier": "minecraft:oak_tree_with_beehive_feature"
+      },
+      "early_out": "first_failure",
+      "features": [
+        "minecraft:oak_tree_feature",
+        "minecraft:beehive_search_feature"
+      ]
+    },
+    "source_file": "oak_tree_with_beehive_feature.json"
+  },
+  {
+    "format_version": "1.13.0",
+    "minecraft:aggregate_feature": {
+      "description": {
+        "identifier": "minecraft:oak_tree_with_optional_beehive_feature"
+      },
+      "early_out": "first_failure",
+      "features": [
+        "minecraft:oak_tree_feature",
+        "minecraft:optional_beehive_feature"
+      ]
+    },
+    "source_file": "oak_tree_with_optional_beehive_feature.json"
+  },
+  {
+    "format_version": "1.13.0",
+    "minecraft:tree_feature": {
+      "description": {
+        "identifier": "minecraft:oak_tree_with_vines_feature"
+      },
+      "trunk": {
+        "trunk_height": {
+          "range_min": 4,
+          "range_max": 7
+        },
+        "trunk_block": {
+          "name": "minecraft:log",
+          "states": {
+            "old_log_type": "oak"
+          }
+        },
+        "trunk_decoration": {
+          "decoration_chance": 100,
+          "decoration_block": "minecraft:vine"
+        }
+      },
+      "canopy": {
+        "canopy_offset": {
+          "min": -3,
+          "max": 0
+        },
+        "variation_chance": [
+          {
+            "numerator": 1,
+            "denominator": 2
+          },
+          {
+            "numerator": 1,
+            "denominator": 2
+          },
+          {
+            "numerator": 1,
+            "denominator": 2
+          },
+          {
+            "numerator": 1,
+            "denominator": 1
+          }
+        ],
+        "leaf_block": {
+          "name": "minecraft:leaves",
+          "states": {
+            "old_leaf_type": "oak"
+          }
+        }
+      },
+      "base_block": [
+        "minecraft:dirt",
+        {
+          "name": "minecraft:dirt",
+          "states": {
+            "dirt_type": "coarse"
+          }
+        }
+      ],
+      "may_grow_on": [
+        "minecraft:dirt",
+        "minecraft:grass",
+        "minecraft:podzol",
+        {
+          "name": "minecraft:dirt",
+          "states": {
+            "dirt_type": "coarse"
+          }
+        },
+        {
+          "name": "minecraft:farmland",
+          "states": {
+            "moisturized_amount": 0
+          }
+        },
+        {
+          "name": "minecraft:farmland",
+          "states": {
+            "moisturized_amount": 1
+          }
+        },
+        {
+          "name": "minecraft:farmland",
+          "states": {
+            "moisturized_amount": 2
+          }
+        },
+        {
+          "name": "minecraft:farmland",
+          "states": {
+            "moisturized_amount": 3
+          }
+        },
+        {
+          "name": "minecraft:farmland",
+          "states": {
+            "moisturized_amount": 4
+          }
+        },
+        {
+          "name": "minecraft:farmland",
+          "states": {
+            "moisturized_amount": 5
+          }
+        },
+        {
+          "name": "minecraft:farmland",
+          "states": {
+            "moisturized_amount": 6
+          }
+        },
+        {
+          "name": "minecraft:farmland",
+          "states": {
+            "moisturized_amount": 7
+          }
+        }
+      ],
+      "may_replace": [
+        "minecraft:air",
+        {
+          "name": "minecraft:leaves",
+          "states": {
+            "old_leaf_type": "oak"
+          }
+        },
+        {
+          "name": "minecraft:leaves",
+          "states": {
+            "old_leaf_type": "spruce"
+          }
+        },
+        {
+          "name": "minecraft:leaves",
+          "states": {
+            "old_leaf_type": "birch"
+          }
+        },
+        {
+          "name": "minecraft:leaves",
+          "states": {
+            "old_leaf_type": "jungle"
+          }
+        },
+        {
+          "name": "minecraft:leaves2",
+          "states": {
+            "new_leaf_type": "acacia"
+          }
+        },
+        {
+          "name": "minecraft:leaves2",
+          "states": {
+            "new_leaf_type": "dark_oak"
+          }
+        }
+      ],
+      "may_grow_through": [
+        "minecraft:dirt",
+        "minecraft:grass",
+        {
+          "name": "minecraft:dirt",
+          "states": {
+            "dirt_type": "coarse"
+          }
+        }
+      ]
+    },
+    "source_file": "oak_tree_with_vines_feature.json"
+  },
+  {
+    "format_version": "1.13.0",
+    "minecraft:scatter_feature": {
+      "description": {
+        "identifier": "minecraft:optional_beehive_feature"
+      },
+      "iterations": 1,
+      "scatter_chance": "query.has_biome_tag('bee_habitat') ? (query.has_biome_tag('plains') || query.has_biome_tag('sunflower_plains') ? 5.0 : (query.has_biome_tag('flower_forest') ? 3.0 : (query.has_biome_tag('birch_forest') || query.has_biome_tag('birch_forest_hills') || query.has_biome_tag('birch_forest_mutated') || query.has_biome_tag('forest') || query.has_biome_tag('forest_mutated') ? 0.035 : 0.0))) : 0.0",
+      "x": 0,
+      "z": 0,
+      "y": 0,
+      "project_input_to_floor": false,
+      "places_feature": "minecraft:beehive_search_feature"
+    },
+    "source_file": "optional_beehive_feature.json"
+  },
+  {
+    "format_version": "1.13.0",
+    "minecraft:scatter_feature": {
+      "description": {
+        "identifier": "minecraft:optional_fallen_birch_tree_feature"
+      },
+      "iterations": 1,
+      "scatter_chance": {
+        "numerator": 1,
+        "denominator": 80
+      },
+      "x": 0,
+      "z": 0,
+      "y": 0,
+      "project_input_to_floor": false,
+      "places_feature": "minecraft:fallen_birch_tree_feature"
+    },
+    "source_file": "optional_fallen_birch_tree_feature.json"
+  },
+  {
+    "format_version": "1.13.0",
+    "minecraft:scatter_feature": {
+      "description": {
+        "identifier": "minecraft:optional_fallen_jungle_tree_feature"
+      },
+      "iterations": 1,
+      "scatter_chance": {
+        "numerator": 1,
+        "denominator": 80
+      },
+      "x": 0,
+      "z": 0,
+      "y": 0,
+      "project_input_to_floor": false,
+      "places_feature": "minecraft:fallen_jungle_tree_feature"
+    },
+    "source_file": "optional_fallen_jungle_tree_feature.json"
+  },
+  {
+    "format_version": "1.13.0",
+    "minecraft:scatter_feature": {
+      "description": {
+        "identifier": "minecraft:optional_fallen_oak_tree_feature"
+      },
+      "iterations": 1,
+      "scatter_chance": {
+        "numerator": 1,
+        "denominator": 80
+      },
+      "x": 0,
+      "z": 0,
+      "y": 0,
+      "project_input_to_floor": false,
+      "places_feature": "minecraft:fallen_oak_tree_feature"
+    },
+    "source_file": "optional_fallen_oak_tree_feature.json"
+  },
+  {
+    "format_version": "1.13.0",
+    "minecraft:scatter_feature": {
+      "description": {
+        "identifier": "minecraft:optional_fallen_spruce_tree_feature"
+      },
+      "iterations": 1,
+      "scatter_chance": {
+        "numerator": 1,
+        "denominator": 80
+      },
+      "x": 0,
+      "z": 0,
+      "y": 0,
+      "project_input_to_floor": false,
+      "places_feature": "minecraft:fallen_spruce_tree_feature"
+    },
+    "source_file": "optional_fallen_spruce_tree_feature.json"
+  },
+  {
+    "format_version": "1.13.0",
+    "minecraft:scatter_feature": {
+      "description": {
+        "identifier": "minecraft:optional_fallen_super_birch_tree_feature"
+      },
+      "iterations": 1,
+      "scatter_chance": {
+        "numerator": 1,
+        "denominator": 80
+      },
+      "x": 0,
+      "z": 0,
+      "y": 0,
+      "project_input_to_floor": false,
+      "places_feature": "minecraft:fallen_super_birch_tree_feature"
+    },
+    "source_file": "optional_fallen_super_birch_tree_feature.json"
+  },
+  {
+    "format_version": "1.13.0",
+    "minecraft:scatter_feature": {
+      "description": {
+        "identifier": "minecraft:optional_ferns_feature"
+      },
+      "iterations": 1,
+      "scatter_chance": {
+        "numerator": 1,
+        "denominator": 4
+      },
+      "x": 0,
+      "z": 0,
+      "y": 0,
+      "project_input_to_floor": false,
+      "places_feature": "minecraft:scatter_fern_feature"
+    },
+    "source_file": "optional_ferns_feature.json"
+  },
+  {
+    "format_version": "1.13.0",
+    "minecraft:scatter_feature": {
+      "description": {
+        "identifier": "minecraft:optional_jungle_tree_cocoa_feature"
+      },
+      "iterations": 1,
+      "scatter_chance": {
+        "numerator": 1,
+        "denominator": 5
+      },
+      "x": 0,
+      "z": 0,
+      "y": 0,
+      "project_input_to_floor": false,
+      "places_feature": "minecraft:scatter_jungle_tree_cocoa_feature"
+    },
+    "source_file": "optional_jungle_tree_cocoa_feature.json"
+  },
+  {
+    "format_version": "1.13.0",
+    "minecraft:scatter_feature": {
+      "description": {
+        "identifier": "minecraft:optional_log_brown_mushroom_feature"
+      },
+      "iterations": 1,
+      "scatter_chance": 50,
+      "x": 0,
+      "z": 0,
+      "y": 0,
+      "project_input_to_floor": false,
+      "places_feature": "minecraft:brown_mushroom_feature"
+    },
+    "source_file": "optional_log_brown_mushroom_feature.json"
+  },
+  {
+    "format_version": "1.13.0",
+    "minecraft:scatter_feature": {
+      "description": {
+        "identifier": "minecraft:optional_log_mushrooms_feature"
+      },
+      "iterations": 1,
+      "scatter_chance": {
+        "numerator": 1,
+        "denominator": 10
+      },
+      "x": 0,
+      "z": 0,
+      "y": 1,
+      "project_input_to_floor": false,
+      "places_feature": "minecraft:select_log_mushroom_feature"
+    },
+    "source_file": "optional_log_mushrooms_feature.json"
+  },
+  {
+    "format_version": "1.13.0",
+    "minecraft:scatter_feature": {
+      "description": {
+        "identifier": "minecraft:optional_lower_cocoa_feature"
+      },
+      "iterations": 1,
+      "scatter_chance": {
+        "numerator": 1,
+        "denominator": 4
+      },
+      "x": 0,
+      "z": 0,
+      "y": 0,
+      "project_input_to_floor": false,
+      "places_feature": "minecraft:select_cocoa_feature"
+    },
+    "source_file": "optional_lower_cocoa_feature.json"
+  },
+  {
+    "format_version": "1.13.0",
+    "minecraft:scatter_feature": {
+      "description": {
+        "identifier": "minecraft:optional_oak_tree_with_vines_feature"
+      },
+      "iterations": 1,
+      "scatter_chance": {
+        "numerator": 1,
+        "denominator": 12
+      },
+      "x": 0,
+      "z": 0,
+      "y": 0,
+      "project_input_to_floor": false,
+      "places_feature": "minecraft:oak_tree_with_vines_feature"
+    },
+    "source_file": "optional_oak_tree_with_vines_feature.json"
+  },
+  {
+    "format_version": "1.13.0",
+    "minecraft:scatter_feature": {
+      "description": {
+        "identifier": "minecraft:optional_podzol_feature"
+      },
+      "iterations": 1,
+      "scatter_chance": 20,
+      "x": 0,
+      "z": 0,
+      "y": 0,
+      "project_input_to_floor": false,
+      "places_feature": "minecraft:podzol_area_feature"
+    },
+    "source_file": "optional_podzol_feature.json"
+  },
+  {
+    "format_version": "1.13.0",
+    "minecraft:scatter_feature": {
+      "description": {
+        "identifier": "minecraft:optional_roofed_tree_with_vines_feature"
+      },
+      "iterations": 1,
+      "scatter_chance": {
+        "numerator": 1,
+        "denominator": 6
+      },
+      "x": 0,
+      "z": 0,
+      "y": 0,
+      "project_input_to_floor": false,
+      "places_feature": "minecraft:roofed_tree_with_vines_feature"
+    },
+    "source_file": "optional_roofed_tree_with_vines_feature.json"
+  },
+  {
+    "format_version": "1.13.0",
+    "minecraft:scatter_feature": {
+      "description": {
+        "identifier": "minecraft:optional_spruce_tree_with_vines_feature"
+      },
+      "iterations": 1,
+      "scatter_chance": {
+        "numerator": 1,
+        "denominator": 12
+      },
+      "x": 0,
+      "z": 0,
+      "y": 0,
+      "project_input_to_floor": false,
+      "places_feature": "minecraft:spruce_tree_with_vines_feature"
+    },
+    "source_file": "optional_spruce_tree_with_vines_feature.json"
+  },
+  {
+    "format_version": "1.13.0",
+    "minecraft:scatter_feature": {
+      "description": {
+        "identifier": "minecraft:optional_tall_grass_feature"
+      },
+      "iterations": 1,
+      "scatter_chance": {
+        "numerator": 1,
+        "denominator": 5
+      },
+      "x": 0,
+      "z": 0,
+      "y": 0,
+      "project_input_to_floor": false,
+      "places_feature": "minecraft:scatter_tall_grass_feature"
+    },
+    "source_file": "optional_tall_grass_feature.json"
+  },
+  {
+    "format_version": "1.13.0",
+    "minecraft:scatter_feature": {
+      "description": {
+        "identifier": "minecraft:optional_undecorated_jungle_tree_with_vines_feature"
+      },
+      "iterations": 1,
+      "scatter_chance": {
+        "numerator": 1,
+        "denominator": 12
+      },
+      "x": 0,
+      "z": 0,
+      "y": 0,
+      "project_input_to_floor": false,
+      "places_feature": "minecraft:undecorated_jungle_tree_with_vines_feature"
+    },
+    "source_file": "optional_undecorated_jungle_tree_with_vines_feature.json"
+  },
+  {
+    "format_version": "1.13.0",
+    "minecraft:scatter_feature": {
+      "description": {
+        "identifier": "minecraft:optional_upper_cocoa_feature"
+      },
+      "iterations": 1,
+      "scatter_chance": {
+        "numerator": 1,
+        "denominator": 3
+      },
+      "x": 0,
+      "z": 0,
+      "y": 0,
+      "project_input_to_floor": false,
+      "places_feature": "minecraft:select_cocoa_feature"
+    },
+    "source_file": "optional_upper_cocoa_feature.json"
+  },
+  {
+    "format_version": "1.13.0",
+    "minecraft:tree_feature": {
+      "description": {
+        "identifier": "minecraft:pine_tree_feature"
+      },
+      "trunk": {
+        "trunk_height": {
+          "range_min": 7,
+          "range_max": 12
+        },
+        "trunk_block": {
+          "name": "minecraft:log",
+          "states": {
+            "old_log_type": "spruce"
+          }
+        }
+      },
+      "pine_canopy": {
+        "base_radius": 1,
+        "canopy_height": {
+          "range_min": 3,
+          "range_max": 5
+        },
+        "leaf_block": {
+          "name": "minecraft:leaves",
+          "states": {
+            "old_leaf_type": "spruce"
+          }
+        }
+      },
+      "base_block": [
+        "minecraft:dirt",
+        {
+          "name": "minecraft:dirt",
+          "states": {
+            "dirt_type": "coarse"
+          }
+        }
+      ],
+      "may_grow_on": [
+        "minecraft:dirt",
+        "minecraft:grass",
+        {
+          "name": "minecraft:dirt",
+          "states": {
+            "dirt_type": "coarse"
+          }
+        }
+      ],
+      "may_replace": [
+        "minecraft:air",
+        {
+          "name": "minecraft:leaves",
+          "states": {
+            "old_leaf_type": "oak"
+          }
+        },
+        {
+          "name": "minecraft:leaves",
+          "states": {
+            "old_leaf_type": "spruce"
+          }
+        },
+        {
+          "name": "minecraft:leaves",
+          "states": {
+            "old_leaf_type": "birch"
+          }
+        },
+        {
+          "name": "minecraft:leaves",
+          "states": {
+            "old_leaf_type": "jungle"
+          }
+        },
+        {
+          "name": "minecraft:leaves2",
+          "states": {
+            "new_leaf_type": "acacia"
+          }
+        },
+        {
+          "name": "minecraft:leaves2",
+          "states": {
+            "new_leaf_type": "dark_oak"
+          }
+        }
+      ]
+    },
+    "source_file": "pine_tree_feature.json"
+  },
+  {
+    "format_version": "1.16.0",
+    "minecraft:weighted_random_feature": {
+      "description": {
+        "identifier": "minecraft:random_oak_tree_from_sapling_feature"
+      },
+      "features": [
+        [
+          "minecraft:select_standing_oak_tree_feature",
+          9
+        ],
+        [
+          "minecraft:fancy_oak_tree_feature",
+          1
+        ]
+      ]
+    },
+    "source_file": "random_oak_tree_from_sapling_feature.json"
+  },
+  {
+    "format_version": "1.16.0",
+    "minecraft:weighted_random_feature": {
+      "description": {
+        "identifier": "minecraft:random_oak_tree_with_beehive_from_sapling_feature"
+      },
+      "features": [
+        [
+          "minecraft:oak_tree_with_beehive_feature",
+          9
+        ],
+        [
+          "minecraft:fancy_oak_tree_with_beehive_feature",
+          1
+        ]
+      ]
+    },
+    "source_file": "random_oak_tree_with_beehive_from_sapling_feature.json"
+  },
+  {
+    "format_version": "1.16.0",
+    "minecraft:weighted_random_feature": {
+      "description": {
+        "identifier": "minecraft:random_roofed_forest_feature"
+      },
+      "features": [
+        [
+          "minecraft:huge_mushroom_feature",
+          75
+        ],
+        [
+          "minecraft:select_roofed_tree_feature",
+          630
+        ],
+        [
+          "minecraft:select_birch_tree_feature",
+          70
+        ],
+        [
+          "minecraft:fancy_oak_tree_feature",
+          30
+        ],
+        [
+          "minecraft:select_oak_tree_feature",
+          195
+        ]
+      ]
+    },
+    "source_file": "random_roofed_forest_feature.json"
+  },
+  {
+    "format_version": "1.16.0",
+    "minecraft:aggregate_feature": {
+      "description": {
+        "identifier": "minecraft:random_roofed_forest_feature_with_decoration_feature"
+      },
+      "early_out": "none",
+      "features": [
+        "minecraft:random_roofed_forest_feature",
+        "minecraft:scatter_tall_grass_around_forest_foliage_feature"
+      ]
+    },
+    "source_file": "random_roofed_forest_feature_with_decoration_feature.json"
+  },
+  {
+    "format_version": "1.13.0",
+    "minecraft:ore_feature": {
+      "description": {
+        "identifier": "minecraft:redstone_ore_feature"
+      },
+      "count": 8,
+      "replace_rules": [
+        {
+          "places_block": "minecraft:redstone_ore",
+          "may_replace": [
+            {
+              "name": "minecraft:stone"
+            }
+          ]
+        }
+      ]
+    },
+    "source_file": "redstone_ore_feature.json"
+  },
+  {
+    "format_version": "1.13.0",
+    "minecraft:tree_feature": {
+      "description": {
+        "identifier": "minecraft:roofed_tree_feature"
+      },
+      "acacia_trunk": {
+        "trunk_width": 2,
+        "trunk_height": {
+          "base": 6,
+          "intervals": [
+            3,
+            2
+          ]
+        },
+        "trunk_block": {
+          "name": "minecraft:log2",
+          "states": {
+            "new_log_type": "dark_oak"
+          }
+        },
+        "trunk_lean": {
+          "allow_diagonal_growth": false,
+          "lean_height": {
+            "range_min": 0,
+            "range_max": 4
+          },
+          "lean_steps": {
+            "range_min": 0,
+            "range_max": 3
+          }
+        },
+        "branches": {
+          "branch_chance": {
+            "numerator": 1,
+            "denominator": 3
+          },
+          "branch_length": {
+            "range_min": 2,
+            "range_max": 5
+          },
+          "branch_position": 1,
+          "branch_canopy": {
+            "acacia_canopy": {
+              "canopy_size": 2,
+              "leaf_block": {
+                "name": "minecraft:leaves2",
+                "states": {
+                  "new_leaf_type": "dark_oak"
+                }
+              },
+              "simplify_canopy": true
+            }
+          }
+        }
+      },
+      "roofed_canopy": {
+        "canopy_height": 4,
+        "core_width": 2,
+        "outer_radius": 2,
+        "inner_radius": 3,
+        "leaf_block": {
+          "name": "minecraft:leaves2",
+          "states": {
+            "new_leaf_type": "dark_oak"
+          }
+        }
+      },
+      "base_block": [
+        "minecraft:dirt",
+        {
+          "name": "minecraft:dirt",
+          "states": {
+            "dirt_type": "coarse"
+          }
+        }
+      ],
+      "may_grow_on": [
+        "minecraft:dirt",
+        "minecraft:grass",
+        "minecraft:podzol",
+        {
+          "name": "minecraft:dirt",
+          "states": {
+            "dirt_type": "coarse"
+          }
+        },
+        {
+          "name": "minecraft:farmland",
+          "states": {
+            "moisturized_amount": 0
+          }
+        },
+        {
+          "name": "minecraft:farmland",
+          "states": {
+            "moisturized_amount": 1
+          }
+        },
+        {
+          "name": "minecraft:farmland",
+          "states": {
+            "moisturized_amount": 2
+          }
+        },
+        {
+          "name": "minecraft:farmland",
+          "states": {
+            "moisturized_amount": 3
+          }
+        },
+        {
+          "name": "minecraft:farmland",
+          "states": {
+            "moisturized_amount": 4
+          }
+        },
+        {
+          "name": "minecraft:farmland",
+          "states": {
+            "moisturized_amount": 5
+          }
+        },
+        {
+          "name": "minecraft:farmland",
+          "states": {
+            "moisturized_amount": 6
+          }
+        },
+        {
+          "name": "minecraft:farmland",
+          "states": {
+            "moisturized_amount": 7
+          }
+        }
+      ],
+      "may_replace": [
+        "minecraft:air",
+        {
+          "name": "minecraft:leaves",
+          "states": {
+            "old_leaf_type": "oak"
+          }
+        },
+        {
+          "name": "minecraft:leaves",
+          "states": {
+            "old_leaf_type": "spruce"
+          }
+        },
+        {
+          "name": "minecraft:leaves",
+          "states": {
+            "old_leaf_type": "birch"
+          }
+        },
+        {
+          "name": "minecraft:leaves",
+          "states": {
+            "old_leaf_type": "jungle"
+          }
+        },
+        {
+          "name": "minecraft:leaves2",
+          "states": {
+            "new_leaf_type": "acacia"
+          }
+        },
+        {
+          "name": "minecraft:leaves2",
+          "states": {
+            "new_leaf_type": "dark_oak"
+          }
+        }
+      ],
+      "may_grow_through": [
+        "minecraft:dirt",
+        "minecraft:grass",
+        {
+          "name": "minecraft:dirt",
+          "states": {
+            "dirt_type": "coarse"
+          }
+        }
+      ]
+    },
+    "source_file": "roofed_tree_feature.json"
+  },
+  {
+    "format_version": "1.13.0",
+    "minecraft:tree_feature": {
+      "description": {
+        "identifier": "minecraft:roofed_tree_with_vines_feature"
+      },
+      "acacia_trunk": {
+        "trunk_width": 2,
+        "trunk_height": {
+          "base": 6,
+          "intervals": [
+            3,
+            2
+          ]
+        },
+        "trunk_block": {
+          "name": "minecraft:log2",
+          "states": {
+            "new_log_type": "dark_oak"
+          }
+        },
+        "trunk_lean": {
+          "allow_diagonal_growth": false,
+          "lean_height": {
+            "range_min": 0,
+            "range_max": 4
+          },
+          "lean_steps": {
+            "range_min": 0,
+            "range_max": 3
+          }
+        },
+        "trunk_decoration": {
+          "decoration_block": "minecraft:vine",
+          "decoration_chance": {
+            "numerator": 6,
+            "denominator": 7
+          }
+        },
+        "branches": {
+          "branch_chance": {
+            "numerator": 1,
+            "denominator": 3
+          },
+          "branch_length": {
+            "range_min": 2,
+            "range_max": 5
+          },
+          "branch_position": 1,
+          "branch_canopy": {
+            "acacia_canopy": {
+              "canopy_size": 2,
+              "leaf_block": {
+                "name": "minecraft:leaves2",
+                "states": {
+                  "new_leaf_type": "dark_oak"
+                }
+              },
+              "simplify_canopy": true
+            }
+          }
+        }
+      },
+      "roofed_canopy": {
+        "canopy_height": 4,
+        "core_width": 2,
+        "outer_radius": 2,
+        "inner_radius": 3,
+        "leaf_block": {
+          "name": "minecraft:leaves2",
+          "states": {
+            "new_leaf_type": "dark_oak"
+          }
+        }
+      },
+      "base_block": [
+        "minecraft:dirt",
+        {
+          "name": "minecraft:dirt",
+          "states": {
+            "dirt_type": "coarse"
+          }
+        }
+      ],
+      "may_grow_on": [
+        "minecraft:dirt",
+        "minecraft:grass",
+        "minecraft:podzol",
+        {
+          "name": "minecraft:dirt",
+          "states": {
+            "dirt_type": "coarse"
+          }
+        },
+        {
+          "name": "minecraft:farmland",
+          "states": {
+            "moisturized_amount": 0
+          }
+        },
+        {
+          "name": "minecraft:farmland",
+          "states": {
+            "moisturized_amount": 1
+          }
+        },
+        {
+          "name": "minecraft:farmland",
+          "states": {
+            "moisturized_amount": 2
+          }
+        },
+        {
+          "name": "minecraft:farmland",
+          "states": {
+            "moisturized_amount": 3
+          }
+        },
+        {
+          "name": "minecraft:farmland",
+          "states": {
+            "moisturized_amount": 4
+          }
+        },
+        {
+          "name": "minecraft:farmland",
+          "states": {
+            "moisturized_amount": 5
+          }
+        },
+        {
+          "name": "minecraft:farmland",
+          "states": {
+            "moisturized_amount": 6
+          }
+        },
+        {
+          "name": "minecraft:farmland",
+          "states": {
+            "moisturized_amount": 7
+          }
+        }
+      ],
+      "may_replace": [
+        "minecraft:air",
+        {
+          "name": "minecraft:leaves",
+          "states": {
+            "old_leaf_type": "oak"
+          }
+        },
+        {
+          "name": "minecraft:leaves",
+          "states": {
+            "old_leaf_type": "spruce"
+          }
+        },
+        {
+          "name": "minecraft:leaves",
+          "states": {
+            "old_leaf_type": "birch"
+          }
+        },
+        {
+          "name": "minecraft:leaves",
+          "states": {
+            "old_leaf_type": "jungle"
+          }
+        },
+        {
+          "name": "minecraft:leaves2",
+          "states": {
+            "new_leaf_type": "acacia"
+          }
+        },
+        {
+          "name": "minecraft:leaves2",
+          "states": {
+            "new_leaf_type": "dark_oak"
+          }
+        }
+      ],
+      "may_grow_through": [
+        "minecraft:dirt",
+        "minecraft:grass",
+        {
+          "name": "minecraft:dirt",
+          "states": {
+            "dirt_type": "coarse"
+          }
+        }
+      ]
+    },
+    "source_file": "roofed_tree_with_vines_feature.json"
+  },
+  {
+    "format_version": "1.13.0",
+    "minecraft:tree_feature": {
+      "description": {
+        "identifier": "minecraft:savanna_tree_feature"
+      },
+      "acacia_trunk": {
+        "trunk_width": 1,
+        "trunk_height": {
+          "base": 5,
+          "intervals": [
+            3,
+            3
+          ]
+        },
+        "trunk_block": {
+          "name": "minecraft:log2",
+          "states": {
+            "new_log_type": "acacia"
+          }
+        },
+        "trunk_lean": {
+          "allow_diagonal_growth": true,
+          "lean_height": {
+            "range_min": 1,
+            "range_max": 5
+          },
+          "lean_steps": {
+            "range_min": 1,
+            "range_max": 4
+          }
+        },
+        "branches": {
+          "branch_chance": 100,
+          "branch_length": {
+            "range_min": 1,
+            "range_max": 4
+          },
+          "branch_position": {
+            "range_min": 1,
+            "range_max": 3
+          },
+          "branch_canopy": {
+            "acacia_canopy": {
+              "canopy_size": 2,
+              "leaf_block": {
+                "name": "minecraft:leaves2",
+                "states": {
+                  "new_leaf_type": "acacia"
+                }
+              },
+              "simplify_canopy": true
+            }
+          }
+        }
+      },
+      "acacia_canopy": {
+        "canopy_size": 3,
+        "leaf_block": {
+          "name": "minecraft:leaves2",
+          "states": {
+            "new_leaf_type": "acacia"
+          }
+        }
+      },
+      "base_block": [
+        "minecraft:dirt",
+        {
+          "name": "minecraft:dirt",
+          "states": {
+            "dirt_type": "coarse"
+          }
+        }
+      ],
+      "may_grow_on": [
+        "minecraft:dirt",
+        "minecraft:grass",
+        "minecraft:podzol",
+        {
+          "name": "minecraft:dirt",
+          "states": {
+            "dirt_type": "coarse"
+          }
+        },
+        {
+          "name": "minecraft:farmland",
+          "states": {
+            "moisturized_amount": 0
+          }
+        },
+        {
+          "name": "minecraft:farmland",
+          "states": {
+            "moisturized_amount": 1
+          }
+        },
+        {
+          "name": "minecraft:farmland",
+          "states": {
+            "moisturized_amount": 2
+          }
+        },
+        {
+          "name": "minecraft:farmland",
+          "states": {
+            "moisturized_amount": 3
+          }
+        },
+        {
+          "name": "minecraft:farmland",
+          "states": {
+            "moisturized_amount": 4
+          }
+        },
+        {
+          "name": "minecraft:farmland",
+          "states": {
+            "moisturized_amount": 5
+          }
+        },
+        {
+          "name": "minecraft:farmland",
+          "states": {
+            "moisturized_amount": 6
+          }
+        },
+        {
+          "name": "minecraft:farmland",
+          "states": {
+            "moisturized_amount": 7
+          }
+        }
+      ],
+      "may_replace": [
+        "minecraft:air",
+        {
+          "name": "minecraft:leaves",
+          "states": {
+            "old_leaf_type": "oak"
+          }
+        },
+        {
+          "name": "minecraft:leaves",
+          "states": {
+            "old_leaf_type": "spruce"
+          }
+        },
+        {
+          "name": "minecraft:leaves",
+          "states": {
+            "old_leaf_type": "birch"
+          }
+        },
+        {
+          "name": "minecraft:leaves",
+          "states": {
+            "old_leaf_type": "jungle"
+          }
+        },
+        {
+          "name": "minecraft:leaves2",
+          "states": {
+            "new_leaf_type": "acacia"
+          }
+        },
+        {
+          "name": "minecraft:leaves2",
+          "states": {
+            "new_leaf_type": "dark_oak"
+          }
+        }
+      ],
+      "may_grow_through": [
+        "minecraft:dirt",
+        "minecraft:grass",
+        {
+          "name": "minecraft:dirt",
+          "states": {
+            "dirt_type": "coarse"
+          }
+        }
+      ]
+    },
+    "source_file": "savanna_tree_feature.json"
+  },
+  {
+    "format_version": "1.13.0",
+    "minecraft:scatter_feature": {
+      "description": {
+        "identifier": "minecraft:scatter_fern_feature"
+      },
+      "iterations": 90,
+      "x": {
+        "distribution": "gaussian",
+        "extent": [
+          -8,
+          8
+        ]
+      },
+      "y": {
+        "distribution": "gaussian",
+        "extent": [
+          -4,
+          4
+        ]
+      },
+      "z": {
+        "distribution": "gaussian",
+        "extent": [
+          -8,
+          8
+        ]
+      },
+      "coordinate_eval_order": "zyx",
+      "places_feature": "minecraft:fern_feature"
+    },
+    "source_file": "scatter_fern_feature.json"
+  },
+  {
+    "format_version": "1.13.0",
+    "minecraft:aggregate_feature": {
+      "description": {
+        "identifier": "minecraft:scatter_jungle_tree_cocoa_feature"
+      },
+      "features": [
+        "minecraft:scatter_jungle_tree_lower_cocoa_feature",
+        "minecraft:scatter_jungle_tree_upper_cocoa_feature"
+      ]
+    },
+    "source_file": "scatter_jungle_tree_cocoa_feature.json"
+  },
+  {
+    "format_version": "1.13.0",
+    "minecraft:scatter_feature": {
+      "description": {
+        "identifier": "minecraft:scatter_jungle_tree_lower_cocoa_feature"
+      },
+      "iterations": 4,
+      "scatter_chance": 100,
+      "x": {
+        "distribution": "fixed_grid",
+        "extent": [
+          -1,
+          1
+        ],
+        "step_size": 2,
+        "grid_offset": 1
+      },
+      "z": {
+        "distribution": "fixed_grid",
+        "extent": [
+          -1,
+          1
+        ],
+        "step_size": 1
+      },
+      "y": -5,
+      "project_input_to_floor": false,
+      "places_feature": "minecraft:optional_lower_cocoa_feature"
+    },
+    "source_file": "scatter_jungle_tree_lower_cocoa_feature.json"
+  },
+  {
+    "format_version": "1.13.0",
+    "minecraft:scatter_feature": {
+      "description": {
+        "identifier": "minecraft:scatter_jungle_tree_upper_cocoa_feature"
+      },
+      "iterations": 4,
+      "scatter_chance": 100,
+      "x": {
+        "distribution": "fixed_grid",
+        "extent": [
+          -1,
+          1
+        ],
+        "step_size": 2,
+        "grid_offset": 1
+      },
+      "z": {
+        "distribution": "fixed_grid",
+        "extent": [
+          -1,
+          1
+        ],
+        "step_size": 1
+      },
+      "y": -4,
+      "project_input_to_floor": false,
+      "places_feature": "minecraft:optional_upper_cocoa_feature"
+    },
+    "source_file": "scatter_jungle_tree_upper_cocoa_feature.json"
+  },
+  {
+    "format_version": "1.13.0",
+    "minecraft:scatter_feature": {
+      "description": {
+        "identifier": "minecraft:scatter_sweet_berry_bush_feature"
+      },
+      "iterations": 96,
+      "x": {
+        "distribution": "triangle",
+        "extent": [
+          -7,
+          7
+        ]
+      },
+      "y": {
+        "distribution": "triangle",
+        "extent": [
+          -3,
+          3
+        ]
+      },
+      "z": {
+        "distribution": "triangle",
+        "extent": [
+          -7,
+          7
+        ]
+      },
+      "coordinate_eval_order": "zyx",
+      "places_feature": "minecraft:sweet_berry_bush_feature"
+    },
+    "source_file": "scatter_sweet_berry_bush_feature.json"
+  },
+  {
+    "format_version": "1.13.0",
+    "minecraft:scatter_feature": {
+      "description": {
+        "identifier": "minecraft:scatter_tall_grass_around_forest_foliage_feature"
+      },
+      "iterations": 20,
+      "x": {
+        "distribution": "gaussian",
+        "extent": [
+          -3,
+          3
+        ]
+      },
+      "y": {
+        "distribution": "gaussian",
+        "extent": [
+          -4,
+          4
+        ]
+      },
+      "z": {
+        "distribution": "gaussian",
+        "extent": [
+          -3,
+          3
+        ]
+      },
+      "coordinate_eval_order": "zyx",
+      "places_feature": "minecraft:tall_grass_feature"
+    },
+    "source_file": "scatter_tall_grass_around_forest_foliage_feature.json"
+  },
+  {
+    "format_version": "1.13.0",
+    "minecraft:scatter_feature": {
+      "description": {
+        "identifier": "minecraft:scatter_tall_grass_around_tree_feature"
+      },
+      "iterations": 23,
+      "x": {
+        "distribution": "gaussian",
+        "extent": [
+          -3,
+          3
+        ]
+      },
+      "y": {
+        "distribution": "gaussian",
+        "extent": [
+          -4,
+          4
+        ]
+      },
+      "z": {
+        "distribution": "gaussian",
+        "extent": [
+          -3,
+          3
+        ]
+      },
+      "coordinate_eval_order": "zyx",
+      "places_feature": "minecraft:tall_grass_feature"
+    },
+    "source_file": "scatter_tall_grass_around_tree_feature.json"
+  },
+  {
+    "format_version": "1.13.0",
+    "minecraft:scatter_feature": {
+      "description": {
+        "identifier": "minecraft:scatter_tall_grass_feature"
+      },
+      "iterations": 90,
+      "x": {
+        "distribution": "gaussian",
+        "extent": [
+          -8,
+          8
+        ]
+      },
+      "y": {
+        "distribution": "gaussian",
+        "extent": [
+          -4,
+          4
+        ]
+      },
+      "z": {
+        "distribution": "gaussian",
+        "extent": [
+          -8,
+          8
+        ]
+      },
+      "coordinate_eval_order": "zyx",
+      "places_feature": "minecraft:tall_grass_feature"
+    },
+    "source_file": "scatter_tall_grass_feature.json"
+  },
+  {
+    "format_version": "1.13.0",
+    "minecraft:weighted_random_feature": {
+      "description": {
+        "identifier": "minecraft:select_beehive_feature"
+      },
+      "features": [
+        [
+          "minecraft:beehive_esw_order_feature",
+          1
+        ],
+        [
+          "minecraft:beehive_swe_order_feature",
+          1
+        ],
+        [
+          "minecraft:beehive_wes_order_feature",
+          1
+        ]
+      ]
+    },
+    "source_file": "select_beehive_feature.json"
+  },
+  {
+    "format_version": "1.13.0",
+    "minecraft:aggregate_feature": {
+      "description": {
+        "identifier": "minecraft:select_birch_tree_feature"
+      },
+      "early_out": "first_success",
+      "features": [
+        "minecraft:optional_fallen_birch_tree_feature",
+        "minecraft:birch_tree_feature"
+      ]
+    },
+    "source_file": "select_birch_tree_feature.json"
+  },
+  {
+    "format_version": "1.13.0",
+    "minecraft:weighted_random_feature": {
+      "description": {
+        "identifier": "minecraft:select_cocoa_feature"
+      },
+      "features": [
+        [
+          "minecraft:cocoa_age_0_feature",
+          1
+        ],
+        [
+          "minecraft:cocoa_age_1_feature",
+          1
+        ],
+        [
+          "minecraft:cocoa_age_2_feature",
+          1
+        ]
+      ]
+    },
+    "source_file": "select_cocoa_feature.json"
+  },
+  {
+    "format_version": "1.13.0",
+    "minecraft:aggregate_feature": {
+      "description": {
+        "identifier": "minecraft:select_jungle_tree_feature"
+      },
+      "early_out": "first_success",
+      "features": [
+        "minecraft:optional_fallen_jungle_tree_feature",
+        "minecraft:jungle_tree_with_cocoa_feature",
+        "minecraft:noop_undecorated_jungle_tree_feature"
+      ]
+    },
+    "source_file": "select_jungle_tree_feature.json"
+  },
+  {
+    "format_version": "1.13.0",
+    "minecraft:aggregate_feature": {
+      "description": {
+        "identifier": "minecraft:select_log_mushroom_feature"
+      },
+      "early_out": "first_success",
+      "features": [
+        "minecraft:optional_log_brown_mushroom_feature",
+        "minecraft:red_mushroom_feature"
+      ]
+    },
+    "source_file": "select_log_mushroom_feature.json"
+  },
+  {
+    "format_version": "1.13.0",
+    "minecraft:aggregate_feature": {
+      "description": {
+        "identifier": "minecraft:select_oak_tree_feature"
+      },
+      "early_out": "first_success",
+      "features": [
+        "minecraft:optional_fallen_oak_tree_feature",
+        "minecraft:select_standing_oak_tree_feature"
+      ]
+    },
+    "source_file": "select_oak_tree_feature.json"
+  },
+  {
+    "format_version": "1.13.0",
+    "minecraft:aggregate_feature": {
+      "description": {
+        "identifier": "minecraft:select_roofed_tree_feature"
+      },
+      "early_out": "first_success",
+      "features": [
+        "minecraft:optional_roofed_tree_with_vines_feature",
+        "minecraft:roofed_tree_feature"
+      ]
+    },
+    "source_file": "select_roofed_tree_feature.json"
+  },
+  {
+    "format_version": "1.13.0",
+    "minecraft:aggregate_feature": {
+      "description": {
+        "identifier": "minecraft:select_spruce_tree_feature"
+      },
+      "early_out": "first_success",
+      "features": [
+        "minecraft:optional_fallen_spruce_tree_feature",
+        "minecraft:select_standing_spruce_tree_feature"
+      ]
+    },
+    "source_file": "select_spruce_tree_feature.json"
+  },
+  {
+    "format_version": "1.13.0",
+    "minecraft:aggregate_feature": {
+      "description": {
+        "identifier": "minecraft:select_standing_oak_tree_feature"
+      },
+      "early_out": "first_success",
+      "features": [
+        "minecraft:optional_oak_tree_with_vines_feature",
+        "minecraft:oak_tree_feature"
+      ]
+    },
+    "source_file": "select_standing_oak_tree_feature.json"
+  },
+  {
+    "format_version": "1.13.0",
+    "minecraft:aggregate_feature": {
+      "description": {
+        "identifier": "minecraft:select_standing_spruce_tree_feature"
+      },
+      "early_out": "first_success",
+      "features": [
+        "minecraft:optional_spruce_tree_with_vines_feature",
+        "minecraft:spruce_tree_feature"
+      ]
+    },
+    "source_file": "select_standing_spruce_tree_feature.json"
+  },
+  {
+    "format_version": "1.13.0",
+    "minecraft:aggregate_feature": {
+      "description": {
+        "identifier": "minecraft:select_super_birch_tree_feature"
+      },
+      "early_out": "first_success",
+      "features": [
+        "minecraft:optional_fallen_super_birch_tree_feature",
+        "minecraft:super_birch_tree_with_optional_beehive_feature"
+      ]
+    },
+    "source_file": "select_super_birch_tree_feature.json"
+  },
+  {
+    "format_version": "1.13.0",
+    "minecraft:aggregate_feature": {
+      "description": {
+        "identifier": "minecraft:select_undecorated_jungle_tree_feature"
+      },
+      "early_out": "first_success",
+      "features": [
+        "minecraft:optional_undecorated_jungle_tree_with_vines_feature",
+        "minecraft:undecorated_jungle_tree_feature"
+      ]
+    },
+    "source_file": "select_undecorated_jungle_tree_feature.json"
+  },
+  {
+    "format_version": "1.13.0",
+    "minecraft:ore_feature": {
+      "description": {
+        "identifier": "minecraft:silverfish_feature"
+      },
+      "count": 8,
+      "replace_rules": [
+        {
+          "places_block": "minecraft:infested_stone",
+          "may_replace": [
+            {
+              "name": "minecraft:stone"
+            }
+          ]
+        }
+      ]
+    },
+    "source_file": "silverfish_feature.json"
+  },
+  {
+    "format_version": "1.13.0",
+    "minecraft:tree_feature": {
+      "description": {
+        "identifier": "minecraft:spruce_tree_feature"
+      },
+      "trunk": {
+        "trunk_height": {
+          "range_min": 6,
+          "range_max": 10
+        },
+        "height_modifier": {
+          "range_min": -2,
+          "range_max": 1
+        },
+        "trunk_block": {
+          "name": "minecraft:log",
+          "states": {
+            "old_log_type": "spruce"
+          }
+        }
+      },
+      "spruce_canopy": {
+        "lower_offset": {
+          "range_min": 1,
+          "range_max": 3
+        },
+        "upper_offset": {
+          "range_min": 0,
+          "range_max": 3
+        },
+        "max_radius": {
+          "range_min": 2,
+          "range_max": 4
+        },
+        "leaf_block": {
+          "name": "minecraft:leaves",
+          "states": {
+            "old_leaf_type": "spruce"
+          }
+        }
+      },
+      "base_block": [
+        "minecraft:dirt",
+        {
+          "name": "minecraft:dirt",
+          "states": {
+            "dirt_type": "coarse"
+          }
+        }
+      ],
+      "may_grow_on": [
+        "minecraft:dirt",
+        "minecraft:grass",
+        "minecraft:podzol",
+        {
+          "name": "minecraft:dirt",
+          "states": {
+            "dirt_type": "coarse"
+          }
+        },
+        {
+          "name": "minecraft:farmland",
+          "states": {
+            "moisturized_amount": 0
+          }
+        },
+        {
+          "name": "minecraft:farmland",
+          "states": {
+            "moisturized_amount": 1
+          }
+        },
+        {
+          "name": "minecraft:farmland",
+          "states": {
+            "moisturized_amount": 2
+          }
+        },
+        {
+          "name": "minecraft:farmland",
+          "states": {
+            "moisturized_amount": 3
+          }
+        },
+        {
+          "name": "minecraft:farmland",
+          "states": {
+            "moisturized_amount": 4
+          }
+        },
+        {
+          "name": "minecraft:farmland",
+          "states": {
+            "moisturized_amount": 5
+          }
+        },
+        {
+          "name": "minecraft:farmland",
+          "states": {
+            "moisturized_amount": 6
+          }
+        },
+        {
+          "name": "minecraft:farmland",
+          "states": {
+            "moisturized_amount": 7
+          }
+        }
+      ],
+      "may_replace": [
+        "minecraft:air",
+        {
+          "name": "minecraft:leaves",
+          "states": {
+            "old_leaf_type": "oak"
+          }
+        },
+        {
+          "name": "minecraft:leaves",
+          "states": {
+            "old_leaf_type": "spruce"
+          }
+        },
+        {
+          "name": "minecraft:leaves",
+          "states": {
+            "old_leaf_type": "birch"
+          }
+        },
+        {
+          "name": "minecraft:leaves",
+          "states": {
+            "old_leaf_type": "jungle"
+          }
+        },
+        {
+          "name": "minecraft:leaves2",
+          "states": {
+            "new_leaf_type": "acacia"
+          }
+        },
+        {
+          "name": "minecraft:leaves2",
+          "states": {
+            "new_leaf_type": "dark_oak"
+          }
+        }
+      ],
+      "may_grow_through": [
+        "minecraft:dirt",
+        "minecraft:grass",
+        {
+          "name": "minecraft:dirt",
+          "states": {
+            "dirt_type": "coarse"
+          }
+        }
+      ]
+    },
+    "source_file": "spruce_tree_feature.json"
+  },
+  {
+    "format_version": "1.13.0",
+    "minecraft:tree_feature": {
+      "description": {
+        "identifier": "minecraft:spruce_tree_with_vines_feature"
+      },
+      "trunk": {
+        "trunk_height": {
+          "range_min": 6,
+          "range_max": 10
+        },
+        "height_modifier": {
+          "range_min": -2,
+          "range_max": 1
+        },
+        "trunk_block": {
+          "name": "minecraft:log",
+          "states": {
+            "old_log_type": "spruce"
+          }
+        },
+        "trunk_decoration": {
+          "decoration_block": "minecraft:vine",
+          "decoration_chance": 100
+        }
+      },
+      "spruce_canopy": {
+        "lower_offset": {
+          "range_min": 1,
+          "range_max": 3
+        },
+        "upper_offset": {
+          "range_min": 0,
+          "range_max": 3
+        },
+        "max_radius": {
+          "range_min": 2,
+          "range_max": 4
+        },
+        "leaf_block": {
+          "name": "minecraft:leaves",
+          "states": {
+            "old_leaf_type": "spruce"
+          }
+        }
+      },
+      "base_block": [
+        "minecraft:dirt",
+        {
+          "name": "minecraft:dirt",
+          "states": {
+            "dirt_type": "coarse"
+          }
+        }
+      ],
+      "may_grow_on": [
+        "minecraft:dirt",
+        "minecraft:grass",
+        "minecraft:podzol",
+        {
+          "name": "minecraft:dirt",
+          "states": {
+            "dirt_type": "coarse"
+          }
+        },
+        {
+          "name": "minecraft:farmland",
+          "states": {
+            "moisturized_amount": 0
+          }
+        },
+        {
+          "name": "minecraft:farmland",
+          "states": {
+            "moisturized_amount": 1
+          }
+        },
+        {
+          "name": "minecraft:farmland",
+          "states": {
+            "moisturized_amount": 2
+          }
+        },
+        {
+          "name": "minecraft:farmland",
+          "states": {
+            "moisturized_amount": 3
+          }
+        },
+        {
+          "name": "minecraft:farmland",
+          "states": {
+            "moisturized_amount": 4
+          }
+        },
+        {
+          "name": "minecraft:farmland",
+          "states": {
+            "moisturized_amount": 5
+          }
+        },
+        {
+          "name": "minecraft:farmland",
+          "states": {
+            "moisturized_amount": 6
+          }
+        },
+        {
+          "name": "minecraft:farmland",
+          "states": {
+            "moisturized_amount": 7
+          }
+        }
+      ],
+      "may_replace": [
+        "minecraft:air",
+        {
+          "name": "minecraft:leaves",
+          "states": {
+            "old_leaf_type": "oak"
+          }
+        },
+        {
+          "name": "minecraft:leaves",
+          "states": {
+            "old_leaf_type": "spruce"
+          }
+        },
+        {
+          "name": "minecraft:leaves",
+          "states": {
+            "old_leaf_type": "birch"
+          }
+        },
+        {
+          "name": "minecraft:leaves",
+          "states": {
+            "old_leaf_type": "jungle"
+          }
+        },
+        {
+          "name": "minecraft:leaves2",
+          "states": {
+            "new_leaf_type": "acacia"
+          }
+        },
+        {
+          "name": "minecraft:leaves2",
+          "states": {
+            "new_leaf_type": "dark_oak"
+          }
+        }
+      ],
+      "may_grow_through": [
+        "minecraft:dirt",
+        "minecraft:grass",
+        {
+          "name": "minecraft:dirt",
+          "states": {
+            "dirt_type": "coarse"
+          }
+        }
+      ]
+    },
+    "source_file": "spruce_tree_with_vines_feature.json"
+  },
+  {
+    "format_version": "1.13.0",
+    "minecraft:aggregate_feature": {
+      "description": {
+        "identifier": "minecraft:sunflower_double_plant_feature"
+      },
+      "early_out": "first_failure",
+      "features": [
+        "minecraft:sunflower_double_plant_lower_feature",
+        "minecraft:fixup_sunflower_double_plant_upper_position_feature"
+      ]
+    },
+    "source_file": "sunflower_double_plant_feature.json"
+  },
+  {
+    "format_version": "1.13.0",
+    "minecraft:single_block_feature": {
+      "description": {
+        "identifier": "minecraft:sunflower_double_plant_lower_feature"
+      },
+      "places_block": {
+        "name": "minecraft:sunflower",
+        "states": {
+          "upper_block_bit": false
+        }
+      },
+      "enforce_survivability_rules": false,
+      "enforce_placement_rules": true,
+      "may_replace": [
+        "minecraft:air"
+      ]
+    },
+    "source_file": "sunflower_double_plant_lower_feature.json"
+  },
+  {
+    "format_version": "1.13.0",
+    "minecraft:scatter_feature": {
+      "description": {
+        "identifier": "minecraft:sunflower_double_plant_patch_feature"
+      },
+      "iterations": 64,
+      "coordinate_eval_order": "zyx",
+      "x": {
+        "extent": [
+          -8,
+          8
+        ],
+        "distribution": "gaussian"
+      },
+      "z": {
+        "extent": [
+          -8,
+          8
+        ],
+        "distribution": "gaussian"
+      },
+      "y": {
+        "extent": [
+          -4,
+          4
+        ],
+        "distribution": "gaussian"
+      },
+      "project_input_to_floor": false,
+      "places_feature": "minecraft:sunflower_double_plant_feature"
+    },
+    "source_file": "sunflower_double_plant_patch_feature.json"
+  },
+  {
+    "format_version": "1.13.0",
+    "minecraft:single_block_feature": {
+      "description": {
+        "identifier": "minecraft:sunflower_double_plant_upper_feature"
+      },
+      "places_block": {
+        "name": "minecraft:sunflower",
+        "states": {
+          "upper_block_bit": true
+        }
+      },
+      "enforce_survivability_rules": false,
+      "enforce_placement_rules": false,
+      "may_replace": [
+        "minecraft:air"
+      ]
+    },
+    "source_file": "sunflower_double_plant_upper_feature.json"
+  },
+  {
+    "format_version": "1.13.0",
+    "minecraft:tree_feature": {
+      "description": {
+        "identifier": "minecraft:super_birch_tree_feature"
+      },
+      "trunk": {
+        "trunk_height": {
+          "range_min": 5,
+          "range_max": 8
+        },
+        "height_modifier": {
+          "range_min": 0,
+          "range_max": 7
+        },
+        "trunk_block": {
+          "name": "minecraft:log",
+          "states": {
+            "old_log_type": "birch"
+          }
+        }
+      },
+      "canopy": {
+        "canopy_offset": {
+          "min": -3,
+          "max": 0
+        },
+        "variation_chance": [
+          {
+            "numerator": 1,
+            "denominator": 2
+          },
+          {
+            "numerator": 1,
+            "denominator": 2
+          },
+          {
+            "numerator": 1,
+            "denominator": 2
+          },
+          {
+            "numerator": 1,
+            "denominator": 1
+          }
+        ],
+        "leaf_block": {
+          "name": "minecraft:leaves",
+          "states": {
+            "old_leaf_type": "birch"
+          }
+        }
+      },
+      "base_block": [
+        "minecraft:dirt",
+        {
+          "name": "minecraft:dirt",
+          "states": {
+            "dirt_type": "coarse"
+          }
+        }
+      ],
+      "may_grow_on": [
+        "minecraft:dirt",
+        "minecraft:grass",
+        "minecraft:podzol",
+        {
+          "name": "minecraft:dirt",
+          "states": {
+            "dirt_type": "coarse"
+          }
+        },
+        {
+          "name": "minecraft:farmland",
+          "states": {
+            "moisturized_amount": 0
+          }
+        },
+        {
+          "name": "minecraft:farmland",
+          "states": {
+            "moisturized_amount": 1
+          }
+        },
+        {
+          "name": "minecraft:farmland",
+          "states": {
+            "moisturized_amount": 2
+          }
+        },
+        {
+          "name": "minecraft:farmland",
+          "states": {
+            "moisturized_amount": 3
+          }
+        },
+        {
+          "name": "minecraft:farmland",
+          "states": {
+            "moisturized_amount": 4
+          }
+        },
+        {
+          "name": "minecraft:farmland",
+          "states": {
+            "moisturized_amount": 5
+          }
+        },
+        {
+          "name": "minecraft:farmland",
+          "states": {
+            "moisturized_amount": 6
+          }
+        },
+        {
+          "name": "minecraft:farmland",
+          "states": {
+            "moisturized_amount": 7
+          }
+        }
+      ],
+      "may_replace": [
+        "minecraft:air",
+        {
+          "name": "minecraft:leaves",
+          "states": {
+            "old_leaf_type": "oak"
+          }
+        },
+        {
+          "name": "minecraft:leaves",
+          "states": {
+            "old_leaf_type": "spruce"
+          }
+        },
+        {
+          "name": "minecraft:leaves",
+          "states": {
+            "old_leaf_type": "birch"
+          }
+        },
+        {
+          "name": "minecraft:leaves",
+          "states": {
+            "old_leaf_type": "jungle"
+          }
+        },
+        {
+          "name": "minecraft:leaves2",
+          "states": {
+            "new_leaf_type": "acacia"
+          }
+        },
+        {
+          "name": "minecraft:leaves2",
+          "states": {
+            "new_leaf_type": "dark_oak"
+          }
+        }
+      ],
+      "may_grow_through": [
+        "minecraft:dirt",
+        "minecraft:grass",
+        {
+          "name": "minecraft:dirt",
+          "states": {
+            "dirt_type": "coarse"
+          }
+        }
+      ]
+    },
+    "source_file": "super_birch_tree_feature.json"
+  },
+  {
+    "format_version": "1.13.0",
+    "minecraft:aggregate_feature": {
+      "description": {
+        "identifier": "minecraft:super_birch_tree_with_beehive_feature"
+      },
+      "early_out": "first_failure",
+      "features": [
+        "minecraft:super_birch_tree_feature",
+        "minecraft:beehive_search_feature"
+      ]
+    },
+    "source_file": "super_birch_tree_with_beehive_feature.json"
+  },
+  {
+    "format_version": "1.13.0",
+    "minecraft:aggregate_feature": {
+      "description": {
+        "identifier": "minecraft:super_birch_tree_with_optional_beehive_feature"
+      },
+      "early_out": "first_failure",
+      "features": [
+        "minecraft:super_birch_tree_feature",
+        "minecraft:optional_beehive_feature"
+      ]
+    },
+    "source_file": "super_birch_tree_with_optional_beehive_feature.json"
+  },
+  {
+    "format_version": "1.13.0",
+    "minecraft:tree_feature": {
+      "description": {
+        "identifier": "minecraft:swamp_tree_feature"
+      },
+      "trunk": {
+        "trunk_height": {
+          "range_min": 5,
+          "range_max": 9
+        },
+        "trunk_block": {
+          "name": "minecraft:log",
+          "states": {
+            "old_log_type": "oak"
+          }
+        },
+        "can_be_submerged": {
+          "max_depth": 1
+        }
+      },
+      "canopy": {
+        "canopy_offset": {
+          "min": -3,
+          "max": 0
+        },
+        "variation_chance": [
+          {
+            "numerator": 1,
+            "denominator": 2
+          },
+          {
+            "numerator": 1,
+            "denominator": 2
+          },
+          {
+            "numerator": 1,
+            "denominator": 2
+          },
+          {
+            "numerator": 1,
+            "denominator": 1
+          }
+        ],
+        "min_width": 2,
+        "leaf_block": {
+          "name": "minecraft:leaves",
+          "states": {
+            "old_leaf_type": "oak"
+          }
+        },
+        "canopy_decoration": {
+          "decoration_block": "minecraft:vine",
+          "decoration_chance": {
+            "numerator": 1,
+            "denominator": 4
+          },
+          "num_steps": 4,
+          "step_direction": "down"
+        }
+      },
+      "base_block": [
+        "minecraft:dirt",
+        {
+          "name": "minecraft:dirt",
+          "states": {
+            "dirt_type": "coarse"
+          }
+        }
+      ],
+      "may_grow_on": [
+        "minecraft:dirt",
+        "minecraft:grass",
+        "minecraft:podzol",
+        {
+          "name": "minecraft:dirt",
+          "states": {
+            "dirt_type": "coarse"
+          }
+        },
+        {
+          "name": "minecraft:farmland",
+          "states": {
+            "moisturized_amount": 0
+          }
+        },
+        {
+          "name": "minecraft:farmland",
+          "states": {
+            "moisturized_amount": 1
+          }
+        },
+        {
+          "name": "minecraft:farmland",
+          "states": {
+            "moisturized_amount": 2
+          }
+        },
+        {
+          "name": "minecraft:farmland",
+          "states": {
+            "moisturized_amount": 3
+          }
+        },
+        {
+          "name": "minecraft:farmland",
+          "states": {
+            "moisturized_amount": 4
+          }
+        },
+        {
+          "name": "minecraft:farmland",
+          "states": {
+            "moisturized_amount": 5
+          }
+        },
+        {
+          "name": "minecraft:farmland",
+          "states": {
+            "moisturized_amount": 6
+          }
+        },
+        {
+          "name": "minecraft:farmland",
+          "states": {
+            "moisturized_amount": 7
+          }
+        }
+      ],
+      "may_replace": [
+        "minecraft:air",
+        "minecraft:water",
+        {
+          "name": "minecraft:leaves",
+          "states": {
+            "old_leaf_type": "oak"
+          }
+        },
+        {
+          "name": "minecraft:leaves",
+          "states": {
+            "old_leaf_type": "spruce"
+          }
+        },
+        {
+          "name": "minecraft:leaves",
+          "states": {
+            "old_leaf_type": "birch"
+          }
+        },
+        {
+          "name": "minecraft:leaves",
+          "states": {
+            "old_leaf_type": "jungle"
+          }
+        },
+        {
+          "name": "minecraft:leaves2",
+          "states": {
+            "new_leaf_type": "acacia"
+          }
+        },
+        {
+          "name": "minecraft:leaves2",
+          "states": {
+            "new_leaf_type": "dark_oak"
+          }
+        }
+      ]
+    },
+    "source_file": "swamp_tree_feature.json"
+  },
+  {
+    "format_version": "1.13.0",
+    "minecraft:aggregate_feature": {
+      "description": {
+        "identifier": "minecraft:taiga_tall_grass_feature"
+      },
+      "early_out": "first_success",
+      "features": [
+        "minecraft:optional_tall_grass_feature",
+        "minecraft:scatter_fern_feature"
+      ]
+    },
+    "source_file": "taiga_tall_grass_feature.json"
+  },
+  {
+    "format_version": "1.13.0",
+    "minecraft:single_block_feature": {
+      "description": {
+        "identifier": "minecraft:tall_grass_feature"
+      },
+      "places_block": {
+        "name": "minecraft:tallgrass",
+        "states": {
+          "tall_grass_type": "tall"
+        }
+      },
+      "enforce_survivability_rules": true,
+      "enforce_placement_rules": false,
+      "may_replace": [
+        "minecraft:air"
+      ]
+    },
+    "source_file": "tall_grass_feature.json"
+  },
+  {
+    "format_version": "1.13.0",
+    "minecraft:tree_feature": {
+      "description": {
+        "identifier": "minecraft:undecorated_jungle_tree_feature"
+      },
+      "trunk": {
+        "trunk_height": {
+          "range_min": 4,
+          "range_max": 11
+        },
+        "trunk_block": {
+          "name": "minecraft:log",
+          "states": {
+            "old_log_type": "jungle"
+          }
+        }
+      },
+      "canopy": {
+        "canopy_offset": {
+          "min": -3,
+          "max": 0
+        },
+        "variation_chance": [
+          {
+            "numerator": 1,
+            "denominator": 2
+          },
+          {
+            "numerator": 1,
+            "denominator": 2
+          },
+          {
+            "numerator": 1,
+            "denominator": 2
+          },
+          {
+            "numerator": 1,
+            "denominator": 1
+          }
+        ],
+        "leaf_block": {
+          "name": "minecraft:leaves",
+          "states": {
+            "old_leaf_type": "jungle"
+          }
+        }
+      },
+      "base_block": [
+        "minecraft:dirt",
+        {
+          "name": "minecraft:dirt",
+          "states": {
+            "dirt_type": "coarse"
+          }
+        }
+      ],
+      "may_grow_on": [
+        "minecraft:dirt",
+        "minecraft:grass",
+        "minecraft:podzol",
+        {
+          "name": "minecraft:dirt",
+          "states": {
+            "dirt_type": "coarse"
+          }
+        },
+        {
+          "name": "minecraft:farmland",
+          "states": {
+            "moisturized_amount": 0
+          }
+        },
+        {
+          "name": "minecraft:farmland",
+          "states": {
+            "moisturized_amount": 1
+          }
+        },
+        {
+          "name": "minecraft:farmland",
+          "states": {
+            "moisturized_amount": 2
+          }
+        },
+        {
+          "name": "minecraft:farmland",
+          "states": {
+            "moisturized_amount": 3
+          }
+        },
+        {
+          "name": "minecraft:farmland",
+          "states": {
+            "moisturized_amount": 4
+          }
+        },
+        {
+          "name": "minecraft:farmland",
+          "states": {
+            "moisturized_amount": 5
+          }
+        },
+        {
+          "name": "minecraft:farmland",
+          "states": {
+            "moisturized_amount": 6
+          }
+        },
+        {
+          "name": "minecraft:farmland",
+          "states": {
+            "moisturized_amount": 7
+          }
+        }
+      ],
+      "may_replace": [
+        "minecraft:air",
+        {
+          "name": "minecraft:leaves",
+          "states": {
+            "old_leaf_type": "oak"
+          }
+        },
+        {
+          "name": "minecraft:leaves",
+          "states": {
+            "old_leaf_type": "spruce"
+          }
+        },
+        {
+          "name": "minecraft:leaves",
+          "states": {
+            "old_leaf_type": "birch"
+          }
+        },
+        {
+          "name": "minecraft:leaves",
+          "states": {
+            "old_leaf_type": "jungle"
+          }
+        },
+        {
+          "name": "minecraft:leaves2",
+          "states": {
+            "new_leaf_type": "acacia"
+          }
+        },
+        {
+          "name": "minecraft:leaves2",
+          "states": {
+            "new_leaf_type": "dark_oak"
+          }
+        }
+      ],
+      "may_grow_through": [
+        "minecraft:dirt",
+        "minecraft:grass",
+        {
+          "name": "minecraft:dirt",
+          "states": {
+            "dirt_type": "coarse"
+          }
+        }
+      ]
+    },
+    "source_file": "undecorated_jungle_tree_feature.json"
+  },
+  {
+    "format_version": "1.13.0",
+    "minecraft:tree_feature": {
+      "description": {
+        "identifier": "minecraft:undecorated_jungle_tree_with_vines_feature"
+      },
+      "trunk": {
+        "trunk_height": {
+          "range_min": 4,
+          "range_max": 11
+        },
+        "trunk_block": {
+          "name": "minecraft:log",
+          "states": {
+            "old_log_type": "jungle"
+          }
+        },
+        "trunk_decoration": {
+          "decoration_block": "minecraft:vine",
+          "decoration_chance": 100
+        }
+      },
+      "canopy": {
+        "canopy_offset": {
+          "min": -3,
+          "max": 0
+        },
+        "variation_chance": [
+          {
+            "numerator": 1,
+            "denominator": 2
+          },
+          {
+            "numerator": 1,
+            "denominator": 2
+          },
+          {
+            "numerator": 1,
+            "denominator": 2
+          },
+          {
+            "numerator": 1,
+            "denominator": 1
+          }
+        ],
+        "leaf_block": {
+          "name": "minecraft:leaves",
+          "states": {
+            "old_leaf_type": "jungle"
+          }
+        }
+      },
+      "base_block": [
+        "minecraft:dirt",
+        {
+          "name": "minecraft:dirt",
+          "states": {
+            "dirt_type": "coarse"
+          }
+        }
+      ],
+      "may_grow_on": [
+        "minecraft:dirt",
+        "minecraft:grass",
+        "minecraft:podzol",
+        {
+          "name": "minecraft:dirt",
+          "states": {
+            "dirt_type": "coarse"
+          }
+        },
+        {
+          "name": "minecraft:farmland",
+          "states": {
+            "moisturized_amount": 0
+          }
+        },
+        {
+          "name": "minecraft:farmland",
+          "states": {
+            "moisturized_amount": 1
+          }
+        },
+        {
+          "name": "minecraft:farmland",
+          "states": {
+            "moisturized_amount": 2
+          }
+        },
+        {
+          "name": "minecraft:farmland",
+          "states": {
+            "moisturized_amount": 3
+          }
+        },
+        {
+          "name": "minecraft:farmland",
+          "states": {
+            "moisturized_amount": 4
+          }
+        },
+        {
+          "name": "minecraft:farmland",
+          "states": {
+            "moisturized_amount": 5
+          }
+        },
+        {
+          "name": "minecraft:farmland",
+          "states": {
+            "moisturized_amount": 6
+          }
+        },
+        {
+          "name": "minecraft:farmland",
+          "states": {
+            "moisturized_amount": 7
+          }
+        }
+      ],
+      "may_replace": [
+        "minecraft:air",
+        {
+          "name": "minecraft:leaves",
+          "states": {
+            "old_leaf_type": "oak"
+          }
+        },
+        {
+          "name": "minecraft:leaves",
+          "states": {
+            "old_leaf_type": "spruce"
+          }
+        },
+        {
+          "name": "minecraft:leaves",
+          "states": {
+            "old_leaf_type": "birch"
+          }
+        },
+        {
+          "name": "minecraft:leaves",
+          "states": {
+            "old_leaf_type": "jungle"
+          }
+        },
+        {
+          "name": "minecraft:leaves2",
+          "states": {
+            "new_leaf_type": "acacia"
+          }
+        },
+        {
+          "name": "minecraft:leaves2",
+          "states": {
+            "new_leaf_type": "dark_oak"
+          }
+        }
+      ],
+      "may_grow_through": [
+        "minecraft:dirt",
+        "minecraft:grass",
+        {
+          "name": "minecraft:dirt",
+          "states": {
+            "dirt_type": "coarse"
+          }
+        }
+      ]
+    },
+    "source_file": "undecorated_jungle_tree_with_vines_feature.json"
+  },
+  {
+    "format_version": "1.16.100",
+    "minecraft:cave_carver_feature": {
+      "description": {
+        "identifier": "minecraft:underground_cave_carver_feature"
+      },
+      "fill_with": "minecraft:air",
+      "width_modifier": 0,
+      "skip_carve_chance": 15,
+      "y_scale": [
+        0.5,
+        0.5
+      ],
+      "height_limit": 120,
+      "horizontal_radius_multiplier": [
+        1,
+        1
+      ],
+      "vertical_radius_multiplier": [
+        1,
+        1
+      ],
+      "floor_level": [
+        -0.7,
+        -0.7
+      ]
+    },
+    "source_file": "underground_cave_carver_feature.json"
+  },
+  {
+    "format_version": "1.16.100",
+    "minecraft:underwater_cave_carver_feature": {
+      "description": {
+        "identifier": "minecraft:underground_underwater_cave_carver_feature"
+      },
+      "fill_with": "minecraft:water",
+      "width_modifier": 0,
+      "replace_air_with": "minecraft:water",
+      "skip_carve_chance": 15,
+      "y_scale": [
+        0.5,
+        0.5
+      ],
+      "height_limit": 120,
+      "horizontal_radius_multiplier": [
+        1,
+        1
+      ],
+      "vertical_radius_multiplier": [
+        1,
+        1
+      ],
+      "floor_level": [
+        -0.7,
+        -0.7
+      ]
+    },
+    "source_file": "underground_underwater_cave_carver_feature.json"
+  },
+  {
+    "format_version": "1.13.0",
+    "minecraft:single_block_feature": {
+      "description": {
+        "identifier": "minecraft:warped_fungus_feature"
+      },
+      "places_block": {
+        "name": "minecraft:warped_fungus"
+      },
+      "enforce_survivability_rules": false,
+      "enforce_placement_rules": true,
+      "may_replace": [
+        "minecraft:air"
+      ]
+    },
+    "source_file": "warped_fungus_feature.json"
+  },
+  {
+    "format_version": "1.13.0",
+    "minecraft:scatter_feature": {
+      "description": {
+        "identifier": "minecraft:warped_fungus_scatter_feature"
+      },
+      "iterations": 24,
+      "coordinate_eval_order": "zyx",
+      "x": {
+        "extent": [
+          -8,
+          8
+        ],
+        "distribution": "gaussian"
+      },
+      "z": {
+        "extent": [
+          -8,
+          8
+        ],
+        "distribution": "gaussian"
+      },
+      "y": {
+        "extent": [
+          -4,
+          4
+        ],
+        "distribution": "gaussian"
+      },
+      "project_input_to_floor": false,
+      "places_feature": "minecraft:warped_fungus_feature"
+    },
+    "source_file": "warped_fungus_scatter_feature.json"
+  },
+  {
+    "format_version": "1.13.0",
+    "minecraft:single_block_feature": {
+      "description": {
+        "identifier": "minecraft:warped_roots_feature"
+      },
+      "places_block": {
+        "name": "minecraft:warped_roots"
+      },
+      "enforce_survivability_rules": false,
+      "enforce_placement_rules": true,
+      "may_replace": [
+        "minecraft:air"
+      ]
+    },
+    "source_file": "warped_roots_feature.json"
+  },
+  {
+    "format_version": "1.13.0",
+    "minecraft:scatter_feature": {
+      "description": {
+        "identifier": "minecraft:warped_roots_scatter_feature"
+      },
+      "iterations": 64,
+      "coordinate_eval_order": "zyx",
+      "x": {
+        "extent": [
+          -8,
+          8
+        ],
+        "distribution": "gaussian"
+      },
+      "z": {
+        "extent": [
+          -8,
+          8
+        ],
+        "distribution": "gaussian"
+      },
+      "y": {
+        "extent": [
+          -4,
+          4
+        ],
+        "distribution": "gaussian"
+      },
+      "project_input_to_floor": false,
+      "places_feature": "minecraft:warped_roots_feature"
+    },
+    "source_file": "warped_roots_scatter_feature.json"
+  }
+]
