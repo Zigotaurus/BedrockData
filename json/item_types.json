@@ -20550,7 +20550,7 @@
     "components": {
       "minecraft:bundle_interaction": null,
       "minecraft:max_stack_size": {
-        "value": 19713
+        "value": 1
       },
       "minecraft:storage_weight_limit": null,
       "minecraft:storage_weight_modifier": null,
@@ -20725,7 +20725,7 @@
     "components": {
       "minecraft:bundle_interaction": null,
       "minecraft:max_stack_size": {
-        "value": 19969
+        "value": 1
       },
       "minecraft:storage_weight_limit": null,
       "minecraft:storage_weight_modifier": null,
@@ -20875,7 +20875,7 @@
     "components": {
       "minecraft:bundle_interaction": null,
       "minecraft:max_stack_size": {
-        "value": 19969
+        "value": 1
       },
       "minecraft:storage_weight_limit": null,
       "minecraft:storage_weight_modifier": null,
