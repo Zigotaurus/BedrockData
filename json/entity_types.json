@@ -3606,7 +3606,11 @@
           "max": 0.17499999701976776
         }
       }
-    }
+    },
+    "families": [
+      "mule",
+      "mob"
+    ]
   },
   {
     "name": "minecraft:nautilus",
