@@ -18394,7 +18394,7 @@
       "minecraft:swing_sounds": null,
       "minecraft:piercing_weapon": null,
       "minecraft:max_stack_size": {
-        "value": 1
+        "value": 19969
       },
       "minecraft:publisher_on_use": null,
       "minecraft:durability": {
@@ -20700,7 +20700,7 @@
     "components": {
       "minecraft:bundle_interaction": null,
       "minecraft:max_stack_size": {
-        "value": 1
+        "value": 36609
       },
       "minecraft:storage_weight_limit": null,
       "minecraft:storage_weight_modifier": null,
@@ -20750,7 +20750,7 @@
     "components": {
       "minecraft:bundle_interaction": null,
       "minecraft:max_stack_size": {
-        "value": 1
+        "value": 65281
       },
       "minecraft:storage_weight_limit": null,
       "minecraft:storage_weight_modifier": null,
@@ -20825,7 +20825,7 @@
     "components": {
       "minecraft:bundle_interaction": null,
       "minecraft:max_stack_size": {
-        "value": 1
+        "value": 36609
       },
       "minecraft:storage_weight_limit": null,
       "minecraft:storage_weight_modifier": null,
@@ -20850,7 +20850,7 @@
     "components": {
       "minecraft:bundle_interaction": null,
       "minecraft:max_stack_size": {
-        "value": 1
+        "value": 65281
       },
       "minecraft:storage_weight_limit": null,
       "minecraft:storage_weight_modifier": null,
@@ -20925,7 +20925,7 @@
     "components": {
       "minecraft:bundle_interaction": null,
       "minecraft:max_stack_size": {
-        "value": 1
+        "value": 20225
       },
       "minecraft:storage_weight_limit": null,
       "minecraft:storage_weight_modifier": null,
