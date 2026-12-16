@@ -1,8 +1,10 @@
 [
   {
     "name": "minecraft:unknown",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      147887818
+    ],
     "hash": 147887818,
     "properties": {
       "explosion_resistance": 0,
@@ -40,8 +42,10 @@
   },
   {
     "name": "minecraft:cobblestone",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1741778478
+    ],
     "hash": 1741778478,
     "properties": {
       "explosion_resistance": 6,
@@ -803,8 +807,10 @@
   },
   {
     "name": "minecraft:hard_pink_stained_glass",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -30694766
+    ],
     "hash": -30694766,
     "properties": {
       "explosion_resistance": 10,
@@ -856,8 +862,10 @@
   },
   {
     "name": "minecraft:cyan_terracotta",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      973836165
+    ],
     "hash": 973836165,
     "properties": {
       "explosion_resistance": 1.25,
@@ -1166,8 +1174,10 @@
   },
   {
     "name": "minecraft:nether_gold_ore",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      950287826
+    ],
     "hash": 950287826,
     "properties": {
       "explosion_resistance": 3,
@@ -1621,8 +1631,10 @@
   },
   {
     "name": "minecraft:light_blue_concrete_powder",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1850893626
+    ],
     "hash": 1850893626,
     "properties": {
       "explosion_resistance": 0.5,
@@ -1677,8 +1689,10 @@
   },
   {
     "name": "minecraft:granite",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -909691658
+    ],
     "hash": -909691658,
     "properties": {
       "explosion_resistance": 6,
@@ -1734,8 +1748,10 @@
   },
   {
     "name": "minecraft:wet_sponge",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -1025025254
+    ],
     "hash": -1025025254,
     "properties": {
       "explosion_resistance": 0.6000000238418579,
@@ -1784,8 +1800,10 @@
   },
   {
     "name": "minecraft:waxed_oxidized_chiseled_copper",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -1157960737
+    ],
     "hash": -1157960737,
     "properties": {
       "explosion_resistance": 6,
@@ -2606,8 +2624,10 @@
   },
   {
     "name": "minecraft:powder_snow",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      196630051
+    ],
     "hash": 196630051,
     "properties": {
       "explosion_resistance": 0.25,
@@ -2798,8 +2818,10 @@
   },
   {
     "name": "minecraft:chiseled_stone_bricks",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1117720546
+    ],
     "hash": 1117720546,
     "properties": {
       "explosion_resistance": 6,
@@ -2854,8 +2876,10 @@
   },
   {
     "name": "minecraft:deepslate_copper_ore",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -2115277505
+    ],
     "hash": -2115277505,
     "properties": {
       "explosion_resistance": 3,
@@ -2983,8 +3007,10 @@
   },
   {
     "name": "minecraft:red_wool",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1885700022
+    ],
     "hash": 1885700022,
     "properties": {
       "explosion_resistance": 0.800000011920929,
@@ -3105,8 +3131,10 @@
   },
   {
     "name": "minecraft:yellow_shulker_box",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      642416912
+    ],
     "hash": 642416912,
     "properties": {
       "explosion_resistance": 2,
@@ -3184,8 +3212,10 @@
   },
   {
     "name": "minecraft:lime_stained_glass",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -1779214532
+    ],
     "hash": -1779214532,
     "properties": {
       "explosion_resistance": 0.30000001192092896,
@@ -3605,8 +3635,10 @@
   },
   {
     "name": "minecraft:diorite",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -1756489686
+    ],
     "hash": -1756489686,
     "properties": {
       "explosion_resistance": 6,
@@ -4836,8 +4868,10 @@
   },
   {
     "name": "minecraft:yellow_wool",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1549901968
+    ],
     "hash": 1549901968,
     "properties": {
       "explosion_resistance": 0.800000011920929,
@@ -4899,8 +4933,10 @@
   },
   {
     "name": "minecraft:beacon",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      561914719
+    ],
     "hash": 561914719,
     "properties": {
       "explosion_resistance": 3,
@@ -4965,8 +5001,10 @@
   },
   {
     "name": "minecraft:end_gateway",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1001207856
+    ],
     "hash": 1001207856,
     "properties": {
       "explosion_resistance": 3600000,
@@ -5122,8 +5160,10 @@
   },
   {
     "name": "minecraft:azure_bluet",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -1627158336
+    ],
     "hash": -1627158336,
     "properties": {
       "explosion_resistance": 0,
@@ -5587,8 +5627,10 @@
   },
   {
     "name": "minecraft:red_nether_brick",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      408777833
+    ],
     "hash": 408777833,
     "properties": {
       "explosion_resistance": 6,
@@ -5643,8 +5685,10 @@
   },
   {
     "name": "minecraft:polished_sulfur",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -937432156
+    ],
     "hash": -937432156,
     "properties": {
       "explosion_resistance": 6,
@@ -5699,8 +5743,10 @@
   },
   {
     "name": "minecraft:smooth_sandstone",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -734176589
+    ],
     "hash": -734176589,
     "properties": {
       "explosion_resistance": 6,
@@ -5933,8 +5979,10 @@
   },
   {
     "name": "minecraft:hanging_roots",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -1345461932
+    ],
     "hash": -1345461932,
     "properties": {
       "explosion_resistance": 0,
@@ -6250,8 +6298,10 @@
   },
   {
     "name": "minecraft:blue_carpet",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1037929218
+    ],
     "hash": 1037929218,
     "properties": {
       "explosion_resistance": 0.10000000149011612,
@@ -6559,8 +6609,10 @@
   },
   {
     "name": "minecraft:waxed_oxidized_cut_copper",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      36290879
+    ],
     "hash": 36290879,
     "properties": {
       "explosion_resistance": 6,
@@ -6985,8 +7037,10 @@
   },
   {
     "name": "minecraft:calcite",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1135757605
+    ],
     "hash": 1135757605,
     "properties": {
       "explosion_resistance": 0.75,
@@ -7409,8 +7463,10 @@
   },
   {
     "name": "minecraft:gray_wool",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      2029530197
+    ],
     "hash": 2029530197,
     "properties": {
       "explosion_resistance": 0.800000011920929,
@@ -7709,8 +7765,10 @@
   },
   {
     "name": "minecraft:hard_brown_stained_glass",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      519198519
+    ],
     "hash": 519198519,
     "properties": {
       "explosion_resistance": 10,
@@ -7938,8 +7996,10 @@
   },
   {
     "name": "minecraft:gray_carpet",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1534603537
+    ],
     "hash": 1534603537,
     "properties": {
       "explosion_resistance": 0.10000000149011612,
@@ -8111,8 +8171,10 @@
   },
   {
     "name": "minecraft:chiseled_soulshale",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -1817303413
+    ],
     "hash": -1817303413,
     "properties": {
       "explosion_resistance": 6,
@@ -8344,8 +8406,10 @@
   },
   {
     "name": "minecraft:lily_of_the_valley",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      2096774481
+    ],
     "hash": 2096774481,
     "properties": {
       "explosion_resistance": 0,
@@ -8441,8 +8505,10 @@
   },
   {
     "name": "minecraft:mossy_cobblestone",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -735275266
+    ],
     "hash": -735275266,
     "properties": {
       "explosion_resistance": 6,
@@ -8721,8 +8787,10 @@
   },
   {
     "name": "minecraft:cactus_flower",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1885884239
+    ],
     "hash": 1885884239,
     "properties": {
       "explosion_resistance": 0,
@@ -9176,8 +9244,10 @@
   },
   {
     "name": "minecraft:info_update",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -1887601408
+    ],
     "hash": -1887601408,
     "properties": {
       "explosion_resistance": 1,
@@ -9396,8 +9466,10 @@
   },
   {
     "name": "minecraft:redstone_lamp",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      670839919
+    ],
     "hash": 670839919,
     "properties": {
       "explosion_resistance": 0.30000001192092896,
@@ -9825,8 +9897,10 @@
   },
   {
     "name": "minecraft:magenta_carpet",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      413981434
+    ],
     "hash": 413981434,
     "properties": {
       "explosion_resistance": 0.10000000149011612,
@@ -9903,8 +9977,10 @@
   },
   {
     "name": "minecraft:waxed_exposed_chiseled_copper",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      549128054
+    ],
     "hash": 549128054,
     "properties": {
       "explosion_resistance": 6,
@@ -9961,8 +10037,10 @@
   },
   {
     "name": "minecraft:brown_wool",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -52932765
+    ],
     "hash": -52932765,
     "properties": {
       "explosion_resistance": 0.800000011920929,
@@ -10346,8 +10424,10 @@
   },
   {
     "name": "minecraft:diamond_block",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1460042000
+    ],
     "hash": 1460042000,
     "properties": {
       "explosion_resistance": 6,
@@ -10463,8 +10543,10 @@
   },
   {
     "name": "minecraft:firefly_bush",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      329484357
+    ],
     "hash": 329484357,
     "properties": {
       "explosion_resistance": 0,
@@ -10596,8 +10678,10 @@
   },
   {
     "name": "minecraft:noteblock",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      166024317
+    ],
     "hash": 166024317,
     "properties": {
       "explosion_resistance": 0.800000011920929,
@@ -10838,8 +10922,10 @@
   },
   {
     "name": "minecraft:packed_ice",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      445316843
+    ],
     "hash": 445316843,
     "properties": {
       "explosion_resistance": 0.5,
@@ -10894,8 +10980,10 @@
   },
   {
     "name": "minecraft:end_bricks",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -1590117313
+    ],
     "hash": -1590117313,
     "properties": {
       "explosion_resistance": 9,
@@ -11009,8 +11097,10 @@
   },
   {
     "name": "minecraft:hard_gray_stained_glass",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -1389295321
+    ],
     "hash": -1389295321,
     "properties": {
       "explosion_resistance": 10,
@@ -11247,8 +11337,10 @@
   },
   {
     "name": "minecraft:magenta_shulker_box",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1407699698
+    ],
     "hash": 1407699698,
     "properties": {
       "explosion_resistance": 2,
@@ -11412,8 +11504,10 @@
   },
   {
     "name": "minecraft:moss_carpet",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1136091496
+    ],
     "hash": 1136091496,
     "properties": {
       "explosion_resistance": 0.10000000149011612,
@@ -11555,8 +11649,10 @@
   },
   {
     "name": "minecraft:packed_mud",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -224235564
+    ],
     "hash": -224235564,
     "properties": {
       "explosion_resistance": 3,
@@ -11605,8 +11701,10 @@
   },
   {
     "name": "minecraft:warped_fungus",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -1422933532
+    ],
     "hash": -1422933532,
     "properties": {
       "explosion_resistance": 0,
@@ -11674,8 +11772,10 @@
   },
   {
     "name": "minecraft:amethyst_block",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -831947792
+    ],
     "hash": -831947792,
     "properties": {
       "explosion_resistance": 1.5,
@@ -11933,8 +12033,10 @@
   },
   {
     "name": "minecraft:gold_block",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1549804739
+    ],
     "hash": 1549804739,
     "properties": {
       "explosion_resistance": 6,
@@ -12589,8 +12691,10 @@
   },
   {
     "name": "minecraft:lime_shulker_box",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -1431668663
+    ],
     "hash": -1431668663,
     "properties": {
       "explosion_resistance": 2,
@@ -12668,8 +12772,10 @@
   },
   {
     "name": "minecraft:weathered_chiseled_copper",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      2100169659
+    ],
     "hash": 2100169659,
     "properties": {
       "explosion_resistance": 6,
@@ -12963,8 +13069,10 @@
   },
   {
     "name": "minecraft:golden_dandelion",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -758812583
+    ],
     "hash": -758812583,
     "properties": {
       "explosion_resistance": 0,
@@ -13310,8 +13418,10 @@
   },
   {
     "name": "minecraft:snow_bricks",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      750712402
+    ],
     "hash": 750712402,
     "properties": {
       "explosion_resistance": 0.5,
@@ -13531,8 +13641,10 @@
   },
   {
     "name": "minecraft:melon_block",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -890578421
+    ],
     "hash": -890578421,
     "properties": {
       "explosion_resistance": 1,
@@ -13590,8 +13702,10 @@
   },
   {
     "name": "minecraft:raw_gold_block",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -2126961618
+    ],
     "hash": -2126961618,
     "properties": {
       "explosion_resistance": 6,
@@ -13832,8 +13946,10 @@
   },
   {
     "name": "minecraft:tuff",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -194428816
+    ],
     "hash": -194428816,
     "properties": {
       "explosion_resistance": 6,
@@ -14375,8 +14491,10 @@
   },
   {
     "name": "minecraft:chiseled_packed_ice",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -2123236012
+    ],
     "hash": -2123236012,
     "properties": {
       "explosion_resistance": 0.5,
@@ -14545,8 +14663,10 @@
   },
   {
     "name": "minecraft:black_wool",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1558473812
+    ],
     "hash": 1558473812,
     "properties": {
       "explosion_resistance": 0.800000011920929,
@@ -14608,8 +14728,10 @@
   },
   {
     "name": "minecraft:white_shulker_box",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -367808114
+    ],
     "hash": -367808114,
     "properties": {
       "explosion_resistance": 2,
@@ -14687,8 +14809,10 @@
   },
   {
     "name": "minecraft:allium",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -1115536577
+    ],
     "hash": -1115536577,
     "properties": {
       "explosion_resistance": 0,
@@ -14784,8 +14908,10 @@
   },
   {
     "name": "minecraft:copper_grate",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      596285486
+    ],
     "hash": 596285486,
     "properties": {
       "explosion_resistance": 6,
@@ -15364,8 +15490,10 @@
   },
   {
     "name": "minecraft:obsidian",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -1513117254
+    ],
     "hash": -1513117254,
     "properties": {
       "explosion_resistance": 1200,
@@ -15506,8 +15634,10 @@
   },
   {
     "name": "minecraft:mob_spawner",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -1710007245
+    ],
     "hash": -1710007245,
     "properties": {
       "explosion_resistance": 5,
@@ -15631,8 +15761,10 @@
   },
   {
     "name": "minecraft:black_concrete_powder",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -1056205883
+    ],
     "hash": -1056205883,
     "properties": {
       "explosion_resistance": 0.5,
@@ -15813,8 +15945,10 @@
   },
   {
     "name": "minecraft:open_eyeblossom",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -2043716611
+    ],
     "hash": -2043716611,
     "properties": {
       "explosion_resistance": 0,
@@ -15911,8 +16045,10 @@
   },
   {
     "name": "minecraft:polished_granite",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      118998978
+    ],
     "hash": 118998978,
     "properties": {
       "explosion_resistance": 6,
@@ -16354,8 +16490,10 @@
   },
   {
     "name": "minecraft:light_gray_stained_glass",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      646116939
+    ],
     "hash": 646116939,
     "properties": {
       "explosion_resistance": 0.30000001192092896,
@@ -16949,8 +17087,10 @@
   },
   {
     "name": "minecraft:waxed_exposed_copper_grate",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1125768945
+    ],
     "hash": 1125768945,
     "properties": {
       "explosion_resistance": 6,
@@ -17066,8 +17206,10 @@
   },
   {
     "name": "minecraft:exposed_copper",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      600140015
+    ],
     "hash": 600140015,
     "properties": {
       "explosion_resistance": 6,
@@ -17216,8 +17358,10 @@
   },
   {
     "name": "minecraft:red_sand",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -66861741
+    ],
     "hash": -66861741,
     "properties": {
       "explosion_resistance": 0.5,
@@ -17277,8 +17421,10 @@
   },
   {
     "name": "minecraft:stone",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -2144268767
+    ],
     "hash": -2144268767,
     "properties": {
       "explosion_resistance": 6,
@@ -17334,8 +17480,10 @@
   },
   {
     "name": "minecraft:light_block_2",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      922521491
+    ],
     "hash": 922521491,
     "properties": {
       "explosion_resistance": 3600000.75,
@@ -17769,8 +17917,10 @@
   },
   {
     "name": "minecraft:sponge",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -94662439
+    ],
     "hash": -94662439,
     "properties": {
       "explosion_resistance": 0.6000000238418579,
@@ -17930,8 +18080,10 @@
   },
   {
     "name": "minecraft:hardened_clay",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -336983999
+    ],
     "hash": -336983999,
     "properties": {
       "explosion_resistance": 4.199999809265137,
@@ -18585,8 +18737,10 @@
   },
   {
     "name": "minecraft:light_block_6",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -804360913
+    ],
     "hash": -804360913,
     "properties": {
       "explosion_resistance": 3600000.75,
@@ -18646,8 +18800,10 @@
   },
   {
     "name": "minecraft:light_block_8",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -1441865411
+    ],
     "hash": -1441865411,
     "properties": {
       "explosion_resistance": 3600000.75,
@@ -18707,8 +18863,10 @@
   },
   {
     "name": "minecraft:light_block_9",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1097597296
+    ],
     "hash": 1097597296,
     "properties": {
       "explosion_resistance": 3600000.75,
@@ -18845,8 +19003,10 @@
   },
   {
     "name": "minecraft:light_block_7",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1839451442
+    ],
     "hash": 1839451442,
     "properties": {
       "explosion_resistance": 3600000.75,
@@ -18906,8 +19066,10 @@
   },
   {
     "name": "minecraft:light_block_4",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -1213443551
+    ],
     "hash": -1213443551,
     "properties": {
       "explosion_resistance": 3600000.75,
@@ -18967,8 +19129,10 @@
   },
   {
     "name": "minecraft:light_block_5",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1860864804
+    ],
     "hash": 1860864804,
     "properties": {
       "explosion_resistance": 3600000.75,
@@ -19028,8 +19192,10 @@
   },
   {
     "name": "minecraft:light_block_3",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      459990998
+    ],
     "hash": 459990998,
     "properties": {
       "explosion_resistance": 3600000.75,
@@ -19148,8 +19314,10 @@
   },
   {
     "name": "minecraft:light_block_0",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      2127588149
+    ],
     "hash": 2127588149,
     "properties": {
       "explosion_resistance": 3600000.75,
@@ -19209,8 +19377,10 @@
   },
   {
     "name": "minecraft:light_block_1",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -441939672
+    ],
     "hash": -441939672,
     "properties": {
       "explosion_resistance": 3600000.75,
@@ -19529,8 +19699,10 @@
   },
   {
     "name": "minecraft:light_gray_terracotta",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -411014530
+    ],
     "hash": -411014530,
     "properties": {
       "explosion_resistance": 1.25,
@@ -19585,8 +19757,10 @@
   },
   {
     "name": "minecraft:andesite",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1683032592
+    ],
     "hash": 1683032592,
     "properties": {
       "explosion_resistance": 6,
@@ -19642,8 +19816,10 @@
   },
   {
     "name": "minecraft:brown_stained_glass",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -447755188
+    ],
     "hash": -447755188,
     "properties": {
       "explosion_resistance": 0.30000001192092896,
@@ -19695,8 +19871,10 @@
   },
   {
     "name": "minecraft:fire_coral",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      341687485
+    ],
     "hash": 341687485,
     "properties": {
       "explosion_resistance": 0,
@@ -19848,8 +20026,10 @@
   },
   {
     "name": "minecraft:brain_coral",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -2043793234
+    ],
     "hash": -2043793234,
     "properties": {
       "explosion_resistance": 0,
@@ -20492,8 +20672,10 @@
   },
   {
     "name": "minecraft:orange_wool",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -1011696902
+    ],
     "hash": -1011696902,
     "properties": {
       "explosion_resistance": 0.800000011920929,
@@ -20987,8 +21169,10 @@
   },
   {
     "name": "minecraft:light_gray_concrete",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      919423496
+    ],
     "hash": 919423496,
     "properties": {
       "explosion_resistance": 1.7999999523162842,
@@ -21102,8 +21286,10 @@
   },
   {
     "name": "minecraft:waxed_exposed_copper",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1496465303
+    ],
     "hash": 1496465303,
     "properties": {
       "explosion_resistance": 6,
@@ -21226,8 +21412,10 @@
   },
   {
     "name": "minecraft:invisible_bedrock",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1699121088
+    ],
     "hash": 1699121088,
     "properties": {
       "explosion_resistance": 3600000,
@@ -21529,8 +21717,10 @@
   },
   {
     "name": "minecraft:waxed_weathered_copper",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -38144880
+    ],
     "hash": -38144880,
     "properties": {
       "explosion_resistance": 6,
@@ -21939,8 +22129,10 @@
   },
   {
     "name": "minecraft:infested_cracked_stone_bricks",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1839492969
+    ],
     "hash": 1839492969,
     "properties": {
       "explosion_resistance": 0.75,
@@ -22663,8 +22855,10 @@
   },
   {
     "name": "minecraft:infested_mossy_stone_bricks",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -67942651
+    ],
     "hash": -67942651,
     "properties": {
       "explosion_resistance": 0.75,
@@ -23025,8 +23219,10 @@
   },
   {
     "name": "minecraft:sulfur_bricks",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      2099693770
+    ],
     "hash": 2099693770,
     "properties": {
       "explosion_resistance": 6,
@@ -23081,8 +23277,10 @@
   },
   {
     "name": "minecraft:honey_block",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1517479843
+    ],
     "hash": 1517479843,
     "properties": {
       "explosion_resistance": 0,
@@ -23215,8 +23413,10 @@
   },
   {
     "name": "minecraft:dripstone_block",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1289380550
+    ],
     "hash": 1289380550,
     "properties": {
       "explosion_resistance": 1,
@@ -23763,8 +23963,10 @@
   },
   {
     "name": "minecraft:gold_ore",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      2144082742
+    ],
     "hash": 2144082742,
     "properties": {
       "explosion_resistance": 3,
@@ -23908,8 +24110,10 @@
   },
   {
     "name": "minecraft:stonecutter",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1910784310
+    ],
     "hash": 1910784310,
     "properties": {
       "explosion_resistance": 3.5,
@@ -24124,8 +24328,10 @@
   },
   {
     "name": "minecraft:warped_planks",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1862290605
+    ],
     "hash": 1862290605,
     "properties": {
       "explosion_resistance": 3,
@@ -24387,8 +24593,10 @@
   },
   {
     "name": "minecraft:brown_carpet",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -367598733
+    ],
     "hash": -367598733,
     "properties": {
       "explosion_resistance": 0.10000000149011612,
@@ -24711,8 +24919,10 @@
   },
   {
     "name": "minecraft:dead_bubble_coral_block",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1385671143
+    ],
     "hash": 1385671143,
     "properties": {
       "explosion_resistance": 6,
@@ -24973,8 +25183,10 @@
   },
   {
     "name": "minecraft:mangrove_planks",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      647292747
+    ],
     "hash": 647292747,
     "properties": {
       "explosion_resistance": 3,
@@ -25086,8 +25298,10 @@
   },
   {
     "name": "minecraft:emerald_block",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      770369380
+    ],
     "hash": 770369380,
     "properties": {
       "explosion_resistance": 6,
@@ -25206,8 +25420,10 @@
   },
   {
     "name": "minecraft:magenta_wool",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      882906254
+    ],
     "hash": 882906254,
     "properties": {
       "explosion_resistance": 0.800000011920929,
@@ -25269,8 +25485,10 @@
   },
   {
     "name": "minecraft:dead_fire_coral_block",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -819992741
+    ],
     "hash": -819992741,
     "properties": {
       "explosion_resistance": 6,
@@ -25569,8 +25787,10 @@
   },
   {
     "name": "minecraft:red_terracotta",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -238693134
+    ],
     "hash": -238693134,
     "properties": {
       "explosion_resistance": 1.25,
@@ -26425,8 +26645,10 @@
   },
   {
     "name": "minecraft:smooth_basalt",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      368734180
+    ],
     "hash": 368734180,
     "properties": {
       "explosion_resistance": 4.199999809265137,
@@ -26633,8 +26855,10 @@
   },
   {
     "name": "minecraft:waterlily",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -1615946013
+    ],
     "hash": -1615946013,
     "properties": {
       "explosion_resistance": 0,
@@ -26773,8 +26997,10 @@
   },
   {
     "name": "minecraft:hard_light_blue_stained_glass",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1936065603
+    ],
     "hash": 1936065603,
     "properties": {
       "explosion_resistance": 10,
@@ -27996,8 +28222,10 @@
   },
   {
     "name": "minecraft:purple_stained_glass",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -971383025
+    ],
     "hash": -971383025,
     "properties": {
       "explosion_resistance": 0.30000001192092896,
@@ -29338,8 +29566,10 @@
   },
   {
     "name": "minecraft:oxidized_copper",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -1242444440
+    ],
     "hash": -1242444440,
     "properties": {
       "explosion_resistance": 6,
@@ -29396,8 +29626,10 @@
   },
   {
     "name": "minecraft:brown_mushroom",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1548623150
+    ],
     "hash": 1548623150,
     "properties": {
       "explosion_resistance": 0,
@@ -30498,8 +30730,10 @@
   },
   {
     "name": "minecraft:pink_concrete",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      728288428
+    ],
     "hash": 728288428,
     "properties": {
       "explosion_resistance": 1.7999999523162842,
@@ -30554,8 +30788,10 @@
   },
   {
     "name": "minecraft:glowingobsidian",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -421753994
+    ],
     "hash": -421753994,
     "properties": {
       "explosion_resistance": 1200,
@@ -30674,8 +30910,10 @@
   },
   {
     "name": "minecraft:cyan_concrete_powder",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -1141225062
+    ],
     "hash": -1141225062,
     "properties": {
       "explosion_resistance": 0.5,
@@ -31525,8 +31763,10 @@
   },
   {
     "name": "minecraft:dark_oak_planks",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      494521430
+    ],
     "hash": 494521430,
     "properties": {
       "explosion_resistance": 3,
@@ -31587,8 +31827,10 @@
   },
   {
     "name": "minecraft:copper_ore",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -1478483411
+    ],
     "hash": -1478483411,
     "properties": {
       "explosion_resistance": 3,
@@ -32769,8 +33011,10 @@
   },
   {
     "name": "minecraft:cracked_stone_bricks",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      194928973
+    ],
     "hash": 194928973,
     "properties": {
       "explosion_resistance": 6,
@@ -33018,8 +33262,10 @@
   },
   {
     "name": "minecraft:sand",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      138639715
+    ],
     "hash": 138639715,
     "properties": {
       "explosion_resistance": 0.5,
@@ -33388,8 +33634,10 @@
   },
   {
     "name": "minecraft:horn_coral",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      2087327870
+    ],
     "hash": 2087327870,
     "properties": {
       "explosion_resistance": 0,
@@ -33562,8 +33810,10 @@
   },
   {
     "name": "minecraft:cyan_carpet",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      778656297
+    ],
     "hash": 778656297,
     "properties": {
       "explosion_resistance": 0.10000000149011612,
@@ -33640,8 +33890,10 @@
   },
   {
     "name": "minecraft:yellow_concrete",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -591746106
+    ],
     "hash": -591746106,
     "properties": {
       "explosion_resistance": 1.7999999523162842,
@@ -34474,8 +34726,10 @@
   },
   {
     "name": "minecraft:blue_terracotta",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -1839896994
+    ],
     "hash": -1839896994,
     "properties": {
       "explosion_resistance": 1.25,
@@ -34530,8 +34784,10 @@
   },
   {
     "name": "minecraft:sandstone",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -1540286469
+    ],
     "hash": -1540286469,
     "properties": {
       "explosion_resistance": 0.800000011920929,
@@ -35003,8 +35259,10 @@
   },
   {
     "name": "minecraft:mycelium",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1576129324
+    ],
     "hash": 1576129324,
     "properties": {
       "explosion_resistance": 0.6000000238418579,
@@ -35054,8 +35312,10 @@
   },
   {
     "name": "minecraft:undyed_shulker_box",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -1647957089
+    ],
     "hash": -1647957089,
     "properties": {
       "explosion_resistance": 2,
@@ -35133,8 +35393,10 @@
   },
   {
     "name": "minecraft:polished_blackstone",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -1467081089
+    ],
     "hash": -1467081089,
     "properties": {
       "explosion_resistance": 6,
@@ -35376,8 +35638,10 @@
   },
   {
     "name": "minecraft:gray_stained_glass",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -1252645318
+    ],
     "hash": -1252645318,
     "properties": {
       "explosion_resistance": 0.30000001192092896,
@@ -35554,8 +35818,10 @@
   },
   {
     "name": "minecraft:pale_oak_planks",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -353874854
+    ],
     "hash": -353874854,
     "properties": {
       "explosion_resistance": 3,
@@ -35615,8 +35881,10 @@
   },
   {
     "name": "minecraft:waxed_weathered_chiseled_copper",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -488767429
+    ],
     "hash": -488767429,
     "properties": {
       "explosion_resistance": 6,
@@ -35752,8 +36020,10 @@
   },
   {
     "name": "minecraft:green_terracotta",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1197969468
+    ],
     "hash": 1197969468,
     "properties": {
       "explosion_resistance": 1.25,
@@ -36012,8 +36282,10 @@
   },
   {
     "name": "minecraft:weathered_copper_grate",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1315604322
+    ],
     "hash": 1315604322,
     "properties": {
       "explosion_resistance": 6,
@@ -36070,8 +36342,10 @@
   },
   {
     "name": "minecraft:smithing_table",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -855547043
+    ],
     "hash": -855547043,
     "properties": {
       "explosion_resistance": 2.5,
@@ -36767,8 +37041,10 @@
   },
   {
     "name": "minecraft:poppy",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -876992014
+    ],
     "hash": -876992014,
     "properties": {
       "explosion_resistance": 0,
@@ -36943,8 +37219,10 @@
   },
   {
     "name": "minecraft:green_wool",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -258297172
+    ],
     "hash": -258297172,
     "properties": {
       "explosion_resistance": 0.800000011920929,
@@ -37155,8 +37433,10 @@
   },
   {
     "name": "minecraft:mossy_stone_bricks",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -1341221187
+    ],
     "hash": -1341221187,
     "properties": {
       "explosion_resistance": 6,
@@ -37342,8 +37622,10 @@
   },
   {
     "name": "minecraft:green_carpet",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -268292072
+    ],
     "hash": -268292072,
     "properties": {
       "explosion_resistance": 0.10000000149011612,
@@ -37499,8 +37781,10 @@
   },
   {
     "name": "minecraft:redstone_block",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      512666773
+    ],
     "hash": 512666773,
     "properties": {
       "explosion_resistance": 6,
@@ -37838,8 +38122,10 @@
   },
   {
     "name": "minecraft:netherite_block",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -1382353780
+    ],
     "hash": -1382353780,
     "properties": {
       "explosion_resistance": 1200,
@@ -37889,8 +38175,10 @@
   },
   {
     "name": "minecraft:pink_wool",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -1438952986
+    ],
     "hash": -1438952986,
     "properties": {
       "explosion_resistance": 0.800000011920929,
@@ -39486,8 +39774,10 @@
   },
   {
     "name": "minecraft:waxed_exposed_cut_copper",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1193195900
+    ],
     "hash": 1193195900,
     "properties": {
       "explosion_resistance": 6,
@@ -39732,8 +40022,10 @@
   },
   {
     "name": "minecraft:end_stone",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -1253866153
+    ],
     "hash": -1253866153,
     "properties": {
       "explosion_resistance": 9,
@@ -40474,8 +40766,10 @@
   },
   {
     "name": "minecraft:dead_tube_coral_block",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -1507319459
+    ],
     "hash": -1507319459,
     "properties": {
       "explosion_resistance": 6,
@@ -41227,8 +41521,10 @@
   },
   {
     "name": "minecraft:glowstone",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -2040923292
+    ],
     "hash": -2040923292,
     "properties": {
       "explosion_resistance": 0.30000001192092896,
@@ -41652,8 +41948,10 @@
   },
   {
     "name": "minecraft:hard_white_stained_glass",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      987127908
+    ],
     "hash": 987127908,
     "properties": {
       "explosion_resistance": 10,
@@ -42012,8 +42310,10 @@
   },
   {
     "name": "minecraft:cut_red_sandstone",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1019854814
+    ],
     "hash": 1019854814,
     "properties": {
       "explosion_resistance": 0.800000011920929,
@@ -42213,8 +42513,10 @@
   },
   {
     "name": "minecraft:stone_bricks",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1972208509
+    ],
     "hash": 1972208509,
     "properties": {
       "explosion_resistance": 6,
@@ -42636,8 +42938,10 @@
   },
   {
     "name": "minecraft:hard_magenta_stained_glass",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -1865878908
+    ],
     "hash": -1865878908,
     "properties": {
       "explosion_resistance": 10,
@@ -42689,8 +42993,10 @@
   },
   {
     "name": "minecraft:pink_terracotta",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -2038737358
+    ],
     "hash": -2038737358,
     "properties": {
       "explosion_resistance": 1.25,
@@ -42964,8 +43270,10 @@
   },
   {
     "name": "minecraft:blue_orchid",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1273766654
+    ],
     "hash": 1273766654,
     "properties": {
       "explosion_resistance": 0,
@@ -43362,8 +43670,10 @@
   },
   {
     "name": "minecraft:infested_cobblestone",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1889697702
+    ],
     "hash": 1889697702,
     "properties": {
       "explosion_resistance": 0.75,
@@ -43495,8 +43805,10 @@
   },
   {
     "name": "minecraft:cracked_deepslate_tiles",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      976881179
+    ],
     "hash": 976881179,
     "properties": {
       "explosion_resistance": 6,
@@ -44271,8 +44583,10 @@
   },
   {
     "name": "minecraft:structure_void",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1150271535
+    ],
     "hash": 1150271535,
     "properties": {
       "explosion_resistance": 0,
@@ -44315,8 +44629,10 @@
   },
   {
     "name": "minecraft:crimson_nylium",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      240216761
+    ],
     "hash": 240216761,
     "properties": {
       "explosion_resistance": 0.4000000059604645,
@@ -44452,8 +44768,10 @@
   },
   {
     "name": "minecraft:purple_concrete",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -1744598484
+    ],
     "hash": -1744598484,
     "properties": {
       "explosion_resistance": 1.7999999523162842,
@@ -44751,8 +45069,10 @@
   },
   {
     "name": "minecraft:yellow_terracotta",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -1394028696
+    ],
     "hash": -1394028696,
     "properties": {
       "explosion_resistance": 1.25,
@@ -45170,8 +45490,10 @@
   },
   {
     "name": "minecraft:snow",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -2027434956
+    ],
     "hash": -2027434956,
     "properties": {
       "explosion_resistance": 0.20000000298023224,
@@ -45220,8 +45542,10 @@
   },
   {
     "name": "minecraft:diamond_ore",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1419890941
+    ],
     "hash": 1419890941,
     "properties": {
       "explosion_resistance": 3,
@@ -45458,8 +45782,10 @@
   },
   {
     "name": "minecraft:client_request_placeholder_block",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -1957898178
+    ],
     "hash": -1957898178,
     "properties": {
       "explosion_resistance": 3600000,
@@ -45500,8 +45826,10 @@
   },
   {
     "name": "minecraft:slime",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -858454146
+    ],
     "hash": -858454146,
     "properties": {
       "explosion_resistance": 0,
@@ -45745,8 +46073,10 @@
   },
   {
     "name": "minecraft:conduit",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1729458390
+    ],
     "hash": 1729458390,
     "properties": {
       "explosion_resistance": 3,
@@ -45882,8 +46212,10 @@
   },
   {
     "name": "minecraft:lapis_block",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      78929077
+    ],
     "hash": 78929077,
     "properties": {
       "explosion_resistance": 3,
@@ -46284,8 +46616,10 @@
   },
   {
     "name": "minecraft:coal_ore",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      685383673
+    ],
     "hash": 685383673,
     "properties": {
       "explosion_resistance": 3,
@@ -46524,8 +46858,10 @@
   },
   {
     "name": "minecraft:redstone_ore",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      180213920
+    ],
     "hash": 180213920,
     "properties": {
       "explosion_resistance": 3,
@@ -46804,8 +47140,10 @@
   },
   {
     "name": "minecraft:bubble_coral_block",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -1564187623
+    ],
     "hash": -1564187623,
     "properties": {
       "explosion_resistance": 6,
@@ -46860,8 +47198,10 @@
   },
   {
     "name": "minecraft:green_stained_glass",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -1004990747
+    ],
     "hash": -1004990747,
     "properties": {
       "explosion_resistance": 0.30000001192092896,
@@ -47062,8 +47402,10 @@
   },
   {
     "name": "minecraft:infested_chiseled_stone_bricks",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      656057126
+    ],
     "hash": 656057126,
     "properties": {
       "explosion_resistance": 0.75,
@@ -47361,8 +47703,10 @@
   },
   {
     "name": "minecraft:pink_concrete_powder",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -1088265285
+    ],
     "hash": -1088265285,
     "properties": {
       "explosion_resistance": 0.5,
@@ -47502,8 +47846,10 @@
   },
   {
     "name": "minecraft:pink_tulip",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -1791018526
+    ],
     "hash": -1791018526,
     "properties": {
       "explosion_resistance": 0,
@@ -47875,8 +48221,10 @@
   },
   {
     "name": "minecraft:nether_wart_block",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      581531271
+    ],
     "hash": 581531271,
     "properties": {
       "explosion_resistance": 1,
@@ -48104,8 +48452,10 @@
   },
   {
     "name": "minecraft:dead_tube_coral",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      684972525
+    ],
     "hash": 684972525,
     "properties": {
       "explosion_resistance": 0,
@@ -49032,8 +49382,10 @@
   },
   {
     "name": "minecraft:pink_stained_glass",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      665732263
+    ],
     "hash": 665732263,
     "properties": {
       "explosion_resistance": 0.30000001192092896,
@@ -49209,8 +49561,10 @@
   },
   {
     "name": "minecraft:waxed_weathered_copper_grate",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -1251980246
+    ],
     "hash": -1251980246,
     "properties": {
       "explosion_resistance": 6,
@@ -49746,8 +50100,10 @@
   },
   {
     "name": "minecraft:hard_cyan_stained_glass",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -1462419153
+    ],
     "hash": -1462419153,
     "properties": {
       "explosion_resistance": 10,
@@ -50025,8 +50381,10 @@
   },
   {
     "name": "minecraft:lit_redstone_lamp",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      251779881
+    ],
     "hash": 251779881,
     "properties": {
       "explosion_resistance": 0.30000001192092896,
@@ -50081,8 +50439,10 @@
   },
   {
     "name": "minecraft:light_blue_terracotta",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1272302161
+    ],
     "hash": 1272302161,
     "properties": {
       "explosion_resistance": 1.25,
@@ -50268,8 +50628,10 @@
   },
   {
     "name": "minecraft:hard_blue_stained_glass",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -1354413006
+    ],
     "hash": -1354413006,
     "properties": {
       "explosion_resistance": 10,
@@ -50398,8 +50760,10 @@
   },
   {
     "name": "minecraft:hard_purple_stained_glass",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -1122310834
+    ],
     "hash": -1122310834,
     "properties": {
       "explosion_resistance": 10,
@@ -50763,8 +51127,10 @@
   },
   {
     "name": "minecraft:magenta_concrete",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -1651250724
+    ],
     "hash": -1651250724,
     "properties": {
       "explosion_resistance": 1.7999999523162842,
@@ -50819,8 +51185,10 @@
   },
   {
     "name": "minecraft:warped_roots",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1880023250
+    ],
     "hash": 1880023250,
     "properties": {
       "explosion_resistance": 0,
@@ -50910,8 +51278,10 @@
   },
   {
     "name": "minecraft:dark_prismarine",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -1915731833
+    ],
     "hash": -1915731833,
     "properties": {
       "explosion_resistance": 6,
@@ -51126,8 +51496,10 @@
   },
   {
     "name": "minecraft:pink_shulker_box",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -479916018
+    ],
     "hash": -479916018,
     "properties": {
       "explosion_resistance": 2,
@@ -51775,8 +52147,10 @@
   },
   {
     "name": "minecraft:frog_spawn",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -1650734011
+    ],
     "hash": -1650734011,
     "properties": {
       "explosion_resistance": 0,
@@ -51923,8 +52297,10 @@
   },
   {
     "name": "minecraft:acacia_planks",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -997433644
+    ],
     "hash": -997433644,
     "properties": {
       "explosion_resistance": 3,
@@ -52051,8 +52427,10 @@
   },
   {
     "name": "minecraft:red_shulker_box",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      670752730
+    ],
     "hash": 670752730,
     "properties": {
       "explosion_resistance": 2,
@@ -52288,8 +52666,10 @@
   },
   {
     "name": "minecraft:quartz_ore",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -205965389
+    ],
     "hash": -205965389,
     "properties": {
       "explosion_resistance": 3,
@@ -52344,8 +52724,10 @@
   },
   {
     "name": "minecraft:honeycomb_block",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      2128784556
+    ],
     "hash": 2128784556,
     "properties": {
       "explosion_resistance": 0.6000000238418579,
@@ -52398,8 +52780,10 @@
   },
   {
     "name": "minecraft:magenta_concrete_powder",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1135729023
+    ],
     "hash": 1135729023,
     "properties": {
       "explosion_resistance": 0.5,
@@ -52454,8 +52838,10 @@
   },
   {
     "name": "minecraft:fire_coral_block",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      2070863273
+    ],
     "hash": 2070863273,
     "properties": {
       "explosion_resistance": 6,
@@ -53434,8 +53820,10 @@
   },
   {
     "name": "minecraft:orange_stained_glass",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -2052812709
+    ],
     "hash": -2052812709,
     "properties": {
       "explosion_resistance": 0.30000001192092896,
@@ -53564,8 +53952,10 @@
   },
   {
     "name": "minecraft:coarse_dirt",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1884368513
+    ],
     "hash": 1884368513,
     "properties": {
       "explosion_resistance": 0.5,
@@ -53853,8 +54243,10 @@
   },
   {
     "name": "minecraft:cracked_nether_bricks",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1014633093
+    ],
     "hash": 1014633093,
     "properties": {
       "explosion_resistance": 6,
@@ -54365,8 +54757,10 @@
   },
   {
     "name": "minecraft:deepslate_tiles",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      385861263
+    ],
     "hash": 385861263,
     "properties": {
       "explosion_resistance": 6,
@@ -54488,8 +54882,10 @@
   },
   {
     "name": "minecraft:smooth_stone",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      555751865
+    ],
     "hash": 555751865,
     "properties": {
       "explosion_resistance": 6,
@@ -54544,8 +54940,10 @@
   },
   {
     "name": "minecraft:red_mushroom",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -1992436181
+    ],
     "hash": -1992436181,
     "properties": {
       "explosion_resistance": 0,
@@ -54613,8 +55011,10 @@
   },
   {
     "name": "minecraft:lime_concrete",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -1464409123
+    ],
     "hash": -1464409123,
     "properties": {
       "explosion_resistance": 1.7999999523162842,
@@ -54770,8 +55170,10 @@
   },
   {
     "name": "minecraft:gray_terracotta",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1561153741
+    ],
     "hash": 1561153741,
     "properties": {
       "explosion_resistance": 1.25,
@@ -54826,8 +55228,10 @@
   },
   {
     "name": "minecraft:white_tulip",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -1380429918
+    ],
     "hash": -1380429918,
     "properties": {
       "explosion_resistance": 0,
@@ -55286,8 +55690,10 @@
   },
   {
     "name": "minecraft:hard_yellow_stained_glass",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -989034240
+    ],
     "hash": -989034240,
     "properties": {
       "explosion_resistance": 10,
@@ -55339,8 +55745,10 @@
   },
   {
     "name": "minecraft:gilded_blackstone",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1394655156
+    ],
     "hash": 1394655156,
     "properties": {
       "explosion_resistance": 6,
@@ -55455,8 +55863,10 @@
   },
   {
     "name": "minecraft:magenta_terracotta",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -1449045282
+    ],
     "hash": -1449045282,
     "properties": {
       "explosion_resistance": 1.25,
@@ -55511,8 +55921,10 @@
   },
   {
     "name": "minecraft:reserved6",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -110726036
+    ],
     "hash": -110726036,
     "properties": {
       "explosion_resistance": 0,
@@ -55952,8 +56364,10 @@
   },
   {
     "name": "minecraft:grass_block",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -567203660
+    ],
     "hash": -567203660,
     "properties": {
       "explosion_resistance": 0.6000000238418579,
@@ -56011,8 +56425,10 @@
   },
   {
     "name": "minecraft:element_100",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      622617172
+    ],
     "hash": 622617172,
     "properties": {
       "explosion_resistance": 0,
@@ -56142,8 +56558,10 @@
   },
   {
     "name": "minecraft:deadbush",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -85591723
+    ],
     "hash": -85591723,
     "properties": {
       "explosion_resistance": 0,
@@ -56220,8 +56638,10 @@
   },
   {
     "name": "minecraft:podzol",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1711067891
+    ],
     "hash": 1711067891,
     "properties": {
       "explosion_resistance": 0.5,
@@ -57658,8 +58078,10 @@
   },
   {
     "name": "minecraft:lit_redstone_ore",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -1248327310
+    ],
     "hash": -1248327310,
     "properties": {
       "explosion_resistance": 3,
@@ -57717,8 +58139,10 @@
   },
   {
     "name": "minecraft:copper_block",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -593390456
+    ],
     "hash": -593390456,
     "properties": {
       "explosion_resistance": 6,
@@ -58216,8 +58640,10 @@
   },
   {
     "name": "minecraft:cut_copper",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1478169831
+    ],
     "hash": 1478169831,
     "properties": {
       "explosion_resistance": 6,
@@ -58274,8 +58700,10 @@
   },
   {
     "name": "minecraft:polished_blackstone_bricks",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -547680429
+    ],
     "hash": -547680429,
     "properties": {
       "explosion_resistance": 6,
@@ -58696,8 +59124,10 @@
   },
   {
     "name": "minecraft:iron_ore",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      2032622302
+    ],
     "hash": 2032622302,
     "properties": {
       "explosion_resistance": 3,
@@ -59580,8 +60010,10 @@
   },
   {
     "name": "minecraft:hard_glass",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -774892487
+    ],
     "hash": -774892487,
     "properties": {
       "explosion_resistance": 10,
@@ -59633,8 +60065,10 @@
   },
   {
     "name": "minecraft:brick_block",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1184293289
+    ],
     "hash": 1184293289,
     "properties": {
       "explosion_resistance": 6,
@@ -60243,8 +60677,10 @@
   },
   {
     "name": "minecraft:birch_planks",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -1864524097
+    ],
     "hash": -1864524097,
     "properties": {
       "explosion_resistance": 3,
@@ -60523,8 +60959,10 @@
   },
   {
     "name": "minecraft:crimson_planks",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1967379138
+    ],
     "hash": 1967379138,
     "properties": {
       "explosion_resistance": 3,
@@ -61111,8 +61549,10 @@
   },
   {
     "name": "minecraft:white_terracotta",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1051498658
+    ],
     "hash": 1051498658,
     "properties": {
       "explosion_resistance": 1.25,
@@ -61167,8 +61607,10 @@
   },
   {
     "name": "minecraft:light_blue_carpet",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -1953704051
+    ],
     "hash": -1953704051,
     "properties": {
       "explosion_resistance": 0.10000000149011612,
@@ -61360,8 +61802,10 @@
   },
   {
     "name": "minecraft:white_concrete_powder",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -1067198061
+    ],
     "hash": -1067198061,
     "properties": {
       "explosion_resistance": 0.5,
@@ -61416,8 +61860,10 @@
   },
   {
     "name": "minecraft:white_stained_glass",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -736463769
+    ],
     "hash": -736463769,
     "properties": {
       "explosion_resistance": 0.30000001192092896,
@@ -61469,8 +61915,10 @@
   },
   {
     "name": "minecraft:waxed_weathered_cut_copper",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1426268431
+    ],
     "hash": 1426268431,
     "properties": {
       "explosion_resistance": 6,
@@ -62484,8 +62932,10 @@
   },
   {
     "name": "minecraft:jukebox",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1605519270
+    ],
     "hash": 1605519270,
     "properties": {
       "explosion_resistance": 6,
@@ -62611,8 +63061,10 @@
   },
   {
     "name": "minecraft:chiseled_sulfur",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      2040895447
+    ],
     "hash": 2040895447,
     "properties": {
       "explosion_resistance": 6,
@@ -62885,8 +63337,10 @@
   },
   {
     "name": "minecraft:shroomlight",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -1953927892
+    ],
     "hash": -1953927892,
     "properties": {
       "explosion_resistance": 1,
@@ -63178,8 +63632,10 @@
   },
   {
     "name": "minecraft:cornflower",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -1061464456
+    ],
     "hash": -1061464456,
     "properties": {
       "explosion_resistance": 0,
@@ -63386,8 +63842,10 @@
   },
   {
     "name": "minecraft:chiseled_polished_blackstone",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -157993866
+    ],
     "hash": -157993866,
     "properties": {
       "explosion_resistance": 6,
@@ -63973,8 +64431,10 @@
   },
   {
     "name": "minecraft:chiseled_deepslate",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1092855370
+    ],
     "hash": 1092855370,
     "properties": {
       "explosion_resistance": 6,
@@ -64154,8 +64614,10 @@
   },
   {
     "name": "minecraft:polished_calcite",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1822615817
+    ],
     "hash": 1822615817,
     "properties": {
       "explosion_resistance": 0.75,
@@ -64309,8 +64771,10 @@
   },
   {
     "name": "minecraft:red_stained_glass",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1491455451
+    ],
     "hash": 1491455451,
     "properties": {
       "explosion_resistance": 0.30000001192092896,
@@ -64362,8 +64826,10 @@
   },
   {
     "name": "minecraft:infested_stone_bricks",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1188684497
+    ],
     "hash": 1188684497,
     "properties": {
       "explosion_resistance": 0.75,
@@ -64418,8 +64884,10 @@
   },
   {
     "name": "minecraft:raw_copper_block",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1063959733
+    ],
     "hash": 1063959733,
     "properties": {
       "explosion_resistance": 6,
@@ -64761,8 +65229,10 @@
   },
   {
     "name": "minecraft:oxidized_chiseled_copper",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      797802271
+    ],
     "hash": 797802271,
     "properties": {
       "explosion_resistance": 6,
@@ -64976,8 +65446,10 @@
   },
   {
     "name": "minecraft:tall_dry_grass",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      935230755
+    ],
     "hash": 935230755,
     "properties": {
       "explosion_resistance": 0,
@@ -65065,8 +65537,10 @@
   },
   {
     "name": "minecraft:horn_coral_block",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      480717650
+    ],
     "hash": 480717650,
     "properties": {
       "explosion_resistance": 6,
@@ -65521,8 +65995,10 @@
   },
   {
     "name": "minecraft:coal_block",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      2126838376
+    ],
     "hash": 2126838376,
     "properties": {
       "explosion_resistance": 6,
@@ -65776,8 +66252,10 @@
   },
   {
     "name": "minecraft:cyan_wool",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -1207885395
+    ],
     "hash": -1207885395,
     "properties": {
       "explosion_resistance": 0.800000011920929,
@@ -66151,8 +66629,10 @@
   },
   {
     "name": "minecraft:red_shrub",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1319997426
+    ],
     "hash": 1319997426,
     "properties": {
       "explosion_resistance": 0,
@@ -66257,8 +66737,10 @@
   },
   {
     "name": "minecraft:gray_shulker_box",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      382425271
+    ],
     "hash": 382425271,
     "properties": {
       "explosion_resistance": 2,
@@ -66447,8 +66929,10 @@
   },
   {
     "name": "minecraft:cracked_deepslate_bricks",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      339494639
+    ],
     "hash": 339494639,
     "properties": {
       "explosion_resistance": 6,
@@ -66755,8 +67239,10 @@
   },
   {
     "name": "minecraft:waxed_copper_grate",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1619208318
+    ],
     "hash": 1619208318,
     "properties": {
       "explosion_resistance": 6,
@@ -66813,8 +67299,10 @@
   },
   {
     "name": "minecraft:exposed_copper_grate",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -1263973663
+    ],
     "hash": -1263973663,
     "properties": {
       "explosion_resistance": 6,
@@ -66957,8 +67445,10 @@
   },
   {
     "name": "minecraft:dirt_with_roots",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      985900240
+    ],
     "hash": 985900240,
     "properties": {
       "explosion_resistance": 0.5,
@@ -67264,8 +67754,10 @@
   },
   {
     "name": "minecraft:white_wool",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -1869155698
+    ],
     "hash": -1869155698,
     "properties": {
       "explosion_resistance": 0.800000011920929,
@@ -67929,8 +68421,10 @@
   },
   {
     "name": "minecraft:deepslate_bricks",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -814686073
+    ],
     "hash": -814686073,
     "properties": {
       "explosion_resistance": 6,
@@ -68317,8 +68811,10 @@
   },
   {
     "name": "minecraft:oxidized_cut_copper",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -1144556273
+    ],
     "hash": -1144556273,
     "properties": {
       "explosion_resistance": 6,
@@ -68375,8 +68871,10 @@
   },
   {
     "name": "minecraft:flowering_azalea",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      356354615
+    ],
     "hash": 356354615,
     "properties": {
       "explosion_resistance": 0,
@@ -68545,8 +69043,10 @@
   },
   {
     "name": "minecraft:blue_wool",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1416924150
+    ],
     "hash": 1416924150,
     "properties": {
       "explosion_resistance": 0.800000011920929,
@@ -70010,8 +70510,10 @@
   },
   {
     "name": "minecraft:soul_sand",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -1289874924
+    ],
     "hash": -1289874924,
     "properties": {
       "explosion_resistance": 0.5,
@@ -70154,8 +70656,10 @@
   },
   {
     "name": "minecraft:element_104",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      850784344
+    ],
     "hash": 850784344,
     "properties": {
       "explosion_resistance": 0,
@@ -70193,8 +70697,10 @@
   },
   {
     "name": "minecraft:element_102",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -841110686
+    ],
     "hash": -841110686,
     "properties": {
       "explosion_resistance": 0,
@@ -70232,8 +70738,10 @@
   },
   {
     "name": "minecraft:element_101",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1693955217
+    ],
     "hash": 1693955217,
     "properties": {
       "explosion_resistance": 0,
@@ -70271,8 +70779,10 @@
   },
   {
     "name": "minecraft:element_103",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      820201823
+    ],
     "hash": 820201823,
     "properties": {
       "explosion_resistance": 0,
@@ -70310,8 +70820,10 @@
   },
   {
     "name": "minecraft:element_108",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1592286908
+    ],
     "hash": 1592286908,
     "properties": {
       "explosion_resistance": 0,
@@ -70349,8 +70861,10 @@
   },
   {
     "name": "minecraft:element_106",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -1669550330
+    ],
     "hash": -1669550330,
     "properties": {
       "explosion_resistance": 0,
@@ -70388,8 +70902,10 @@
   },
   {
     "name": "minecraft:element_105",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1313797989
+    ],
     "hash": 1313797989,
     "properties": {
       "explosion_resistance": 0,
@@ -70427,8 +70943,10 @@
   },
   {
     "name": "minecraft:element_107",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1103040387
+    ],
     "hash": 1103040387,
     "properties": {
       "explosion_resistance": 0,
@@ -70466,8 +70984,10 @@
   },
   {
     "name": "minecraft:element_115",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      2024432850
+    ],
     "hash": 2024432850,
     "properties": {
       "explosion_resistance": 0,
@@ -70505,8 +71025,10 @@
   },
   {
     "name": "minecraft:element_111",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      2077129334
+    ],
     "hash": 2077129334,
     "properties": {
       "explosion_resistance": 0,
@@ -70544,8 +71066,10 @@
   },
   {
     "name": "minecraft:element_113",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -111803192
+    ],
     "hash": -111803192,
     "properties": {
       "explosion_resistance": 0,
@@ -70583,8 +71107,10 @@
   },
   {
     "name": "minecraft:element_109",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -2053924007
+    ],
     "hash": -2053924007,
     "properties": {
       "explosion_resistance": 0,
@@ -70622,8 +71148,10 @@
   },
   {
     "name": "minecraft:element_112",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1093541077
+    ],
     "hash": 1093541077,
     "properties": {
       "explosion_resistance": 0,
@@ -70661,8 +71189,10 @@
   },
   {
     "name": "minecraft:element_117",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      826817732
+    ],
     "hash": 826817732,
     "properties": {
       "explosion_resistance": 0,
@@ -70700,8 +71230,10 @@
   },
   {
     "name": "minecraft:element_110",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1107502899
+    ],
     "hash": 1107502899,
     "properties": {
       "explosion_resistance": 0,
@@ -70739,8 +71271,10 @@
   },
   {
     "name": "minecraft:element_116",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -286131519
+    ],
     "hash": -286131519,
     "properties": {
       "explosion_resistance": 0,
@@ -70841,8 +71375,10 @@
   },
   {
     "name": "minecraft:element_118",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1604450779
+    ],
     "hash": 1604450779,
     "properties": {
       "explosion_resistance": 0,
@@ -70880,8 +71416,10 @@
   },
   {
     "name": "minecraft:element_114",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -474224433
+    ],
     "hash": -474224433,
     "properties": {
       "explosion_resistance": 0,
@@ -71163,8 +71701,10 @@
   },
   {
     "name": "minecraft:moving_block",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -643868163
+    ],
     "hash": -643868163,
     "properties": {
       "explosion_resistance": 0,
@@ -71431,8 +71971,10 @@
   },
   {
     "name": "minecraft:dirt",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -2108756090
+    ],
     "hash": -2108756090,
     "properties": {
       "explosion_resistance": 0.5,
@@ -71883,8 +72425,10 @@
   },
   {
     "name": "minecraft:brain_coral_block",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -1099594858
+    ],
     "hash": -1099594858,
     "properties": {
       "explosion_resistance": 6,
@@ -72147,8 +72691,10 @@
   },
   {
     "name": "minecraft:bamboo_planks",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -1843072030
+    ],
     "hash": -1843072030,
     "properties": {
       "explosion_resistance": 3,
@@ -72393,8 +72939,10 @@
   },
   {
     "name": "minecraft:chiseled_copper",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -1178423945
+    ],
     "hash": -1178423945,
     "properties": {
       "explosion_resistance": 6,
@@ -72740,8 +73288,10 @@
   },
   {
     "name": "minecraft:pale_moss_block",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      924256979
+    ],
     "hash": 924256979,
     "properties": {
       "explosion_resistance": 0.10000000149011612,
@@ -73053,8 +73603,10 @@
   },
   {
     "name": "minecraft:deny",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -1519603689
+    ],
     "hash": -1519603689,
     "properties": {
       "explosion_resistance": 3600,
@@ -73101,8 +73653,10 @@
   },
   {
     "name": "minecraft:blue_stained_glass",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1552706627
+    ],
     "hash": 1552706627,
     "properties": {
       "explosion_resistance": 0.30000001192092896,
@@ -73391,8 +73945,10 @@
   },
   {
     "name": "minecraft:light_blue_stained_glass",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1387983062
+    ],
     "hash": 1387983062,
     "properties": {
       "explosion_resistance": 0.30000001192092896,
@@ -73589,8 +74145,10 @@
   },
   {
     "name": "minecraft:soul_soil",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      601701031
+    ],
     "hash": 601701031,
     "properties": {
       "explosion_resistance": 0.5,
@@ -73715,8 +74273,10 @@
   },
   {
     "name": "minecraft:crafting_table",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1752181952
+    ],
     "hash": 1752181952,
     "properties": {
       "explosion_resistance": 2.5,
@@ -73839,8 +74399,10 @@
   },
   {
     "name": "minecraft:reinforced_deepslate",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1769900828
+    ],
     "hash": 1769900828,
     "properties": {
       "explosion_resistance": 1200,
@@ -74598,8 +75160,10 @@
   },
   {
     "name": "minecraft:polished_diorite",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1362605798
+    ],
     "hash": 1362605798,
     "properties": {
       "explosion_resistance": 6,
@@ -74731,8 +75295,10 @@
   },
   {
     "name": "minecraft:fletching_table",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1247520413
+    ],
     "hash": 1247520413,
     "properties": {
       "explosion_resistance": 2.5,
@@ -75918,8 +76484,10 @@
   },
   {
     "name": "minecraft:cinnabar_bricks",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      258074389
+    ],
     "hash": 258074389,
     "properties": {
       "explosion_resistance": 6,
@@ -76915,8 +77483,10 @@
   },
   {
     "name": "minecraft:brown_concrete_powder",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -1406482624
+    ],
     "hash": -1406482624,
     "properties": {
       "explosion_resistance": 0.5,
@@ -77467,8 +78037,10 @@
   },
   {
     "name": "minecraft:warped_wart_block",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1820365362
+    ],
     "hash": 1820365362,
     "properties": {
       "explosion_resistance": 1,
@@ -77601,8 +78173,10 @@
   },
   {
     "name": "minecraft:green_concrete",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1381373594
+    ],
     "hash": 1381373594,
     "properties": {
       "explosion_resistance": 1.7999999523162842,
@@ -77986,8 +78560,10 @@
   },
   {
     "name": "minecraft:yellow_carpet",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -2068865284
+    ],
     "hash": -2068865284,
     "properties": {
       "explosion_resistance": 0.10000000149011612,
@@ -78141,8 +78717,10 @@
   },
   {
     "name": "minecraft:light_gray_shulker_box",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -191146878
+    ],
     "hash": -191146878,
     "properties": {
       "explosion_resistance": 2,
@@ -78333,8 +78911,10 @@
   },
   {
     "name": "minecraft:resin_bricks",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      2086713373
+    ],
     "hash": 2086713373,
     "properties": {
       "explosion_resistance": 6,
@@ -78513,8 +79093,10 @@
   },
   {
     "name": "minecraft:black_stained_glass",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      165342613
+    ],
     "hash": 165342613,
     "properties": {
       "explosion_resistance": 0.30000001192092896,
@@ -78566,8 +79148,10 @@
   },
   {
     "name": "minecraft:cyan_stained_glass",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      2073359842
+    ],
     "hash": 2073359842,
     "properties": {
       "explosion_resistance": 0.30000001192092896,
@@ -78619,8 +79203,10 @@
   },
   {
     "name": "minecraft:dead_horn_coral",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -419885808
+    ],
     "hash": -419885808,
     "properties": {
       "explosion_resistance": 0,
@@ -79221,8 +79807,10 @@
   },
   {
     "name": "minecraft:barrier",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      951810905
+    ],
     "hash": 951810905,
     "properties": {
       "explosion_resistance": 3600000.75,
@@ -79902,8 +80490,10 @@
   },
   {
     "name": "minecraft:hard_black_stained_glass",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -1613061702
+    ],
     "hash": -1613061702,
     "properties": {
       "explosion_resistance": 10,
@@ -79955,8 +80545,10 @@
   },
   {
     "name": "minecraft:tinted_glass",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      2136584036
+    ],
     "hash": 2136584036,
     "properties": {
       "explosion_resistance": 0.30000001192092896,
@@ -80620,8 +81212,10 @@
   },
   {
     "name": "minecraft:cut_sandstone",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      297338022
+    ],
     "hash": 297338022,
     "properties": {
       "explosion_resistance": 0.800000011920929,
@@ -80676,8 +81270,10 @@
   },
   {
     "name": "minecraft:lime_wool",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1776245615
+    ],
     "hash": 1776245615,
     "properties": {
       "explosion_resistance": 0.800000011920929,
@@ -80821,8 +81417,10 @@
   },
   {
     "name": "minecraft:black_shulker_box",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      887979100
+    ],
     "hash": 887979100,
     "properties": {
       "explosion_resistance": 2,
@@ -81274,8 +81872,10 @@
   },
   {
     "name": "minecraft:chiseled_sandstone",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      506739042
+    ],
     "hash": 506739042,
     "properties": {
       "explosion_resistance": 0.800000011920929,
@@ -81508,8 +82108,10 @@
   },
   {
     "name": "minecraft:black_carpet",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -765532584
+    ],
     "hash": -765532584,
     "properties": {
       "explosion_resistance": 0.10000000149011612,
@@ -82922,8 +83524,10 @@
   },
   {
     "name": "minecraft:fern",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -1146418422
+    ],
     "hash": -1146418422,
     "properties": {
       "explosion_resistance": 0,
@@ -83076,8 +83680,10 @@
   },
   {
     "name": "minecraft:infested_stone",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -1306003547
+    ],
     "hash": -1306003547,
     "properties": {
       "explosion_resistance": 0.75,
@@ -83132,8 +83738,10 @@
   },
   {
     "name": "minecraft:torchflower",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -133267933
+    ],
     "hash": -133267933,
     "properties": {
       "explosion_resistance": 0,
@@ -83227,8 +83835,10 @@
   },
   {
     "name": "minecraft:short_dry_grass",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1208577191
+    ],
     "hash": 1208577191,
     "properties": {
       "explosion_resistance": 0,
@@ -83632,8 +84242,10 @@
   },
   {
     "name": "minecraft:glass",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      927668178
+    ],
     "hash": 927668178,
     "properties": {
       "explosion_resistance": 0.30000001192092896,
@@ -83763,8 +84375,10 @@
   },
   {
     "name": "minecraft:prismarine",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -1243235801
+    ],
     "hash": -1243235801,
     "properties": {
       "explosion_resistance": 6,
@@ -84197,8 +84811,10 @@
   },
   {
     "name": "minecraft:deepslate_gold_ore",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      360452980
+    ],
     "hash": 360452980,
     "properties": {
       "explosion_resistance": 3,
@@ -84380,8 +84996,10 @@
   },
   {
     "name": "minecraft:black_terracotta",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -1088692924
+    ],
     "hash": -1088692924,
     "properties": {
       "explosion_resistance": 1.25,
@@ -84560,8 +85178,10 @@
   },
   {
     "name": "minecraft:ancient_debris",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      274932653
+    ],
     "hash": 274932653,
     "properties": {
       "explosion_resistance": 1200,
@@ -84712,8 +85332,10 @@
   },
   {
     "name": "minecraft:hard_orange_stained_glass",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -942302750
+    ],
     "hash": -942302750,
     "properties": {
       "explosion_resistance": 10,
@@ -85184,8 +85806,10 @@
   },
   {
     "name": "minecraft:exposed_cut_copper",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1152328132
+    ],
     "hash": 1152328132,
     "properties": {
       "explosion_resistance": 6,
@@ -85302,8 +85926,10 @@
   },
   {
     "name": "minecraft:wither_rose",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1070281985
+    ],
     "hash": 1070281985,
     "properties": {
       "explosion_resistance": 0,
@@ -85463,8 +86089,10 @@
   },
   {
     "name": "minecraft:mangrove_roots",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      503319956
+    ],
     "hash": 503319956,
     "properties": {
       "explosion_resistance": 0.699999988079071,
@@ -86007,8 +86635,10 @@
   },
   {
     "name": "minecraft:brown_concrete",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      229769057
+    ],
     "hash": 229769057,
     "properties": {
       "explosion_resistance": 1.7999999523162842,
@@ -86063,8 +86693,10 @@
   },
   {
     "name": "minecraft:orange_shulker_box",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -1730998678
+    ],
     "hash": -1730998678,
     "properties": {
       "explosion_resistance": 2,
@@ -86142,8 +86774,10 @@
   },
   {
     "name": "minecraft:bubble_coral",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      760973449
+    ],
     "hash": 760973449,
     "properties": {
       "explosion_resistance": 0,
@@ -86231,8 +86865,10 @@
   },
   {
     "name": "minecraft:chiseled_resin_bricks",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      383663638
+    ],
     "hash": 383663638,
     "properties": {
       "explosion_resistance": 6,
@@ -86365,8 +87001,10 @@
   },
   {
     "name": "minecraft:blue_shulker_box",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1525866702
+    ],
     "hash": 1525866702,
     "properties": {
       "explosion_resistance": 2,
@@ -86680,8 +87318,10 @@
   },
   {
     "name": "minecraft:cinnabar",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -1113577883
+    ],
     "hash": -1113577883,
     "properties": {
       "explosion_resistance": 6,
@@ -86989,8 +87629,10 @@
   },
   {
     "name": "minecraft:dead_fire_coral",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1592597203
+    ],
     "hash": 1592597203,
     "properties": {
       "explosion_resistance": 0,
@@ -87692,8 +88334,10 @@
   },
   {
     "name": "minecraft:poplar_planks",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1414931100
+    ],
     "hash": 1414931100,
     "properties": {
       "explosion_resistance": 3,
@@ -87753,8 +88397,10 @@
   },
   {
     "name": "minecraft:jungle_planks",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1113608855
+    ],
     "hash": 1113608855,
     "properties": {
       "explosion_resistance": 3,
@@ -88066,8 +88712,10 @@
   },
   {
     "name": "minecraft:quartz_bricks",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -1961826404
+    ],
     "hash": -1961826404,
     "properties": {
       "explosion_resistance": 0.800000011920929,
@@ -88122,8 +88770,10 @@
   },
   {
     "name": "minecraft:warped_nylium",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -1538785618
+    ],
     "hash": -1538785618,
     "properties": {
       "explosion_resistance": 0.4000000059604645,
@@ -88483,8 +89133,10 @@
   },
   {
     "name": "minecraft:chiseled_cinnabar",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -515449382
+    ],
     "hash": -515449382,
     "properties": {
       "explosion_resistance": 6,
@@ -88670,8 +89322,10 @@
   },
   {
     "name": "minecraft:deepslate_emerald_ore",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -1417960745
+    ],
     "hash": -1417960745,
     "properties": {
       "explosion_resistance": 3,
@@ -89219,8 +89873,10 @@
   },
   {
     "name": "minecraft:purple_terracotta",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -1757162362
+    ],
     "hash": -1757162362,
     "properties": {
       "explosion_resistance": 1.25,
@@ -89399,8 +90055,10 @@
   },
   {
     "name": "minecraft:target",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -842110736
+    ],
     "hash": -842110736,
     "properties": {
       "explosion_resistance": 0.5,
@@ -89449,8 +90107,10 @@
   },
   {
     "name": "minecraft:hard_lime_stained_glass",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      826766177
+    ],
     "hash": 826766177,
     "properties": {
       "explosion_resistance": 10,
@@ -90007,8 +90667,10 @@
   },
   {
     "name": "minecraft:light_block_10",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -749056407
+    ],
     "hash": -749056407,
     "properties": {
       "explosion_resistance": 3600000.75,
@@ -90262,8 +90924,10 @@
   },
   {
     "name": "minecraft:light_block_12",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -1735938729
+    ],
     "hash": -1735938729,
     "properties": {
       "explosion_resistance": 3600000.75,
@@ -90397,8 +91061,10 @@
   },
   {
     "name": "minecraft:light_block_13",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      97256794
+    ],
     "hash": 97256794,
     "properties": {
       "explosion_resistance": 3600000.75,
@@ -90458,8 +91124,10 @@
   },
   {
     "name": "minecraft:nether_sprouts",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -581941958
+    ],
     "hash": -581941958,
     "properties": {
       "explosion_resistance": 0,
@@ -90547,8 +91215,10 @@
   },
   {
     "name": "minecraft:light_block_14",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1738610365
+    ],
     "hash": 1738610365,
     "properties": {
       "explosion_resistance": 3600000.75,
@@ -90608,8 +91278,10 @@
   },
   {
     "name": "minecraft:light_block_11",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -1191192756
+    ],
     "hash": -1191192756,
     "properties": {
       "explosion_resistance": 3600000.75,
@@ -90669,8 +91341,10 @@
   },
   {
     "name": "minecraft:light_block_15",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -16894224
+    ],
     "hash": -16894224,
     "properties": {
       "explosion_resistance": 3600000.75,
@@ -90825,8 +91499,10 @@
   },
   {
     "name": "minecraft:dead_horn_coral_block",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -1169945792
+    ],
     "hash": -1169945792,
     "properties": {
       "explosion_resistance": 6,
@@ -90946,8 +91622,10 @@
   },
   {
     "name": "minecraft:resin_block",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      330851185
+    ],
     "hash": 330851185,
     "properties": {
       "explosion_resistance": 0,
@@ -91235,8 +91913,10 @@
   },
   {
     "name": "minecraft:green_shulker_box",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -2052548404
+    ],
     "hash": -2052548404,
     "properties": {
       "explosion_resistance": 2,
@@ -91584,8 +92264,10 @@
   },
   {
     "name": "minecraft:red_sandstone",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1502365015
+    ],
     "hash": 1502365015,
     "properties": {
       "explosion_resistance": 0.800000011920929,
@@ -91776,8 +92458,10 @@
   },
   {
     "name": "minecraft:hard_green_stained_glass",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1756571402
+    ],
     "hash": 1756571402,
     "properties": {
       "explosion_resistance": 10,
@@ -92161,8 +92845,10 @@
   },
   {
     "name": "minecraft:moss_block",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -551148041
+    ],
     "hash": -551148041,
     "properties": {
       "explosion_resistance": 0.10000000149011612,
@@ -92393,8 +93079,10 @@
   },
   {
     "name": "minecraft:purple_concrete_powder",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      593594903
+    ],
     "hash": 593594903,
     "properties": {
       "explosion_resistance": 0.5,
@@ -92641,8 +93329,10 @@
   },
   {
     "name": "minecraft:short_grass",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -1467063515
+    ],
     "hash": -1467063515,
     "properties": {
       "explosion_resistance": 0,
@@ -93126,8 +93816,10 @@
   },
   {
     "name": "minecraft:exposed_chiseled_copper",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1071398502
+    ],
     "hash": 1071398502,
     "properties": {
       "explosion_resistance": 6,
@@ -93406,8 +94098,10 @@
   },
   {
     "name": "minecraft:web",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      955936010
+    ],
     "hash": 955936010,
     "properties": {
       "explosion_resistance": 4,
@@ -93779,8 +94473,10 @@
   },
   {
     "name": "minecraft:deepslate_redstone_ore",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      299238750
+    ],
     "hash": 299238750,
     "properties": {
       "explosion_resistance": 3,
@@ -93838,8 +94534,10 @@
   },
   {
     "name": "minecraft:dead_brain_coral_block",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -1709117648
+    ],
     "hash": -1709117648,
     "properties": {
       "explosion_resistance": 6,
@@ -93894,8 +94592,10 @@
   },
   {
     "name": "minecraft:oxidized_copper_grate",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1903310502
+    ],
     "hash": 1903310502,
     "properties": {
       "explosion_resistance": 6,
@@ -94028,8 +94728,10 @@
   },
   {
     "name": "minecraft:cobbled_deepslate",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -119993289
+    ],
     "hash": -119993289,
     "properties": {
       "explosion_resistance": 6,
@@ -94166,8 +94868,10 @@
   },
   {
     "name": "minecraft:tuff_bricks",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -1048049174
+    ],
     "hash": -1048049174,
     "properties": {
       "explosion_resistance": 6,
@@ -94369,8 +95073,10 @@
   },
   {
     "name": "minecraft:bookshelf",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -1933568489
+    ],
     "hash": -1933568489,
     "properties": {
       "explosion_resistance": 1.5,
@@ -94574,8 +95280,10 @@
   },
   {
     "name": "minecraft:mud",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1234506994
+    ],
     "hash": 1234506994,
     "properties": {
       "explosion_resistance": 0.5,
@@ -94625,8 +95333,10 @@
   },
   {
     "name": "minecraft:air",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -604749536
+    ],
     "hash": -604749536,
     "properties": {
       "explosion_resistance": 0,
@@ -94677,8 +95387,10 @@
   },
   {
     "name": "minecraft:ice",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      107547877
+    ],
     "hash": 107547877,
     "properties": {
       "explosion_resistance": 0.5,
@@ -94869,8 +95581,10 @@
   },
   {
     "name": "minecraft:black_concrete",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      227928282
+    ],
     "hash": 227928282,
     "properties": {
       "explosion_resistance": 1.7999999523162842,
@@ -94997,8 +95711,10 @@
   },
   {
     "name": "minecraft:azalea",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -731457553
+    ],
     "hash": -731457553,
     "properties": {
       "explosion_resistance": 0,
@@ -95074,8 +95790,10 @@
   },
   {
     "name": "minecraft:crying_obsidian",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1581112104
+    ],
     "hash": 1581112104,
     "properties": {
       "explosion_resistance": 1200,
@@ -95131,8 +95849,10 @@
   },
   {
     "name": "minecraft:blue_concrete_powder",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1173845579
+    ],
     "hash": 1173845579,
     "properties": {
       "explosion_resistance": 0.5,
@@ -95650,8 +96370,10 @@
   },
   {
     "name": "minecraft:orange_concrete",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1060622528
+    ],
     "hash": 1060622528,
     "properties": {
       "explosion_resistance": 1.7999999523162842,
@@ -95768,8 +96490,10 @@
   },
   {
     "name": "minecraft:enchanting_table",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1230080101
+    ],
     "hash": 1230080101,
     "properties": {
       "explosion_resistance": 1200,
@@ -95937,8 +96661,10 @@
   },
   {
     "name": "minecraft:lime_carpet",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -472719281
+    ],
     "hash": -472719281,
     "properties": {
       "explosion_resistance": 0.10000000149011612,
@@ -96015,8 +96741,10 @@
   },
   {
     "name": "minecraft:closed_eyeblossom",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      2018094267
+    ],
     "hash": 2018094267,
     "properties": {
       "explosion_resistance": 0,
@@ -96543,8 +97271,10 @@
   },
   {
     "name": "minecraft:orange_tulip",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -1011475722
+    ],
     "hash": -1011475722,
     "properties": {
       "explosion_resistance": 0,
@@ -96788,8 +97518,10 @@
   },
   {
     "name": "minecraft:brown_shulker_box",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1634303081
+    ],
     "hash": 1634303081,
     "properties": {
       "explosion_resistance": 2,
@@ -97276,8 +98008,10 @@
   },
   {
     "name": "minecraft:mud_bricks",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -2093611356
+    ],
     "hash": -2093611356,
     "properties": {
       "explosion_resistance": 3,
@@ -98330,8 +99064,10 @@
   },
   {
     "name": "minecraft:hard_red_stained_glass",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      28161960
+    ],
     "hash": 28161960,
     "properties": {
       "explosion_resistance": 10,
@@ -98448,8 +99184,10 @@
   },
   {
     "name": "minecraft:bush",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -1333695061
+    ],
     "hash": -1333695061,
     "properties": {
       "explosion_resistance": 0,
@@ -98834,8 +99572,10 @@
   },
   {
     "name": "minecraft:light_blue_shulker_box",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      885329687
+    ],
     "hash": 885329687,
     "properties": {
       "explosion_resistance": 2,
@@ -99271,8 +100011,10 @@
   },
   {
     "name": "minecraft:budding_amethyst",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -1062772016
+    ],
     "hash": -1062772016,
     "properties": {
       "explosion_resistance": 1.5,
@@ -99687,8 +100429,10 @@
   },
   {
     "name": "minecraft:green_concrete_powder",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      326898957
+    ],
     "hash": 326898957,
     "properties": {
       "explosion_resistance": 0.5,
@@ -99743,8 +100487,10 @@
   },
   {
     "name": "minecraft:element_13",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1536780448
+    ],
     "hash": 1536780448,
     "properties": {
       "explosion_resistance": 0,
@@ -99782,8 +100528,10 @@
   },
   {
     "name": "minecraft:element_0",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -659192149
+    ],
     "hash": -659192149,
     "properties": {
       "explosion_resistance": 0,
@@ -99955,8 +100703,10 @@
   },
   {
     "name": "minecraft:netherrack",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -2144106048
+    ],
     "hash": -2144106048,
     "properties": {
       "explosion_resistance": 0.4000000059604645,
@@ -100135,8 +100885,10 @@
   },
   {
     "name": "minecraft:blue_ice",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -234816571
+    ],
     "hash": -234816571,
     "properties": {
       "explosion_resistance": 2.799999952316284,
@@ -100525,8 +101277,10 @@
   },
   {
     "name": "minecraft:cyan_shulker_box",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -2074576185
+    ],
     "hash": -2074576185,
     "properties": {
       "explosion_resistance": 2,
@@ -100690,8 +101444,10 @@
   },
   {
     "name": "minecraft:sculk",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1041212874
+    ],
     "hash": 1041212874,
     "properties": {
       "explosion_resistance": 0.20000000298023224,
@@ -101169,8 +101925,10 @@
   },
   {
     "name": "minecraft:orange_carpet",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1314859442
+    ],
     "hash": 1314859442,
     "properties": {
       "explosion_resistance": 0.10000000149011612,
@@ -101914,8 +102672,10 @@
   },
   {
     "name": "minecraft:allow",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      846081725
+    ],
     "hash": 846081725,
     "properties": {
       "explosion_resistance": 3600,
@@ -102136,8 +102896,10 @@
   },
   {
     "name": "minecraft:light_blue_wool",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -401430339
+    ],
     "hash": -401430339,
     "properties": {
       "explosion_resistance": 0.800000011920929,
@@ -102872,8 +103634,10 @@
   },
   {
     "name": "minecraft:clay",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      666874214
+    ],
     "hash": 666874214,
     "properties": {
       "explosion_resistance": 0.6000000238418579,
@@ -103220,8 +103984,10 @@
   },
   {
     "name": "minecraft:deepslate_coal_ore",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      680219455
+    ],
     "hash": 680219455,
     "properties": {
       "explosion_resistance": 3,
@@ -103873,8 +104639,10 @@
   },
   {
     "name": "minecraft:dead_brain_coral",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -1573442780
+    ],
     "hash": -1573442780,
     "properties": {
       "explosion_resistance": 0,
@@ -103962,8 +104730,10 @@
   },
   {
     "name": "minecraft:weathered_cut_copper",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -1172813825
+    ],
     "hash": -1172813825,
     "properties": {
       "explosion_resistance": 6,
@@ -104082,8 +104852,10 @@
   },
   {
     "name": "minecraft:cracked_polished_blackstone_bricks",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1481921079
+    ],
     "hash": 1481921079,
     "properties": {
       "explosion_resistance": 6,
@@ -104197,8 +104969,10 @@
   },
   {
     "name": "minecraft:polished_cinnabar",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -1440159439
+    ],
     "hash": -1440159439,
     "properties": {
       "explosion_resistance": 6,
@@ -104607,8 +105381,10 @@
   },
   {
     "name": "minecraft:magenta_stained_glass",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      437625455
+    ],
     "hash": 437625455,
     "properties": {
       "explosion_resistance": 0.30000001192092896,
@@ -104845,8 +105621,10 @@
   },
   {
     "name": "minecraft:polished_tuff",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1802723292
+    ],
     "hash": 1802723292,
     "properties": {
       "explosion_resistance": 6,
@@ -105347,8 +106125,10 @@
   },
   {
     "name": "minecraft:chiseled_nether_bricks",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -1818276676
+    ],
     "hash": -1818276676,
     "properties": {
       "explosion_resistance": 6,
@@ -105403,8 +106183,10 @@
   },
   {
     "name": "minecraft:dead_bubble_coral",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      205368427
+    ],
     "hash": 205368427,
     "properties": {
       "explosion_resistance": 0,
@@ -105492,8 +106274,10 @@
   },
   {
     "name": "minecraft:light_gray_concrete_powder",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      601213063
+    ],
     "hash": 601213063,
     "properties": {
       "explosion_resistance": 0.5,
@@ -105548,8 +106332,10 @@
   },
   {
     "name": "minecraft:red_concrete_powder",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      409760431
+    ],
     "hash": 409760431,
     "properties": {
       "explosion_resistance": 0.5,
@@ -105672,8 +106458,10 @@
   },
   {
     "name": "minecraft:deepslate_lapis_ore",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -925097910
+    ],
     "hash": -925097910,
     "properties": {
       "explosion_resistance": 3,
@@ -105801,8 +106589,10 @@
   },
   {
     "name": "minecraft:dragon_egg",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -1856226336
+    ],
     "hash": -1856226336,
     "properties": {
       "explosion_resistance": 9,
@@ -105876,8 +106666,10 @@
   },
   {
     "name": "minecraft:white_carpet",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1460445510
+    ],
     "hash": 1460445510,
     "properties": {
       "explosion_resistance": 0.10000000149011612,
@@ -106078,8 +106870,10 @@
   },
   {
     "name": "minecraft:cyan_concrete",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -57242853
+    ],
     "hash": -57242853,
     "properties": {
       "explosion_resistance": 1.7999999523162842,
@@ -106337,8 +107131,10 @@
   },
   {
     "name": "minecraft:deepslate_iron_ore",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1047475280
+    ],
     "hash": 1047475280,
     "properties": {
       "explosion_resistance": 3,
@@ -106396,8 +107192,10 @@
   },
   {
     "name": "minecraft:nether_brick",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1523459785
+    ],
     "hash": 1523459785,
     "properties": {
       "explosion_resistance": 6,
@@ -106452,8 +107250,10 @@
   },
   {
     "name": "minecraft:blue_concrete",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -850019252
+    ],
     "hash": -850019252,
     "properties": {
       "explosion_resistance": 1.7999999523162842,
@@ -106508,8 +107308,10 @@
   },
   {
     "name": "minecraft:element_1",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -969320114
+    ],
     "hash": -969320114,
     "properties": {
       "explosion_resistance": 0,
@@ -106671,8 +107473,10 @@
   },
   {
     "name": "minecraft:emerald_ore",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      170572189
+    ],
     "hash": 170572189,
     "properties": {
       "explosion_resistance": 3,
@@ -106807,8 +107611,10 @@
   },
   {
     "name": "minecraft:element_4",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      2112469767
+    ],
     "hash": 2112469767,
     "properties": {
       "explosion_resistance": 0,
@@ -106846,8 +107652,10 @@
   },
   {
     "name": "minecraft:element_2",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -657358739
+    ],
     "hash": -657358739,
     "properties": {
       "explosion_resistance": 0,
@@ -106885,8 +107693,10 @@
   },
   {
     "name": "minecraft:element_3",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1203580896
+    ],
     "hash": 1203580896,
     "properties": {
       "explosion_resistance": 0,
@@ -106924,8 +107734,10 @@
   },
   {
     "name": "minecraft:element_5",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1399079434
+    ],
     "hash": 1399079434,
     "properties": {
       "explosion_resistance": 0,
@@ -106963,8 +107775,10 @@
   },
   {
     "name": "minecraft:element_6",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -1992528807
+    ],
     "hash": -1992528807,
     "properties": {
       "explosion_resistance": 0,
@@ -107002,8 +107816,10 @@
   },
   {
     "name": "minecraft:element_7",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1653682108
+    ],
     "hash": 1653682108,
     "properties": {
       "explosion_resistance": 0,
@@ -107041,8 +107857,10 @@
   },
   {
     "name": "minecraft:element_8",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1164435587
+    ],
     "hash": 1164435587,
     "properties": {
       "explosion_resistance": 0,
@@ -107080,8 +107898,10 @@
   },
   {
     "name": "minecraft:element_9",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -1608155130
+    ],
     "hash": -1608155130,
     "properties": {
       "explosion_resistance": 0,
@@ -107119,8 +107939,10 @@
   },
   {
     "name": "minecraft:camera",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -1887615878
+    ],
     "hash": -1887615878,
     "properties": {
       "explosion_resistance": 0,
@@ -107202,8 +108024,10 @@
   },
   {
     "name": "minecraft:oxeye_daisy",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      2004595907
+    ],
     "hash": 2004595907,
     "properties": {
       "explosion_resistance": 0,
@@ -107428,8 +108252,10 @@
   },
   {
     "name": "minecraft:waxed_cut_copper",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      2099034927
+    ],
     "hash": 2099034927,
     "properties": {
       "explosion_resistance": 6,
@@ -107486,8 +108312,10 @@
   },
   {
     "name": "minecraft:sulfur",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      761630168
+    ],
     "hash": 761630168,
     "properties": {
       "explosion_resistance": 6,
@@ -107621,8 +108449,10 @@
   },
   {
     "name": "minecraft:heavy_core",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -1125181862
+    ],
     "hash": -1125181862,
     "properties": {
       "explosion_resistance": 1200,
@@ -108079,8 +108909,10 @@
   },
   {
     "name": "minecraft:spore_blossom",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      481848731
+    ],
     "hash": 481848731,
     "properties": {
       "explosion_resistance": 0,
@@ -108654,8 +109486,10 @@
   },
   {
     "name": "minecraft:gray_concrete_powder",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -679294390
+    ],
     "hash": -679294390,
     "properties": {
       "explosion_resistance": 0.5,
@@ -109014,8 +109848,10 @@
   },
   {
     "name": "minecraft:polished_calcite_bricks",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      302230589
+    ],
     "hash": 302230589,
     "properties": {
       "explosion_resistance": 0.75,
@@ -109098,8 +109934,10 @@
   },
   {
     "name": "minecraft:gray_concrete",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -267259613
+    ],
     "hash": -267259613,
     "properties": {
       "explosion_resistance": 1.7999999523162842,
@@ -109311,8 +110149,10 @@
   },
   {
     "name": "minecraft:purple_shulker_box",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1625601618
+    ],
     "hash": 1625601618,
     "properties": {
       "explosion_resistance": 2,
@@ -110149,8 +110989,10 @@
   },
   {
     "name": "minecraft:netherreactor",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1289677602
+    ],
     "hash": 1289677602,
     "properties": {
       "explosion_resistance": 3,
@@ -110508,8 +111350,10 @@
   },
   {
     "name": "minecraft:red_carpet",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -896564178
+    ],
     "hash": -896564178,
     "properties": {
       "explosion_resistance": 0.10000000149011612,
@@ -110900,8 +111744,10 @@
   },
   {
     "name": "minecraft:oak_planks",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1921718966
+    ],
     "hash": 1921718966,
     "properties": {
       "explosion_resistance": 3,
@@ -110962,8 +111808,10 @@
   },
   {
     "name": "minecraft:chiseled_red_sandstone",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1326268410
+    ],
     "hash": 1326268410,
     "properties": {
       "explosion_resistance": 0.800000011920929,
@@ -111018,8 +111866,10 @@
   },
   {
     "name": "minecraft:chemical_heat",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      640009779
+    ],
     "hash": 640009779,
     "properties": {
       "explosion_resistance": 2.5,
@@ -111074,8 +111924,10 @@
   },
   {
     "name": "minecraft:light_blue_concrete",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -765002677
+    ],
     "hash": -765002677,
     "properties": {
       "explosion_resistance": 1.7999999523162842,
@@ -111403,8 +112255,10 @@
   },
   {
     "name": "minecraft:chiseled_tuff_bricks",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      50098331
+    ],
     "hash": 50098331,
     "properties": {
       "explosion_resistance": 6,
@@ -111615,8 +112469,10 @@
   },
   {
     "name": "minecraft:red_tulip",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -543276538
+    ],
     "hash": -543276538,
     "properties": {
       "explosion_resistance": 0,
@@ -112384,8 +113240,10 @@
   },
   {
     "name": "minecraft:tube_coral_block",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -1398918129
+    ],
     "hash": -1398918129,
     "properties": {
       "explosion_resistance": 6,
@@ -112869,8 +113727,10 @@
   },
   {
     "name": "minecraft:orange_terracotta",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -1868141930
+    ],
     "hash": -1868141930,
     "properties": {
       "explosion_resistance": 1.25,
@@ -112925,8 +113785,10 @@
   },
   {
     "name": "minecraft:waxed_oxidized_copper",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -1317255528
+    ],
     "hash": -1317255528,
     "properties": {
       "explosion_resistance": 6,
@@ -113123,8 +113985,10 @@
   },
   {
     "name": "minecraft:end_portal",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -544014497
+    ],
     "hash": -544014497,
     "properties": {
       "explosion_resistance": 3600000,
@@ -113347,8 +114211,10 @@
   },
   {
     "name": "minecraft:polished_andesite",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      200169620
+    ],
     "hash": 200169620,
     "properties": {
       "explosion_resistance": 6,
@@ -113550,8 +114416,10 @@
   },
   {
     "name": "minecraft:sea_lantern",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -925502508
+    ],
     "hash": -925502508,
     "properties": {
       "explosion_resistance": 0.30000001192092896,
@@ -113912,8 +114780,10 @@
   },
   {
     "name": "minecraft:crimson_roots",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -678394037
+    ],
     "hash": -678394037,
     "properties": {
       "explosion_resistance": 0,
@@ -114160,8 +115030,10 @@
   },
   {
     "name": "minecraft:yellow_concrete_powder",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -41091047
+    ],
     "hash": -41091047,
     "properties": {
       "explosion_resistance": 0.5,
@@ -114935,8 +115807,10 @@
   },
   {
     "name": "minecraft:yellow_stained_glass",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1576194193
+    ],
     "hash": 1576194193,
     "properties": {
       "explosion_resistance": 0.30000001192092896,
@@ -115237,8 +116111,10 @@
   },
   {
     "name": "minecraft:blackstone",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -2017701205
+    ],
     "hash": -2017701205,
     "properties": {
       "explosion_resistance": 6,
@@ -115293,8 +116169,10 @@
   },
   {
     "name": "minecraft:element_11",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -883742706
+    ],
     "hash": -883742706,
     "properties": {
       "explosion_resistance": 0,
@@ -115436,8 +116314,10 @@
   },
   {
     "name": "minecraft:lit_deepslate_redstone_ore",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -1039550244
+    ],
     "hash": -1039550244,
     "properties": {
       "explosion_resistance": 3,
@@ -115495,8 +116375,10 @@
   },
   {
     "name": "minecraft:element_10",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -1263441045
+    ],
     "hash": -1263441045,
     "properties": {
       "explosion_resistance": 0,
@@ -115534,8 +116416,10 @@
   },
   {
     "name": "minecraft:element_12",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -370313939
+    ],
     "hash": -370313939,
     "properties": {
       "explosion_resistance": 0,
@@ -115573,8 +116457,10 @@
   },
   {
     "name": "minecraft:element_40",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      993196928
+    ],
     "hash": 993196928,
     "properties": {
       "explosion_resistance": 0,
@@ -115612,8 +116498,10 @@
   },
   {
     "name": "minecraft:element_20",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -514753018
+    ],
     "hash": -514753018,
     "properties": {
       "explosion_resistance": 0,
@@ -115651,8 +116539,10 @@
   },
   {
     "name": "minecraft:element_17",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1940726908
+    ],
     "hash": 1940726908,
     "properties": {
       "explosion_resistance": 0,
@@ -115690,8 +116580,10 @@
   },
   {
     "name": "minecraft:element_15",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -155053110
+    ],
     "hash": -155053110,
     "properties": {
       "explosion_resistance": 0,
@@ -115729,8 +116621,10 @@
   },
   {
     "name": "minecraft:element_14",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -463295801
+    ],
     "hash": -463295801,
     "properties": {
       "explosion_resistance": 0,
@@ -115768,8 +116662,10 @@
   },
   {
     "name": "minecraft:element_16",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      748305945
+    ],
     "hash": 748305945,
     "properties": {
       "explosion_resistance": 0,
@@ -115807,8 +116703,10 @@
   },
   {
     "name": "minecraft:element_31",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1042994120
+    ],
     "hash": 1042994120,
     "properties": {
       "explosion_resistance": 0,
@@ -115846,8 +116744,10 @@
   },
   {
     "name": "minecraft:element_35",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1981615044
+    ],
     "hash": 1981615044,
     "properties": {
       "explosion_resistance": 0,
@@ -115885,8 +116785,10 @@
   },
   {
     "name": "minecraft:element_19",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1754532550
+    ],
     "hash": 1754532550,
     "properties": {
       "explosion_resistance": 0,
@@ -115924,8 +116826,10 @@
   },
   {
     "name": "minecraft:element_18",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -1355017661
+    ],
     "hash": -1355017661,
     "properties": {
       "explosion_resistance": 0,
@@ -115963,8 +116867,10 @@
   },
   {
     "name": "minecraft:element_37",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -1115737134
+    ],
     "hash": -1115737134,
     "properties": {
       "explosion_resistance": 0,
@@ -116002,8 +116908,10 @@
   },
   {
     "name": "minecraft:element_36",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      680572879
+    ],
     "hash": 680572879,
     "properties": {
       "explosion_resistance": 0,
@@ -116041,8 +116949,10 @@
   },
   {
     "name": "minecraft:element_34",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      868665793
+    ],
     "hash": 868665793,
     "properties": {
       "explosion_resistance": 0,
@@ -116080,8 +116990,10 @@
   },
   {
     "name": "minecraft:element_33",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -1063040650
+    ],
     "hash": -1063040650,
     "properties": {
       "explosion_resistance": 0,
@@ -116119,8 +117031,10 @@
   },
   {
     "name": "minecraft:element_32",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -2032667085
+    ],
     "hash": -2032667085,
     "properties": {
       "explosion_resistance": 0,
@@ -116158,8 +117072,10 @@
   },
   {
     "name": "minecraft:element_30",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -2046628907
+    ],
     "hash": -2046628907,
     "properties": {
       "explosion_resistance": 0,
@@ -116197,8 +117113,10 @@
   },
   {
     "name": "minecraft:element_28",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      124081998
+    ],
     "hash": 124081998,
     "properties": {
       "explosion_resistance": 0,
@@ -116236,8 +117154,10 @@
   },
   {
     "name": "minecraft:element_39",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -1857591280
+    ],
     "hash": -1857591280,
     "properties": {
       "explosion_resistance": 0,
@@ -116275,8 +117195,10 @@
   },
   {
     "name": "minecraft:element_38",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -1272682787
+    ],
     "hash": -1272682787,
     "properties": {
       "explosion_resistance": 0,
@@ -116314,8 +117236,10 @@
   },
   {
     "name": "minecraft:element_29",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      434209963
+    ],
     "hash": 434209963,
     "properties": {
       "explosion_resistance": 0,
@@ -116353,8 +117277,10 @@
   },
   {
     "name": "minecraft:element_21",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -2037129597
+    ],
     "hash": -2037129597,
     "properties": {
       "explosion_resistance": 0,
@@ -116392,8 +117318,10 @@
   },
   {
     "name": "minecraft:element_48",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1719652600
+    ],
     "hash": 1719652600,
     "properties": {
       "explosion_resistance": 0,
@@ -116431,8 +117359,10 @@
   },
   {
     "name": "minecraft:element_24",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      313686626
+    ],
     "hash": 313686626,
     "properties": {
       "explosion_resistance": 0,
@@ -116470,8 +117400,10 @@
   },
   {
     "name": "minecraft:element_22",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      2005581656
+    ],
     "hash": 2005581656,
     "properties": {
       "explosion_resistance": 0,
@@ -116509,8 +117441,10 @@
   },
   {
     "name": "minecraft:element_23",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -1826371995
+    ],
     "hash": -1826371995,
     "properties": {
       "explosion_resistance": 0,
@@ -116548,8 +117482,10 @@
   },
   {
     "name": "minecraft:element_25",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1974999135
+    ],
     "hash": 1974999135,
     "properties": {
       "explosion_resistance": 0,
@@ -116587,8 +117523,10 @@
   },
   {
     "name": "minecraft:element_55",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -1670650858
+    ],
     "hash": -1670650858,
     "properties": {
       "explosion_resistance": 0,
@@ -116626,8 +117564,10 @@
   },
   {
     "name": "minecraft:element_26",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1777414484
+    ],
     "hash": 1777414484,
     "properties": {
       "explosion_resistance": 0,
@@ -116665,8 +117605,10 @@
   },
   {
     "name": "minecraft:element_27",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -1446214767
+    ],
     "hash": -1446214767,
     "properties": {
       "explosion_resistance": 0,
@@ -116704,8 +117646,10 @@
   },
   {
     "name": "minecraft:element_59",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -1469914342
+    ],
     "hash": -1469914342,
     "properties": {
       "explosion_resistance": 0,
@@ -116743,8 +117687,10 @@
   },
   {
     "name": "minecraft:element_58",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -323893737
+    ],
     "hash": -323893737,
     "properties": {
       "explosion_resistance": 0,
@@ -116782,8 +117728,10 @@
   },
   {
     "name": "minecraft:element_54",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -529955117
+    ],
     "hash": -529955117,
     "properties": {
       "explosion_resistance": 0,
@@ -116821,8 +117769,10 @@
   },
   {
     "name": "minecraft:element_51",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      2020599154
+    ],
     "hash": 2020599154,
     "properties": {
       "explosion_resistance": 0,
@@ -116860,8 +117810,10 @@
   },
   {
     "name": "minecraft:element_57",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1913695592
+    ],
     "hash": 1913695592,
     "properties": {
       "explosion_resistance": 0,
@@ -116899,8 +117851,10 @@
   },
   {
     "name": "minecraft:element_56",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -1918258059
+    ],
     "hash": -1918258059,
     "properties": {
       "explosion_resistance": 0,
@@ -116938,8 +117892,10 @@
   },
   {
     "name": "minecraft:element_50",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      394643823
+    ],
     "hash": 394643823,
     "properties": {
       "explosion_resistance": 0,
@@ -116977,8 +117933,10 @@
   },
   {
     "name": "minecraft:element_53",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      2109985892
+    ],
     "hash": 2109985892,
     "properties": {
       "explosion_resistance": 0,
@@ -117016,8 +117974,10 @@
   },
   {
     "name": "minecraft:element_52",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1007194209
+    ],
     "hash": 1007194209,
     "properties": {
       "explosion_resistance": 0,
@@ -117055,8 +118015,10 @@
   },
   {
     "name": "minecraft:element_49",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1482682373
+    ],
     "hash": 1482682373,
     "properties": {
       "explosion_resistance": 0,
@@ -117094,8 +118056,10 @@
   },
   {
     "name": "minecraft:element_44",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1397143388
+    ],
     "hash": 1397143388,
     "properties": {
       "explosion_resistance": 0,
@@ -117133,8 +118097,10 @@
   },
   {
     "name": "minecraft:element_46",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -1663957334
+    ],
     "hash": -1663957334,
     "properties": {
       "explosion_resistance": 0,
@@ -117172,8 +118138,10 @@
   },
   {
     "name": "minecraft:element_47",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1902085799
+    ],
     "hash": 1902085799,
     "properties": {
       "explosion_resistance": 0,
@@ -117211,8 +118179,10 @@
   },
   {
     "name": "minecraft:element_45",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -28425223
+    ],
     "hash": -28425223,
     "properties": {
       "explosion_resistance": 0,
@@ -117250,8 +118220,10 @@
   },
   {
     "name": "minecraft:element_42",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      262610414
+    ],
     "hash": 262610414,
     "properties": {
       "explosion_resistance": 0,
@@ -117289,8 +118261,10 @@
   },
   {
     "name": "minecraft:element_43",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1936921931
+    ],
     "hash": 1936921931,
     "properties": {
       "explosion_resistance": 0,
@@ -117328,8 +118302,10 @@
   },
   {
     "name": "minecraft:element_41",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -913897459
+    ],
     "hash": -913897459,
     "properties": {
       "explosion_resistance": 0,
@@ -117367,8 +118343,10 @@
   },
   {
     "name": "minecraft:element_84",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -201136104
+    ],
     "hash": -201136104,
     "properties": {
       "explosion_resistance": 0,
@@ -117406,8 +118384,10 @@
   },
   {
     "name": "minecraft:element_68",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1727855394
+    ],
     "hash": 1727855394,
     "properties": {
       "explosion_resistance": 0,
@@ -117445,8 +118425,10 @@
   },
   {
     "name": "minecraft:element_60",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -1762658102
+    ],
     "hash": -1762658102,
     "properties": {
       "explosion_resistance": 0,
@@ -117484,8 +118466,10 @@
   },
   {
     "name": "minecraft:element_75",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -867879984
+    ],
     "hash": -867879984,
     "properties": {
       "explosion_resistance": 0,
@@ -117523,8 +118507,10 @@
   },
   {
     "name": "minecraft:element_71",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -927894740
+    ],
     "hash": -927894740,
     "properties": {
       "explosion_resistance": 0,
@@ -117562,8 +118548,10 @@
   },
   {
     "name": "minecraft:element_73",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1569721658
+    ],
     "hash": 1569721658,
     "properties": {
       "explosion_resistance": 0,
@@ -117601,8 +118589,10 @@
   },
   {
     "name": "minecraft:element_72",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      478856759
+    ],
     "hash": 478856759,
     "properties": {
       "explosion_resistance": 0,
@@ -117640,8 +118630,10 @@
   },
   {
     "name": "minecraft:element_70",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -718906039
+    ],
     "hash": -718906039,
     "properties": {
       "explosion_resistance": 0,
@@ -117679,8 +118671,10 @@
   },
   {
     "name": "minecraft:element_77",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      58409854
+    ],
     "hash": 58409854,
     "properties": {
       "explosion_resistance": 0,
@@ -117718,8 +118712,10 @@
   },
   {
     "name": "minecraft:element_76",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -1298496101
+    ],
     "hash": -1298496101,
     "properties": {
       "explosion_resistance": 0,
@@ -117757,8 +118753,10 @@
   },
   {
     "name": "minecraft:element_74",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -1975185763
+    ],
     "hash": -1975185763,
     "properties": {
       "explosion_resistance": 0,
@@ -117796,8 +118794,10 @@
   },
   {
     "name": "minecraft:element_64",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1803619598
+    ],
     "hash": 1803619598,
     "properties": {
       "explosion_resistance": 0,
@@ -117835,8 +118835,10 @@
   },
   {
     "name": "minecraft:element_79",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      579128196
+    ],
     "hash": 579128196,
     "properties": {
       "explosion_resistance": 0,
@@ -117874,8 +118876,10 @@
   },
   {
     "name": "minecraft:element_78",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1116046465
+    ],
     "hash": 1116046465,
     "properties": {
       "explosion_resistance": 0,
@@ -117913,8 +118917,10 @@
   },
   {
     "name": "minecraft:element_65",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1423921259
+    ],
     "hash": 1423921259,
     "properties": {
       "explosion_resistance": 0,
@@ -117952,8 +118958,10 @@
   },
   {
     "name": "minecraft:element_66",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -70824544
+    ],
     "hash": -70824544,
     "properties": {
       "explosion_resistance": 0,
@@ -117991,8 +118999,10 @@
   },
   {
     "name": "minecraft:element_67",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -1977918931
+    ],
     "hash": -1977918931,
     "properties": {
       "explosion_resistance": 0,
@@ -118030,8 +119040,10 @@
   },
   {
     "name": "minecraft:element_61",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -2070900793
+    ],
     "hash": -2070900793,
     "properties": {
       "explosion_resistance": 0,
@@ -118069,8 +119081,10 @@
   },
   {
     "name": "minecraft:element_62",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      333121916
+    ],
     "hash": 333121916,
     "properties": {
       "explosion_resistance": 0,
@@ -118108,8 +119122,10 @@
   },
   {
     "name": "minecraft:element_63",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -859299047
+    ],
     "hash": -859299047,
     "properties": {
       "explosion_resistance": 0,
@@ -118147,8 +119163,10 @@
   },
   {
     "name": "minecraft:element_69",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -1340414433
+    ],
     "hash": -1340414433,
     "properties": {
       "explosion_resistance": 0,
@@ -118186,8 +119204,10 @@
   },
   {
     "name": "minecraft:element_82",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      648098082
+    ],
     "hash": 648098082,
     "properties": {
       "explosion_resistance": 0,
@@ -118225,8 +119245,10 @@
   },
   {
     "name": "minecraft:element_93",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      3064456
+    ],
     "hash": 3064456,
     "properties": {
       "explosion_resistance": 0,
@@ -118264,8 +119286,10 @@
   },
   {
     "name": "minecraft:element_91",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -1153086666
+    ],
     "hash": -1153086666,
     "properties": {
       "explosion_resistance": 0,
@@ -118303,8 +119327,10 @@
   },
   {
     "name": "minecraft:element_99",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -1021347458
+    ],
     "hash": -1021347458,
     "properties": {
       "explosion_resistance": 0,
@@ -118342,8 +119368,10 @@
   },
   {
     "name": "minecraft:element_98",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1916713883
+    ],
     "hash": 1916713883,
     "properties": {
       "explosion_resistance": 0,
@@ -118381,8 +119409,10 @@
   },
   {
     "name": "minecraft:element_90",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      200737523
+    ],
     "hash": 200737523,
     "properties": {
       "explosion_resistance": 0,
@@ -118420,8 +119450,10 @@
   },
   {
     "name": "minecraft:element_92",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -233905771
+    ],
     "hash": -233905771,
     "properties": {
       "explosion_resistance": 0,
@@ -118459,8 +119491,10 @@
   },
   {
     "name": "minecraft:element_88",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -746635396
+    ],
     "hash": -746635396,
     "properties": {
       "explosion_resistance": 0,
@@ -118498,8 +119532,10 @@
   },
   {
     "name": "minecraft:element_95",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -1756803950
+    ],
     "hash": -1756803950,
     "properties": {
       "explosion_resistance": 0,
@@ -118537,8 +119573,10 @@
   },
   {
     "name": "minecraft:element_94",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1336665487
+    ],
     "hash": 1336665487,
     "properties": {
       "explosion_resistance": 0,
@@ -118576,8 +119614,10 @@
   },
   {
     "name": "minecraft:element_97",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -500629116
+    ],
     "hash": -500629116,
     "properties": {
       "explosion_resistance": 0,
@@ -118615,8 +119655,10 @@
   },
   {
     "name": "minecraft:element_96",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      36289153
+    ],
     "hash": 36289153,
     "properties": {
       "explosion_resistance": 0,
@@ -118654,8 +119696,10 @@
   },
   {
     "name": "minecraft:element_89",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -1939056359
+    ],
     "hash": -1939056359,
     "properties": {
       "explosion_resistance": 0,
@@ -118693,8 +119737,10 @@
   },
   {
     "name": "minecraft:element_83",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1874795551
+    ],
     "hash": 1874795551,
     "properties": {
       "explosion_resistance": 0,
@@ -118732,8 +119778,10 @@
   },
   {
     "name": "minecraft:element_80",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -704829676
+    ],
     "hash": -704829676,
     "properties": {
       "explosion_resistance": 0,
@@ -118771,8 +119819,10 @@
   },
   {
     "name": "minecraft:element_81",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1575675217
+    ],
     "hash": 1575675217,
     "properties": {
       "explosion_resistance": 0,
@@ -118810,8 +119860,10 @@
   },
   {
     "name": "minecraft:element_86",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -932829754
+    ],
     "hash": -932829754,
     "properties": {
       "explosion_resistance": 0,
@@ -118849,8 +119901,10 @@
   },
   {
     "name": "minecraft:element_87",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      252587331
+    ],
     "hash": 252587331,
     "properties": {
       "explosion_resistance": 0,
@@ -118888,8 +119942,10 @@
   },
   {
     "name": "minecraft:element_85",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -1870263259
+    ],
     "hash": -1870263259,
     "properties": {
       "explosion_resistance": 0,
@@ -119135,8 +120191,10 @@
   },
   {
     "name": "minecraft:lapis_ore",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -1364705592
+    ],
     "hash": -1364705592,
     "properties": {
       "explosion_resistance": 3,
@@ -119327,8 +120385,10 @@
   },
   {
     "name": "minecraft:pink_carpet",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      257454254
+    ],
     "hash": 257454254,
     "properties": {
       "explosion_resistance": 0.10000000149011612,
@@ -119405,8 +120465,10 @@
   },
   {
     "name": "minecraft:red_concrete",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -1614335316
+    ],
     "hash": -1614335316,
     "properties": {
       "explosion_resistance": 1.7999999523162842,
@@ -120041,8 +121103,10 @@
   },
   {
     "name": "minecraft:waxed_copper",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -36704888
+    ],
     "hash": -36704888,
     "properties": {
       "explosion_resistance": 6,
@@ -120172,8 +121236,10 @@
   },
   {
     "name": "minecraft:spruce_planks",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1613885864
+    ],
     "hash": 1613885864,
     "properties": {
       "explosion_resistance": 3,
@@ -120234,8 +121300,10 @@
   },
   {
     "name": "minecraft:smooth_red_sandstone",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1329798895
+    ],
     "hash": 1329798895,
     "properties": {
       "explosion_resistance": 6,
@@ -120290,8 +121358,10 @@
   },
   {
     "name": "minecraft:crimson_fungus",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -783457521
+    ],
     "hash": -783457521,
     "properties": {
       "explosion_resistance": 0,
@@ -120438,8 +121508,10 @@
   },
   {
     "name": "minecraft:purple_carpet",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1671964394
+    ],
     "hash": 1671964394,
     "properties": {
       "explosion_resistance": 0.10000000149011612,
@@ -120738,8 +121810,10 @@
   },
   {
     "name": "minecraft:polished_deepslate",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -1052582365
+    ],
     "hash": -1052582365,
     "properties": {
       "explosion_resistance": 6,
@@ -120794,8 +121868,10 @@
   },
   {
     "name": "minecraft:cherry_planks",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1754553875
+    ],
     "hash": 1754553875,
     "properties": {
       "explosion_resistance": 3,
@@ -120977,8 +122053,10 @@
   },
   {
     "name": "minecraft:tube_coral",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -103777197
+    ],
     "hash": -103777197,
     "properties": {
       "explosion_resistance": 0,
@@ -122021,8 +123099,10 @@
   },
   {
     "name": "minecraft:dried_kelp_block",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -282458096
+    ],
     "hash": -282458096,
     "properties": {
       "explosion_resistance": 2.5,
@@ -122076,8 +123156,10 @@
   },
   {
     "name": "minecraft:info_update2",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1681030335
+    ],
     "hash": 1681030335,
     "properties": {
       "explosion_resistance": 1,
@@ -122402,8 +123484,10 @@
   },
   {
     "name": "minecraft:waxed_chiseled_copper",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      2075396615
+    ],
     "hash": 2075396615,
     "properties": {
       "explosion_resistance": 6,
@@ -123023,8 +124107,10 @@
   },
   {
     "name": "minecraft:hard_light_gray_stained_glass",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -869286342
+    ],
     "hash": -869286342,
     "properties": {
       "explosion_resistance": 10,
@@ -123133,8 +124219,10 @@
   },
   {
     "name": "minecraft:chiseled_tuff",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -1566362421
+    ],
     "hash": -1566362421,
     "properties": {
       "explosion_resistance": 6,
@@ -123268,8 +124356,10 @@
   },
   {
     "name": "minecraft:lime_concrete_powder",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -803737640
+    ],
     "hash": -803737640,
     "properties": {
       "explosion_resistance": 0.5,
@@ -123324,8 +124414,10 @@
   },
   {
     "name": "minecraft:magma",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1719727561
+    ],
     "hash": 1719727561,
     "properties": {
       "explosion_resistance": 0.5,
@@ -123453,8 +124545,10 @@
   },
   {
     "name": "minecraft:grass_path",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1942424059
+    ],
     "hash": 1942424059,
     "properties": {
       "explosion_resistance": 0.6499999761581421,
@@ -123885,8 +124979,10 @@
   },
   {
     "name": "minecraft:brown_terracotta",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -1924625601
+    ],
     "hash": -1924625601,
     "properties": {
       "explosion_resistance": 1.25,
@@ -123941,8 +125037,10 @@
   },
   {
     "name": "minecraft:deepslate_diamond_ore",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      811072115
+    ],
     "hash": 811072115,
     "properties": {
       "explosion_resistance": 3,
@@ -124000,8 +125098,10 @@
   },
   {
     "name": "minecraft:light_gray_wool",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -2130077302
+    ],
     "hash": -2130077302,
     "properties": {
       "explosion_resistance": 0.800000011920929,
@@ -124140,8 +125240,10 @@
   },
   {
     "name": "minecraft:prismarine_bricks",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -1669203825
+    ],
     "hash": -1669203825,
     "properties": {
       "explosion_resistance": 6,
@@ -124800,8 +125902,10 @@
   },
   {
     "name": "minecraft:waxed_oxidized_copper_grate",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1235641318
+    ],
     "hash": 1235641318,
     "properties": {
       "explosion_resistance": 6,
@@ -125001,8 +126105,10 @@
   },
   {
     "name": "minecraft:white_concrete",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1075364060
+    ],
     "hash": 1075364060,
     "properties": {
       "explosion_resistance": 1.7999999523162842,
@@ -125057,8 +126163,10 @@
   },
   {
     "name": "minecraft:packed_ice_bricks",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      36199663
+    ],
     "hash": 36199663,
     "properties": {
       "explosion_resistance": 0.5,
@@ -126103,8 +127211,10 @@
   },
   {
     "name": "minecraft:orange_concrete_powder",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      85829319
+    ],
     "hash": 85829319,
     "properties": {
       "explosion_resistance": 0.5,
@@ -126159,8 +127269,10 @@
   },
   {
     "name": "minecraft:weathered_copper",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1229534000
+    ],
     "hash": 1229534000,
     "properties": {
       "explosion_resistance": 6,
@@ -126461,8 +127573,10 @@
   },
   {
     "name": "minecraft:iron_block",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -939070369
+    ],
     "hash": -939070369,
     "properties": {
       "explosion_resistance": 6,
@@ -126519,8 +127633,10 @@
   },
   {
     "name": "minecraft:bamboo_mosaic",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      832568857
+    ],
     "hash": 832568857,
     "properties": {
       "explosion_resistance": 3,
@@ -127067,8 +128183,10 @@
   },
   {
     "name": "minecraft:lime_terracotta",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -933333861
+    ],
     "hash": -933333861,
     "properties": {
       "explosion_resistance": 1.25,
@@ -127259,8 +128377,10 @@
   },
   {
     "name": "minecraft:lodestone",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -1945640889
+    ],
     "hash": -1945640889,
     "properties": {
       "explosion_resistance": 3.5,
@@ -127315,8 +128435,10 @@
   },
   {
     "name": "minecraft:light_gray_carpet",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1344176194
+    ],
     "hash": 1344176194,
     "properties": {
       "explosion_resistance": 0.10000000149011612,
@@ -127393,8 +128515,10 @@
   },
   {
     "name": "minecraft:raw_iron_block",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1077242782
+    ],
     "hash": 1077242782,
     "properties": {
       "explosion_resistance": 6,
@@ -127604,8 +128728,10 @@
   },
   {
     "name": "minecraft:purple_wool",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      890413206
+    ],
     "hash": 890413206,
     "properties": {
       "explosion_resistance": 0.800000011920929,
@@ -127667,8 +128793,10 @@
   },
   {
     "name": "minecraft:gravel",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      1529044762
+    ],
     "hash": 1529044762,
     "properties": {
       "explosion_resistance": 0.6000000238418579,
@@ -128172,8 +129300,10 @@
   },
   {
     "name": "minecraft:cartography_table",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      863215907
+    ],
     "hash": 863215907,
     "properties": {
       "explosion_resistance": 2.5,
@@ -128295,8 +129425,10 @@
   },
   {
     "name": "minecraft:dandelion",
-    "permutation_count": 0,
-    "hashes": [],
+    "permutation_count": 1,
+    "hashes": [
+      -1911823592
+    ],
     "hash": -1911823592,
     "properties": {
       "explosion_resistance": 0,

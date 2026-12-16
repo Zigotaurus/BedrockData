@@ -2232,7 +2232,10 @@
       "minecraft:shareables": null,
       "minecraft:physics": null,
       "minecraft:pushable_by_block": null,
-      "minecraft:collision_box": null,
+      "minecraft:collision_box": {
+        "height": 1.899999976158142,
+        "width": 0.6000000238418579
+      },
       "minecraft:can_join_raid": null,
       "minecraft:pushable_by_entity": null,
       "minecraft:behavior.float": null,
@@ -2926,7 +2929,10 @@
       "minecraft:physics": null,
       "minecraft:behavior.random_look_around": null,
       "minecraft:pushable_by_block": null,
-      "minecraft:collision_box": null,
+      "minecraft:collision_box": {
+        "height": 1.899999976158142,
+        "width": 0.6000000238418579
+      },
       "minecraft:uses_legacy_ambient_sounds": null,
       "minecraft:pushable_by_entity": null,
       "minecraft:behavior.random_stroll": null,
